@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite the paper."
+title: "Code and results: Reliability frontiers and failure pathways of Hyperloop levitation stability on a periodically supported guideway"
+type: software
+license: MIT
+repository-code: "https://github.com/ForeverSong/Maglev"
+authors:
+  - family-names: Wu
+    given-names: Ya-Ge
+    affiliation: "Central South University"
+  - family-names: Peng
+    given-names: Bo-Rong
+    affiliation: "Delft University of Technology"
