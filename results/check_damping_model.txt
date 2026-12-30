@@ -1,0 +1,28 @@
+relative distance in Kp (%) from the digitised points to the nearest crossing: median [5 %, 95 %] of the signed values; differing parts | other parts (median absolute value)
+  both       V/Vc 0.3: -8.9 [-31.2, -0.2] (n=69) | 2.5; V/Vc 0.8: +9.8 [+4.7, +12.0] (n=41) | 1.8; V/Vc 1.25: -0.2 [-28.2, +8.6] (n=91) | 2.6
+  EI only    V/Vc 0.3: -36.7 [-53.0, -10.8] (n=69) | 9.9; V/Vc 0.8: +1.1 [-11.4, +9.4] (n=41) | 2.6; V/Vc 1.25: +4.2 [-20.2, +54.5] (n=91) | 37.8
+  ks only    V/Vc 0.3: -32.1 [-66.5, +53.7] (n=69) | 10.7; V/Vc 0.8: -12.7 [-16.4, +5.6] (n=41) | 5.8; V/Vc 1.25: +6.0 [-11.9, +14.1] (n=91) | 8.9
+  moving     V/Vc 0.3: -13.7 [-34.3, +14.2] (n=69) | 4.3; V/Vc 0.8: +27.7 [+11.8, +34.8] (n=41) | 1.3; V/Vc 1.25: +2.2 [-21.6, +23.4] (n=91) | 40.5
+  hysteretic V/Vc 0.3: -15.1 [-35.4, -6.4] (n=69) | 5.5; V/Vc 0.8: +3.5 [-2.4, +6.7] (n=41) | 1.8; V/Vc 1.25: +3.8 [-17.7, +46.6] (n=91) | 3.8
+boundary Kp* (1e7 V/m), change against 'both', and elasticity with respect to zeta (from +20 %)
+  V/Vc 0.3, rows 2.0 2.2 2.4: both 1.083 1.071 1.121
+     EI only    -11.8 -10.7 -10.2 %
+     ks only    -40.3 -31.6 -25.3 %
+     moving     +11.9 +16.3 +14.9 %
+     hysteretic -5.8 -5.9 -5.8 %
+     elasticity, both       +0.38 +0.34 +0.30
+     elasticity, hysteretic +0.39 +0.34 +0.30
+  V/Vc 0.8, rows 2.4 3.2 5.3 5.8: both 2.810 4.166 4.874 4.884
+     EI only    +0.7 -3.4 -10.3 -14.5 %
+     ks only    +5.1 -85.2 -20.4 -20.1 %
+     moving     +0.5 -0.0 +20.4 +27.5 %
+     hysteretic +0.4 +0.7 -5.9 -6.7 %
+     elasticity, both       -0.06 -0.04 +0.27 +0.30
+     elasticity, hysteretic -0.05 -0.04 +0.23 +0.28
+  V/Vc 1.25, rows 1.5 2.2 3.0: both 0.363 1.084 2.784
+     EI only    -43.8 -40.6 -15.4 %
+     ks only    +4.5 +11.8 +11.9 %
+     moving     +68.0 +48.1 +35.1 %
+     hysteretic +4.9 +6.1 +6.6 %
+     elasticity, both       -0.17 -0.15 -0.15
+     elasticity, hysteretic -0.12 -0.11 -0.11

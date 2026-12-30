@@ -1,0 +1,25 @@
+V/Vc 0.30, tau 1.0 ms, Kd 6.13e+00: stable 1.225e+03-3.633e+04, FE boundary -0.21 %, rho at the geometric mean 0.9739
+V/Vc 0.30, tau 1.0 ms, Kd 1.23e+01: stable 1.225e+03-4.444e+04, FE boundary -0.64 %, rho at the geometric mean 0.8828
+V/Vc 0.30, tau 1.0 ms, Kd 2.45e+01: stable 1.225e+03-1.164e+05, FE boundary -1.17 %, rho at the geometric mean 0.7873
+V/Vc 0.30, tau 1.0 ms, Kd 6.13e+01: stable 1.225e+03-1.788e+05, FE boundary -1.50 %, rho at the geometric mean 0.6886
+V/Vc 0.30, tau 2.0 ms, Kd 6.13e+00: stable 1.225e+03-3.139e+03, FE boundary -0.02 %, rho at the geometric mean 0.9457
+V/Vc 0.30, tau 2.0 ms, Kd 1.23e+01: stable 1.225e+03-3.094e+04, FE boundary -0.11 %, rho at the geometric mean 0.9729
+V/Vc 0.30, tau 2.0 ms, Kd 2.45e+01: stable 1.225e+03-3.280e+04, FE boundary -0.11 %, rho at the geometric mean 0.7855
+V/Vc 0.30, tau 2.0 ms, Kd 6.13e+01: stable 1.225e+03-5.200e+04, FE boundary -0.32 %, rho at the geometric mean 0.6888
+V/Vc 0.80, tau 1.0 ms, Kd 6.13e+00: stable 1.225e+03-7.948e+04, FE boundary -0.21 %, rho at the geometric mean 0.9255
+V/Vc 0.80, tau 1.0 ms, Kd 1.23e+01: stable 1.225e+03-8.132e+04, FE boundary -0.23 %, rho at the geometric mean 0.8773
+V/Vc 0.80, tau 1.0 ms, Kd 2.45e+01: stable 1.225e+03-8.640e+04, FE boundary -0.33 %, rho at the geometric mean 0.7894
+V/Vc 0.80, tau 1.0 ms, Kd 6.13e+01: stable 1.225e+03-2.164e+05, FE boundary -1.10 %, rho at the geometric mean 0.6752
+V/Vc 0.80, tau 2.0 ms, Kd 6.13e+00: stable 1.225e+03-4.212e+03, FE boundary -0.12 %, rho at the geometric mean 0.9813
+V/Vc 0.80, tau 2.0 ms, Kd 1.23e+01: stable 1.225e+03-5.762e+04, FE boundary -0.28 %, rho at the geometric mean 0.9565
+V/Vc 0.80, tau 2.0 ms, Kd 2.45e+01: stable 1.225e+03-6.605e+04, FE boundary -0.30 %, rho at the geometric mean 0.8602
+V/Vc 0.80, tau 2.0 ms, Kd 6.13e+01: stable 1.225e+03-8.484e+04, FE boundary -0.17 %, rho at the geometric mean 0.6750
+V/Vc 1.25, tau 1.0 ms, Kd 6.13e+00: stable 1.225e+03-6.115e+03, FE boundary +0.15 %, rho at the geometric mean 0.9806
+V/Vc 1.25, tau 1.0 ms, Kd 1.23e+01: stable 1.225e+03-1.428e+05, FE boundary -0.31 %, rho at the geometric mean 0.9741
+V/Vc 1.25, tau 1.0 ms, Kd 2.45e+01: stable 1.225e+03-1.514e+05, FE boundary -0.42 %, rho at the geometric mean 0.9153
+V/Vc 1.25, tau 1.0 ms, Kd 6.13e+01: stable 1.225e+03-2.832e+05, FE boundary -0.85 %, rho at the geometric mean 0.7674
+V/Vc 1.25, tau 2.0 ms, Kd 6.13e+00: stable 1.225e+03-2.952e+03, FE boundary +0.29 %, rho at the geometric mean 0.9860
+V/Vc 1.25, tau 2.0 ms, Kd 1.23e+01: stable 1.225e+03-6.121e+03, FE boundary +0.07 %, rho at the geometric mean 0.9604
+V/Vc 1.25, tau 2.0 ms, Kd 2.45e+01: stable 1.225e+03-7.007e+04, FE boundary -0.05 %, rho at the geometric mean 0.9602
+V/Vc 1.25, tau 2.0 ms, Kd 6.13e+01: stable 1.225e+03-1.318e+05, FE boundary -0.28 %, rho at the geometric mean 0.8122
+24 rows: FE against classifier -1.50 to +0.29 %, not bracketed 0; largest rho inside 0.9860

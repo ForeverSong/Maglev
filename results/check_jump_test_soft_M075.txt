@@ -1,0 +1,9 @@
+sample   1: ks 0.44, zeta 0.48; design points without boundary on Kd = 0.9e5: 48 of 48; one of them in the FE model: rho 1.0360-1.1679 over Kp = 1.5e4-3e6 V/m
+sample  44: ks 0.40, zeta 0.29; design points without boundary on Kd = 0.9e5: 14 of 48; one of them in the FE model: rho 0.9939-1.1169 over Kp = 1.5e4-3e6 V/m
+sample 117: ks 0.45, zeta 0.69; design points without boundary on Kd = 0.9e5: 4 of 48; one of them in the FE model: rho 1.0012-1.1403 over Kp = 1.5e4-3e6 V/m
+sample 118: ks 0.45, zeta 0.60; design points without boundary on Kd = 0.9e5: 17 of 48; one of them in the FE model: rho 0.9979-1.1417 over Kp = 1.5e4-3e6 V/m
+sample 276: ks 0.41, zeta 1.76; design points without boundary on Kd = 0.9e5: 2 of 48; one of them in the FE model: rho 1.0013-1.1519 over Kp = 1.5e4-3e6 V/m
+sample 297: ks 0.22, zeta 0.47; design points without boundary on Kd = 0.9e5: 39 of 48; one of them in the FE model: rho 1.0379-1.1285 over Kp = 1.5e4-3e6 V/m
+sample 383: ks 0.30, zeta 0.30; design points without boundary on Kd = 0.9e5: 48 of 48; one of them in the FE model: rho 1.0388-1.1340 over Kp = 1.5e4-3e6 V/m
+7 guideway samples, ks factors 0.22-0.45; unstable at every gain in the FE model: 5
+102 s

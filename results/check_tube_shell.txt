@@ -1,0 +1,13 @@
+wall 16 mm, vacuum 0: cut-on frequency (rad/s) / lowest phase speed (m/s): n=2 43.0 / 352, n=3 121.6 / 406, n=4 233.2 / 427, n=5 377.2 / 437, n=6 553.3 / 443
+wall 16 mm, vacuum 1: cut-on frequency (rad/s) / lowest phase speed (m/s): n=2 17.3 / 226, n=3 100.7 / 372, n=4 212.8 / 410, n=5 356.9 / 427, n=6 533.1 / 437; collapse pressure 1.19 atm
+wall 22 mm, vacuum 0: cut-on frequency (rad/s) / lowest phase speed (m/s): n=2 59.1 / 413, n=3 167.2 / 476, n=4 320.7 / 500, n=5 518.6 / 512, n=6 760.8 / 520
+wall 22 mm, vacuum 1: cut-on frequency (rad/s) / lowest phase speed (m/s): n=2 48.7 / 376, n=3 156.8 / 462, n=4 310.2 / 493, n=5 508.1 / 509, n=6 750.2 / 518; collapse pressure 3.10 atm
+dynamic stiffness against the quadrature of the energy, n = 1..12, kappa = 0.05-3 1/m, up to 400 rad/s: largest relative difference 4.3e-11
+wall 16 mm, Omega/omega1 0.03: default grid against {'kmax': 20.0, 'dens': 100.0, 'per': 80}: 3.2e-05
+wall 16 mm, Omega/omega1 0.27: default grid against {'kmax': 20.0, 'dens': 100.0, 'per': 80}: 3.6e-05
+wall 22 mm, Omega/omega1 0.03: default grid against {'kmax': 20.0, 'dens': 100.0, 'per': 80}: 2.4e-05
+wall 22 mm, Omega/omega1 0.27: default grid against {'kmax': 20.0, 'dens': 100.0, 'per': 80}: 2.8e-05
+wall 16 mm, continuous line support, point load, n <= 6, vacuum 0 (Huber: critical speed 458 m/s): largest steady deflection at 438 m/s (1000 km/h is 0.63 of it); 11.93 mm at 10 m/s, equivalent beam 3.11 mm
+wall 16 mm, continuous line support, point load, n <= 6, vacuum 1 (Huber: critical speed 284 m/s): largest steady deflection at 278 m/s (1000 km/h is 1.00 of it); 36.20 mm at 10 m/s, equivalent beam 3.11 mm
+wall 22 mm, continuous line support, point load, n <= 6, vacuum 0: largest steady deflection at 510 m/s (1000 km/h is 0.54 of it); 5.45 mm at 10 m/s
+wall 22 mm, continuous line support, point load, n <= 6, vacuum 1: largest steady deflection at 466 m/s (1000 km/h is 0.60 of it); 6.81 mm at 10 m/s

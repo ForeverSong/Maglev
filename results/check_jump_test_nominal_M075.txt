@@ -1,0 +1,7 @@
+V/Vc = 0.30, nominal vehicle, Kd = 0.05-6.0e5: 120 sample-row pairs, crossings differ on 0; rows none
+V/Vc = 0.80, nominal vehicle, Kd = 0.05-6.0e5: 120 sample-row pairs, crossings differ on 0; rows none
+V/Vc = 1.25, nominal vehicle, Kd = 0.05-6.0e5: 120 sample-row pairs, crossings differ on 8; rows 0.15e5 (1), 0.2e5 (1), 0.25e5 (1), 0.3e5 (1), 0.35e5 (1), 0.4e5 (1), 0.45e5 (1), 0.5e5 (1)
+V/Vc = 0.30, 256 vehicles on the rows of the paper: 9984 sample-row pairs, crossings differ on 0; rows none
+V/Vc = 0.80, 256 vehicles on the rows of the paper: 13056 sample-row pairs, crossings differ on 0; rows none
+V/Vc = 1.25, 256 vehicles on the rows of the paper: 9472 sample-row pairs, crossings differ on 0; rows none
+27 s

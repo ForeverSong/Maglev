@@ -1,0 +1,2 @@
+41 rows, ten of them against tube_loss.py: 400 guideway samples, 2048000 boundaries; relative difference: median 5.4e-05, 99 % 1.2e-02, 99.9 % 3.7e-02, largest 7.3e-01 (g_0223.npz); above 1 %: 0.013 of the boundaries
+   differing in having a stable gain: 0; row reference other than 1 (41 rows): 0; seconds per guideway: table 110, vehicles 279 (medians)

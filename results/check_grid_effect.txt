@@ -1,0 +1,42 @@
+v030: Kd 1.00e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 -0.000 % | weight of the guideways that differ by more than 0.1 %: 8.3e-04
+v030: Kd 1.50e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 +0.000 % | weight of the guideways that differ by more than 0.1 %: 1.5e-03
+v030: Kd 2.00e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 -0.000 % | weight of the guideways that differ by more than 0.1 %: 1.1e-05
+v030: Kd 2.50e5: pooled frontier, uniform against refined grid: beta = 2 -0.000 %, beta = 3 -0.000 % | weight of the guideways that differ by more than 0.1 %: 5.9e-06
+v080: loop 0, sample 17: factors ks 0.72 EI 0.97 rhoA 0.99 zeta 0.67; weight share 3.5e-03; largest difference per row (%): 0.01 2.60 0.04 0.05 0.05 0.02 0.01 0.00 0.00 0.00 0.00
+v080: loop 0, sample 26: factors ks 0.59 EI 0.95 rhoA 1.04 zeta 0.53; weight share 1.5e-03; largest difference per row (%): 0.43 5.15 0.94 0.76 0.72 0.33 0.08 0.00 0.00 0.00 0.00
+v080: loop 0, sample 37: factors ks 1.28 EI 1.04 rhoA 0.99 zeta 0.22; weight share 1.6e-04; largest difference per row (%): 0.78 0.83 32.57 1.76 1.71 1.71 0.73 0.09 0.02 0.03 0.09
+v080: loop 0, sample 73: factors ks 0.84 EI 0.97 rhoA 1.03 zeta 0.54; weight share 3.4e-03; largest difference per row (%): 0.03 2.28 0.08 0.12 0.09 0.05 0.01 0.00 0.00 0.00 0.00
+v080: loop 0, sample 148: factors ks 1.33 EI 1.01 rhoA 1.03 zeta 0.31; weight share 7.5e-04; largest difference per row (%): 0.11 0.02 31.67 0.21 0.31 0.25 0.10 0.01 0.00 0.01 0.01
+v080: loop 0, sample 197: factors ks 0.71 EI 0.98 rhoA 1.11 zeta 0.54; weight share 1.0e-03; largest difference per row (%): 0.14 3.75 0.41 0.47 0.38 0.19 0.03 0.00 0.00 0.00 0.00
+v080: loop 1, sample 7: factors ks 1.00 EI 0.96 rhoA 0.91 zeta 0.24; weight share 1.4e-04; largest difference per row (%): 0.97 1.80 1.86 2.38 2.53 1.71 0.41 0.00 0.01 0.02 0.05
+v080: loop 1, sample 18: factors ks 0.66 EI 0.96 rhoA 0.93 zeta 0.45; weight share 1.0e-03; largest difference per row (%): 0.05 15.09 0.71 0.64 0.64 0.27 0.06 0.00 0.00 0.00 0.00
+v080: loop 1, sample 27: factors ks 0.72 EI 0.98 rhoA 0.97 zeta 0.23; weight share 1.5e-04; largest difference per row (%): 2.26 9.14 10.11 10.86 6.81 6.35 3.25 0.01 0.03 0.13 0.16
+v080: loop 1, sample 47: factors ks 0.89 EI 0.98 rhoA 1.10 zeta 0.27; weight share 1.8e-04; largest difference per row (%): 2.27 2.38 4.73 5.00 4.95 3.30 2.67 0.08 0.01 0.03 0.05
+v080: loop 1, sample 54: factors ks 0.77 EI 1.03 rhoA 1.00 zeta 0.27; weight share 5.2e-04; largest difference per row (%): 1.03 3.70 5.31 3.91 4.31 4.37 2.11 0.00 0.00 0.01 0.04
+v080: loop 1, sample 59: factors ks 0.90 EI 0.97 rhoA 1.11 zeta 0.37; weight share 5.5e-04; largest difference per row (%): 0.48 0.57 1.03 1.34 1.13 0.48 0.17 0.00 0.00 0.00 0.00
+v080: loop 1, sample 87: factors ks 1.03 EI 1.03 rhoA 1.06 zeta 0.31; weight share 8.0e-04; largest difference per row (%): 0.43 0.53 0.88 1.07 1.17 0.71 0.27 0.00 0.00 0.00 0.01
+v080: loop 1, sample 107: factors ks 0.59 EI 0.93 rhoA 1.11 zeta 0.43; weight share 1.8e-04; largest difference per row (%): 0.80 8.35 3.76 0.96 2.48 1.27 0.50 0.00 0.00 0.00 0.01
+v080: loop 1, sample 111: factors ks 0.86 EI 0.97 rhoA 0.97 zeta 0.34; weight share 1.4e-03; largest difference per row (%): 0.34 2.32 1.00 1.25 1.31 0.98 0.27 0.00 0.00 0.00 0.00
+v080: loop 1, sample 117: factors ks 0.45 EI 0.93 rhoA 1.06 zeta 0.69; weight share 3.7e-04; largest difference per row (%): 0.23 2.91 0.74 0.49 0.35 0.15 0.04 0.00 0.00 0.00 0.00
+v080: loop 1, sample 124: factors ks 0.58 EI 1.00 rhoA 0.99 zeta 0.29; weight share 2.1e-04; largest difference per row (%): 6.45 13.11 6.78 8.01 7.46 6.21 3.81 0.00 0.01 0.05 0.06
+v080: loop 1, sample 128: factors ks 0.70 EI 0.96 rhoA 1.12 zeta 0.34; weight share 1.4e-04; largest difference per row (%): 2.70 6.84 5.57 4.41 2.62 3.11 1.08 0.00 0.01 0.02 0.02
+v080: loop 1, sample 157: factors ks 1.06 EI 1.01 rhoA 1.06 zeta 0.24; weight share 2.4e-04; largest difference per row (%): 1.17 1.13 2.62 3.35 3.36 2.41 1.07 0.01 0.02 0.02 0.07
+v080: loop 1, sample 172: factors ks 1.07 EI 0.98 rhoA 1.01 zeta 0.33; weight share 1.6e-03; largest difference per row (%): 0.08 0.15 28.01 0.55 0.63 0.37 0.10 0.00 0.00 0.00 0.01
+v080: loop 1, sample 181: factors ks 1.36 EI 1.01 rhoA 1.01 zeta 0.27; weight share 4.3e-04; largest difference per row (%): 0.19 0.16 41.95 0.40 0.48 0.39 1.34 0.02 0.01 0.01 0.02
+v080: loop 1, sample 189: factors ks 0.53 EI 1.06 rhoA 1.01 zeta 0.76; weight share 1.8e-03; largest difference per row (%): 0.05 1.50 0.13 0.14 0.09 0.03 0.01 0.00 0.00 0.00 0.00
+v080: loop 1, sample 199: factors ks 0.67 EI 1.04 rhoA 1.10 zeta 0.31; weight share 1.4e-04; largest difference per row (%): 4.24 5.43 6.76 4.65 5.54 4.11 2.75 0.00 0.00 0.03 0.04
+v080: Kd 1.00e5: pooled frontier, uniform against refined grid: beta = 2 -0.000 %, beta = 3 -0.000 % | weight of the guideways that differ by more than 0.1 %: 1.1e-02
+v080: Kd 1.50e5: pooled frontier, uniform against refined grid: beta = 2 -0.000 %, beta = 3 +0.000 % | weight of the guideways that differ by more than 0.1 %: 3.8e-02
+v080: Kd 2.00e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 +0.000 % | weight of the guideways that differ by more than 0.1 %: 4.3e-02
+v080: Kd 2.50e5: pooled frontier, uniform against refined grid: beta = 2 -0.016 %, beta = 3 -0.064 % | weight of the guideways that differ by more than 0.1 %: 5.7e-02
+v080: Kd 3.00e5: pooled frontier, uniform against refined grid: beta = 2 -0.028 %, beta = 3 -0.165 % | weight of the guideways that differ by more than 0.1 %: 4.6e-02
+v080: Kd 3.50e5: pooled frontier, uniform against refined grid: beta = 2 -0.008 %, beta = 3 -0.063 % | weight of the guideways that differ by more than 0.1 %: 3.3e-02
+v080: Kd 4.00e5: pooled frontier, uniform against refined grid: beta = 2 -0.000 %, beta = 3 +0.000 % | weight of the guideways that differ by more than 0.1 %: 9.1e-03
+v080: Kd 4.50e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 -0.000 % | weight of the guideways that differ by more than 0.1 %: 3.3e-05
+v080: Kd 5.00e5: pooled frontier, uniform against refined grid: beta = 2 -0.000 %, beta = 3 +0.000 % | weight of the guideways that differ by more than 0.1 %: 3.9e-05
+v080: Kd 5.50e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 +0.000 % | weight of the guideways that differ by more than 0.1 %: 2.3e-04
+v080: Kd 6.00e5: pooled frontier, uniform against refined grid: beta = 2 +0.000 %, beta = 3 +0.005 % | weight of the guideways that differ by more than 0.1 %: 2.4e-04
+nominal, Kd 5.0e5: upper end at 0.10 Vc (N = 12) 5.809e+07, at 0.15 Vc (N = 8) 5.829e+07, (N = 12) 5.829e+07; ratio 0.10/0.15: 0.9966
+nominal, Kd 5.5e5: upper end at 0.10 Vc (N = 12) 6.610e+07, at 0.15 Vc (N = 8) 6.655e+07, (N = 12) 6.655e+07; ratio 0.10/0.15: 0.9933
+nominal, Kd 6.0e5: upper end at 0.10 Vc (N = 12) 7.474e+07, at 0.15 Vc (N = 8) 7.529e+07, (N = 12) 7.529e+07; ratio 0.10/0.15: 0.9926
+nominal, Kd 7.0e5: upper end at 0.10 Vc (N = 12) 9.367e+07, at 0.15 Vc (N = 8) 9.415e+07, (N = 12) 9.423e+07; ratio 0.10/0.15: 0.9949

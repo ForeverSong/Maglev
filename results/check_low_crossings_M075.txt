@@ -1,0 +1,13 @@
+v030: 107 guideway samples (ks 0.22-2.71, zeta 0.12-3.24), 5 vehicles, 17 rows
+   N = 0 for all samples and vehicles on 17 of 17 rows
+v080: 107 guideway samples (ks 0.22-2.71, zeta 0.12-3.24), 5 vehicles, 41 rows
+   N = 0 for all samples and vehicles on 41 of 41 rows
+v125: 600 guideway samples (ks 0.22-3.50, zeta 0.12-5.97), 5 vehicles, 29 rows
+   Kd=1.50e4: unstable just above the divergence boundary for some of the vehicles on 5 samples, weight 9.0e-05; of these with a further destabilising crossing above (would be taken as the boundary) 0, weight 0.0e+00; ks 0.36-0.56, zeta 0.29-0.40
+   Kd=2.00e4: unstable just above the divergence boundary for some of the vehicles on 48 samples, weight 2.8e-02; of these with a further destabilising crossing above (would be taken as the boundary) 0, weight 0.0e+00; ks 0.28-1.07, zeta 0.14-1.47
+   Kd=9.00e4: unstable just above the divergence boundary for some of the vehicles on 5 samples, weight 2.0e-05; of these with a further destabilising crossing above (would be taken as the boundary) 0, weight 0.0e+00; ks 0.22-0.45, zeta 0.29-0.60
+   Kd=10.00e4: unstable just above the divergence boundary for some of the vehicles on 3 samples, weight 2.3e-07; of these with a further destabilising crossing above (would be taken as the boundary) 0, weight 0.0e+00; ks 0.22-0.44, zeta 0.30-0.48
+   Kd=11.00e4: unstable just above the divergence boundary for some of the vehicles on 1 samples, weight 2.4e-08; of these with a further destabilising crossing above (would be taken as the boundary) 0, weight 0.0e+00; ks 0.30-0.30, zeta 0.30-0.30
+   Kd=12.00e4: unstable just above the divergence boundary for some of the vehicles on 1 samples, weight 2.4e-08; of these with a further destabilising crossing above (would be taken as the boundary) 0, weight 0.0e+00; ks 0.30-0.30, zeta 0.30-0.30
+   Kd=13.00e4: unstable just above the divergence boundary for some of the vehicles on 1 samples, weight 2.4e-08; of these with a further destabilising crossing above (would be taken as the boundary) 1, weight 2.4e-08; ks 0.30-0.30, zeta 0.30-0.30
+   N = 0 for all samples and vehicles on 22 of 29 rows

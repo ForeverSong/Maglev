@@ -1,0 +1,8 @@
+wall 22 mm, single mass, ideal voltage: weighted share of the vehicles without an upper end, largest over the rows 9.9e-05
+wall 22 mm, suspension, amplifier lag 0.2 ms: weighted share of the vehicles without an upper end, largest over the rows 0.0e+00
+wall 22 mm, suspension, current command 1 ms: weighted share of the vehicles without an upper end, largest over the rows 0.0e+00
+wall 16 mm, single mass, ideal voltage: weighted share of the vehicles without an upper end, largest over the rows 3.9e-04
+wall 16 mm, suspension, amplifier lag 0.2 ms: weighted share of the vehicles without an upper end, largest over the rows 5.2e-05
+wall 16 mm, suspension, current command 1 ms: weighted share of the vehicles without an upper end, largest over the rows 9.0e-05
+   row 1: pooled upper frontier 1245 A/m, lower beta = 3 frontier over the divergence boundary 1.102 (median lower end 1225); guideways with vehicles below the upper one: sample 130, E x 0.864, weight 4.3e-03; sample 344, E x 0.883, weight 2.1e-05
+   row 2: pooled upper frontier 1275 A/m, lower beta = 3 frontier over the divergence boundary 1.103 (median lower end 1225); guideways with vehicles below the upper one: sample 130, E x 0.864, weight 4.3e-03; sample 344, E x 0.883, weight 2.1e-05

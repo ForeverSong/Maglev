@@ -1,0 +1,45 @@
+nominal guideway, V/Vc = 0.80; upper end Kp* (V/m) of the stable interval and frequency Omega*/omega1 of the crossing
+   Kd (1e5 V s/m)       2.25      2.40      2.75      3.20      3.75      4.25      4.75      5.25      5.75
+   full     Kp*    2.522e+07 2.810e+07 3.418e+07 4.166e+07 5.106e+07 5.839e+07 5.363e+07 4.890e+07 4.861e+07
+   full     Omega*     0.366     0.334     0.268     0.193     0.109     0.029     0.035     0.066     0.091
+   direct   Kp*    2.490e+07 2.780e+07 3.393e+07 4.148e+07 5.098e+07 5.838e+07 5.365e+07 4.907e+07 4.895e+07
+   direct   Omega*     0.367     0.334     0.268     0.194     0.109     0.029     0.035     0.066     0.091
+   real     Kp*    3.396e+05 3.615e+05 4.124e+05 4.780e+05 5.581e+05 6.309e+05 7.037e+05 7.766e+05 8.494e+05
+   real     Omega*     0.463     0.439     0.379     0.301     0.215     0.142     0.068     0.038     0.076
+   rigid    Kp*    3.396e+05 3.615e+05 4.124e+05 4.780e+05 5.581e+05 6.309e+05 7.037e+05 7.766e+05 8.494e+05
+   rigid    Omega*     0.447     0.429     0.389     0.341     0.286     0.240     0.197     0.156     0.116
+   Routh-Hurwitz   3.396e+05 3.615e+05 4.124e+05 4.780e+05 5.581e+05 6.309e+05 7.037e+05 7.766e+05 8.494e+05
+   direct   / full      0.987     0.989     0.993     0.996     0.998     1.000     1.000     1.004     1.007  | range 0.987-1.007
+   real     / full      0.013     0.013     0.012     0.011     0.011     0.011     0.013     0.016     0.017  | range 0.011-0.017
+   rigid    / full      0.013     0.013     0.012     0.011     0.011     0.011     0.013     0.016     0.017  | range 0.011-0.017
+   energy taken by the beam positive at 1353 of 1353 stored frequencies (|omega| up to 5.5 omega1)
+nominal guideway, V/Vc = 0.30; upper end Kp* (V/m) of the stable interval and frequency Omega*/omega1 of the crossing
+   Kd (1e5 V s/m)       2.00      2.10      2.20      2.30      2.40      2.50
+   full     Kp*    1.083e+07 1.068e+07 1.071e+07 1.089e+07 1.121e+07 1.164e+07
+   full     Omega*     0.180     0.160     0.138     0.117     0.094     0.072
+   direct   Kp*    1.272e+07 1.219e+07 1.194e+07 1.190e+07 1.201e+07 1.224e+07
+   direct   Omega*     0.150     0.128     0.107     0.085     0.063     0.040
+   real     Kp*    3.032e+05 3.178e+05 3.323e+05 3.469e+05 3.615e+05 3.760e+05
+   real     Omega*     0.382     0.162     0.133     0.108     0.085     0.061
+   rigid    Kp*    3.032e+05 3.178e+05 3.323e+05 3.469e+05 3.615e+05 3.760e+05
+   rigid    Omega*     0.390     0.424     0.457     0.490     0.478     0.446
+   Routh-Hurwitz   3.032e+05 3.178e+05 3.323e+05 3.469e+05 3.615e+05 3.760e+05
+   direct   / full      1.175     1.142     1.116     1.093     1.071     1.051  | range 1.051-1.175
+   real     / full      0.028     0.030     0.031     0.032     0.032     0.032  | range 0.028-0.032
+   rigid    / full      0.028     0.030     0.031     0.032     0.032     0.032  | range 0.028-0.032
+   energy taken by the beam positive at 1353 of 1353 stored frequencies (|omega| up to 5.5 omega1)
+nominal guideway, V/Vc = 1.25; upper end Kp* (V/m) of the stable interval and frequency Omega*/omega1 of the crossing
+   Kd (1e5 V s/m)       0.90      1.20      1.50      1.80      2.10      2.40      2.70      3.00
+   full     Kp*    8.446e+05 1.933e+06 3.632e+06 6.081e+06 9.460e+06 1.401e+07 2.002e+07 2.783e+07
+   full     Omega*     0.211     0.241     0.269     0.296     0.322     0.349     0.377     0.409
+   direct   Kp*    8.403e+05 1.914e+06 3.581e+06 5.972e+06 9.249e+06 1.362e+07 1.934e+07 2.667e+07
+   direct   Omega*     0.211     0.242     0.269     0.296     0.321     0.347     0.375     0.404
+   real     Kp*    1.430e+05 1.867e+05 2.303e+05 2.740e+05 3.177e+05 3.614e+05 4.051e+05 4.488e+05
+   real     Omega*     0.210     0.240     0.266     0.290     0.312     0.333     0.353     0.373
+   rigid    Kp*    1.430e+05 1.867e+05 2.304e+05 2.740e+05 3.177e+05 3.614e+05 4.051e+05 4.488e+05
+   rigid    Omega*     0.224     0.258     0.289     0.316     0.342     0.365     0.387     0.408
+   Routh-Hurwitz   1.430e+05 1.867e+05 2.304e+05 2.741e+05 3.178e+05 3.615e+05 4.052e+05 4.488e+05
+   direct   / full      0.995     0.990     0.986     0.982     0.978     0.972     0.966     0.958  | range 0.958-0.995
+   real     / full      0.169     0.097     0.063     0.045     0.034     0.026     0.020     0.016  | range 0.016-0.169
+   rigid    / full      0.169     0.097     0.063     0.045     0.034     0.026     0.020     0.016  | range 0.016-0.169
+   energy taken by the beam positive at 1320 of 1353 stored frequencies (|omega| up to 5.5 omega1)

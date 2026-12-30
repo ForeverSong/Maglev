@@ -1,0 +1,29 @@
+nominal guideway, V/Vc = 0.30: 6 cases, upper end of the window 1.63e+04-4.95e+04 V/m; lost by the former test in 0; FE boundary against classifier -0.03 to +0.03 %, not bracketed 0; largest rho at the middle of the window 0.9811
+nominal guideway, V/Vc = 0.80: 6 cases, upper end of the window 1.66e+04-8.81e+04 V/m; lost by the former test in 0; FE boundary against classifier -0.15 to +0.16 %, not bracketed 0; largest rho at the middle of the window 0.9923
+nominal guideway, V/Vc = 1.25: 12 cases, upper end of the window 1.62e+04-1.53e+05 V/m; lost by the former test in 11; FE boundary against classifier -0.18 to +0.50 %, not bracketed 0; largest rho at the middle of the window 0.9958
+guideway samples without boundary before, Kd = 0.9e5: 48 cases, upper end of the window 3.56e+05-6.02e+05 V/m; lost by the former test in 48; FE boundary against classifier -1.57 to +0.73 %, not bracketed 0; largest rho at the middle of the window 0.9931
+   V/Vc = 0.30, Kd = 0.3e4: window 1.190-1.628e4 V/m (former test 1.628e4), FE +0.03 %
+   V/Vc = 0.30, Kd = 0.5e4: window 1.190-1.928e4 V/m (former test 1.928e4), FE +0.02 %
+   V/Vc = 0.30, Kd = 0.7e4: window 1.190-2.238e4 V/m (former test 2.238e4), FE +0.02 %
+   V/Vc = 0.30, Kd = 1.0e4: window 1.190-2.736e4 V/m (former test 2.736e4), FE +0.00 %
+   V/Vc = 0.30, Kd = 1.5e4: window 1.190-3.703e4 V/m (former test 3.703e4), FE -0.01 %
+   V/Vc = 0.30, Kd = 2.0e4: window 1.190-4.949e4 V/m (former test 4.949e4), FE -0.03 %
+   V/Vc = 0.80, Kd = 0.3e4: window 1.190-1.659e4 V/m (former test 1.659e4), FE +0.16 %
+   V/Vc = 0.80, Kd = 0.5e4: window 1.190-2.053e4 V/m (former test 2.053e4), FE +0.03 %
+   V/Vc = 0.80, Kd = 0.7e4: window 1.190-2.529e4 V/m (former test 2.529e4), FE +0.07 %
+   V/Vc = 0.80, Kd = 1.0e4: window 1.190-3.445e4 V/m (former test 3.445e4), FE -0.00 %
+   V/Vc = 0.80, Kd = 1.5e4: window 1.190-5.616e4 V/m (former test 5.616e4), FE -0.04 %
+   V/Vc = 0.80, Kd = 2.0e4: window 1.190-8.813e4 V/m (former test 8.813e4), FE -0.15 %
+   V/Vc = 1.25, Kd = 0.3e4: window 1.190-1.618e4 V/m (former test 1.618e4), FE +0.07 %
+   V/Vc = 1.25, Kd = 0.5e4: window 1.190-1.876e4 V/m (former test nane4), FE +0.50 %
+   V/Vc = 1.25, Kd = 0.7e4: window 1.190-2.121e4 V/m (former test nane4), FE +0.49 %
+   V/Vc = 1.25, Kd = 1.0e4: window 1.190-2.462e4 V/m (former test nane4), FE +0.16 %
+   V/Vc = 1.25, Kd = 1.5e4: window 1.190-2.971e4 V/m (former test nane4), FE +0.24 %
+   V/Vc = 1.25, Kd = 2.0e4: window 1.190-3.513e4 V/m (former test nane4), FE +0.34 %
+   V/Vc = 1.25, Kd = 2.5e4: window 1.190-4.216e4 V/m (former test nane4), FE +0.30 %
+   V/Vc = 1.25, Kd = 3.0e4: window 1.190-5.233e4 V/m (former test nane4), FE +0.02 %
+   V/Vc = 1.25, Kd = 3.5e4: window 1.190-6.706e4 V/m (former test nane4), FE -0.09 %
+   V/Vc = 1.25, Kd = 4.0e4: window 1.190-8.789e4 V/m (former test nane4), FE -0.13 %
+   V/Vc = 1.25, Kd = 4.5e4: window 1.190-11.624e4 V/m (former test nane4), FE -0.16 %
+   V/Vc = 1.25, Kd = 5.0e4: window 1.190-15.327e4 V/m (former test nane4), FE -0.18 %
+280 s

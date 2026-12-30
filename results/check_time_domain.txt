@@ -1,0 +1,3 @@
+192 gain pairs, 113 with contact, 115 unstable by the classifier; the two agree at 190
+  disagreement at Kp=5.25e+07, Kd=5.25e+05: 2 unstable exponents, simulation without contact, largest gap perturbation 2.7 mm
+  disagreement at Kp=5.25e+07, Kd=5.75e+05: 2 unstable exponents, simulation without contact, largest gap perturbation 2.0 mm

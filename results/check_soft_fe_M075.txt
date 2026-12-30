@@ -1,0 +1,12 @@
+sample 400: classifier boundary 3.776e+05 V/m, with the refined Omega grid 3.733e+05 V/m (-1.16 %)
+   FE with 4 elements, 160 steps, absorbing layer 40 from 0.5: ln rho at 0.95, 1, 1.05 times the refined boundary -0.001677 -0.000714 +0.000248; FE boundary +3.71 %
+   FE with 4 elements, 320 steps, absorbing layer 40 from 0.5: ln rho at 0.95, 1, 1.05 times the refined boundary -0.001672 -0.000709 +0.000253; FE boundary +3.68 %
+   FE with 4 elements, 160 steps, absorbing layer 20 from 0.3: ln rho at 0.95, 1, 1.05 times the refined boundary -0.002028 -0.001059 -0.000090; FE boundary +5.47 %
+   FE with 4 elements, 160 steps, absorbing layer 80 from 0.5: ln rho at 0.95, 1, 1.05 times the refined boundary -0.001849 -0.000883 +0.000082; FE boundary +4.57 %
+   FE with 6 elements, 240 steps, absorbing layer 40 from 0.5: ln rho at 0.95, 1, 1.05 times the refined boundary -0.001447 -0.000486 +0.000476; FE boundary +2.53 %
+   FE boundary +2.5 to +5.5 % (largest shift from the first setting 1.8 %); largest |ln rho| at the refined boundary 1.1e-03; largest change of ln rho over 10 % of gain 1.9e-03
+sample 317: classifier boundary 2.574e+05 V/m, with the refined Omega grid 2.521e+05 V/m (-2.07 %)
+   FE with 4 elements, 160 steps, absorbing layer 40 from 0.5: ln rho at 0.95, 1, 1.05 times the refined boundary -0.000439 +0.000168 +0.000775; FE boundary -1.39 %
+   FE with 4 elements, 160 steps, absorbing layer 20 from 0.3: ln rho at 0.95, 1, 1.05 times the refined boundary -0.002507 -0.001872 -0.001236; FE boundary +14.72 %
+   FE with 6 elements, 240 steps, absorbing layer 40 from 0.5: ln rho at 0.95, 1, 1.05 times the refined boundary -0.000152 +0.000454 +0.001060; FE boundary -3.74 %
+   FE boundary -3.7 to +14.7 % (largest shift from the first setting 16.1 %); largest |ln rho| at the refined boundary 1.9e-03; largest change of ln rho over 10 % of gain 1.3e-03

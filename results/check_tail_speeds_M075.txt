@@ -1,0 +1,11 @@
+row reference at V/Vc = 1.25: 101 of 600 guideway samples have an own V/Vc above 1.40 (largest 1.86), five vehicles each
+  Kd=0.90e5: boundary found although the column count differs from the row reference for 0 samples (weight 0.0e+00, of which not already counted as failed 0.0e+00); no boundary for 5 samples (weight 2.0e-05)
+  Kd=1.00e5: boundary found although the column count differs from the row reference for 0 samples (weight 0.0e+00, of which not already counted as failed 0.0e+00); no boundary for 3 samples (weight 2.3e-07)
+  Kd=1.10e5: boundary found although the column count differs from the row reference for 0 samples (weight 0.0e+00, of which not already counted as failed 0.0e+00); no boundary for 1 samples (weight 2.4e-08)
+  Kd=1.20e5: boundary found although the column count differs from the row reference for 0 samples (weight 0.0e+00, of which not already counted as failed 0.0e+00); no boundary for 1 samples (weight 2.4e-08)
+  Kd=1.30e5: boundary found although the column count differs from the row reference for 0 samples (weight 0.0e+00, of which not already counted as failed 0.0e+00); no boundary for 1 samples (weight 2.4e-08)
+  rows on which the row reference is confirmed for all of them: Kd = 0.90, 1.00, 1.10, 1.20, 1.30, 1.40, 1.50, 1.60, 1.70, 1.80, 1.90, 2.00, 2.10, 2.20, 2.30, 2.40, 2.50, 2.60, 2.70, 2.80, 2.90, 3.00, 3.10
+FE check v125: 21 combinations of row and governing guideway sample (nominal vehicle): FE against classifier -3.42 to +2.51 %, median |diff| 0.08 %, not bracketed 0; unstable at half the gain 0; ks 0.45-2.05, zeta 0.69-2.86, rhoA 0.98-1.14
+FE check v030: 6 combinations of row and governing guideway sample (nominal vehicle): FE against classifier -0.74 to +0.57 %, median |diff| 0.42 %, not bracketed 0; unstable at half the gain 0; ks 0.73-1.16, zeta 0.26-0.46, rhoA 1.02-1.13
+FE check v030d: 15 combinations of row and governing guideway sample (nominal vehicle): FE against classifier -1.34 to +0.39 %, median |diff| 0.39 %, not bracketed 0; unstable at half the gain 0; ks 0.88-1.36, zeta 0.22-0.69, rhoA 0.86-1.14
+538 s with 7 processes

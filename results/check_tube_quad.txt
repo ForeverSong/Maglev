@@ -1,0 +1,9 @@
+adaptive quadrature against the stored boundaries of tube_loss.py (24 vehicles, 10 rows)
+   tolerance 4e-03, g_0003.npz: table 56 s, 14452 nodes per frequency; largest and median change of Kp* 6.7e-02, 2.1e-04; differing in having a stable gain: 0
+   tolerance 4e-03, g_0057.npz: table 56 s, 14446 nodes per frequency; largest and median change of Kp* 3.5e-02, 1.9e-04; differing in having a stable gain: 0
+   tolerance 4e-03, g_0211.npz: table 63 s, 16378 nodes per frequency; largest and median change of Kp* 9.7e-02, 3.3e-04; differing in having a stable gain: 0
+   tolerance 4e-03, g_0340.npz: table 53 s, 13701 nodes per frequency; largest and median change of Kp* 4.9e-03, 6.4e-05; differing in having a stable gain: 0
+   tolerance 2e-04, g_0003.npz: table 98 s, 26639 nodes per frequency; largest and median change of Kp* 6.4e-03, 4.3e-05; differing in having a stable gain: 0
+   tolerance 2e-04, g_0057.npz: table 95 s, 25927 nodes per frequency; largest and median change of Kp* 6.0e-03, 4.6e-05; differing in having a stable gain: 0
+   tolerance 2e-04, g_0211.npz: table 113 s, 30670 nodes per frequency; largest and median change of Kp* 1.9e-02, 4.9e-05; differing in having a stable gain: 0
+   tolerance 2e-04, g_0340.npz: table 90 s, 24525 nodes per frequency; largest and median change of Kp* 1.7e-03, 1.1e-05; differing in having a stable gain: 0

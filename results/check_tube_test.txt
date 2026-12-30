@@ -1,0 +1,6 @@
+wall 22 mm: 6.71 mm under 7650 kg, 4.65 Hz (cut-on 7.75 Hz), damping ratio 0.0070
+   elasticities of (d, f, x) with respect to ks, EI, rhoA, zeta: +0.000 +0.004 +0.007; -1.315 +0.699 +0.252; +0.000 -0.500 -0.500; +0.000 +0.000 +1.000
+   convergence: d +1.0e-06 (J), +7.6e-11 (q); f -8.2e-06
+wall 16 mm: 36.68 mm under 7650 kg, 1.77 Hz (cut-on 2.76 Hz), damping ratio 0.0114
+   elasticities of (d, f, x) with respect to ks, EI, rhoA, zeta: -0.000 +0.000 +0.001; -4.363 +2.998 -2.258; +0.000 -0.500 -0.500; +0.000 +0.000 +1.000
+   convergence: d +2.2e-06 (J), +5.1e-11 (q); f -1.7e-06

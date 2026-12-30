@@ -1,0 +1,7 @@
+M075_v030: 7 unaffected guideway samples repeated, 48 vehicles on all rows: largest relative difference of Kp* 0.0e+00
+M075: 7 unaffected guideway samples repeated, 48 vehicles on all rows: largest relative difference of Kp* 0.0e+00
+M075_tailIS: 7 unaffected guideway samples repeated, 48 vehicles on all rows: largest relative difference of Kp* 0.0e+00
+M075_v030_tailIS: 7 unaffected guideway samples repeated, 48 vehicles on all rows: largest relative difference of Kp* 0.0e+00
+M075_v125: 14 unaffected guideway samples repeated, 48 vehicles on all rows: largest relative difference of Kp* 0.0e+00
+M075_v125_tailIS: 14 unaffected guideway samples repeated, 48 vehicles on all rows: largest relative difference of Kp* 0.0e+00
+200 s

@@ -1,0 +1,12 @@
+v030 record of damping ratio, error 0.20: median margin 27.0 %
+v030 record of zeta, error 0.20:          median margin 29.6 %
+v030 record of damping ratio, error 0.03: median margin 22.9 %
+v030 record of zeta, error 0.03:          median margin 25.5 %
+v080 record of damping ratio, error 0.20: median margin 26.9 %
+v080 record of zeta, error 0.20:          median margin 27.2 %
+v080 record of damping ratio, error 0.03: median margin 24.7 %
+v080 record of zeta, error 0.03:          median margin 26.6 %
+v125 record of damping ratio, error 0.20: median margin 35.9 %
+v125 record of zeta, error 0.20:          median margin 37.9 %
+v125 record of damping ratio, error 0.03: median margin 34.6 %
+v125 record of zeta, error 0.03:          median margin 37.5 %

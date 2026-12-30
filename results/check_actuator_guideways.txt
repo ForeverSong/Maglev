@@ -1,0 +1,25 @@
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  48, ks 1.81 rhoA 1.03 zeta 0.60, classifier limit 4.316 I0/gap, FE rho at 5 I0/gap 1.0078
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  72, ks 1.59 rhoA 0.96 zeta 1.03, classifier limit 4.511 I0/gap, FE rho at 5 I0/gap 1.0047
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  71, ks 1.53 rhoA 1.01 zeta 1.02, classifier limit 4.618 I0/gap, FE rho at 5 I0/gap 1.0034
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  78, ks 1.35 rhoA 0.92 zeta 1.63, classifier limit 4.903 I0/gap, FE rho at 5 I0/gap 1.0008
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  10, ks 1.45 rhoA 0.97 zeta 1.36, classifier limit 4.886 I0/gap, FE rho at 5 I0/gap 1.0010
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  61, ks 1.47 rhoA 0.91 zeta 0.72, classifier limit 4.955 I0/gap, FE rho at 5 I0/gap 1.0004
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample 115, ks 0.71 rhoA 1.00 zeta 0.97, classifier limit 38.95 I0/gap, FE rho at 5 I0/gap 0.9758
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample 182, ks 0.63 rhoA 1.04 zeta 1.07, classifier limit 36.15 I0/gap, FE rho at 5 I0/gap 0.9778
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample 197, ks 0.71 rhoA 1.11 zeta 0.54, classifier limit 36.89 I0/gap, FE rho at 5 I0/gap 0.9796
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  14, ks 0.63 rhoA 1.11 zeta 0.74, classifier limit 35.32 I0/gap, FE rho at 5 I0/gap 0.9808
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample  30, ks 0.74 rhoA 0.99 zeta 0.67, classifier limit 40.44 I0/gap, FE rho at 5 I0/gap 0.9741
+v080, lag 2 ms, Kd 7 ms I0/gap (17 of 200 samples below 5): sample 155, ks 1.20 rhoA 0.97 zeta 0.95, classifier limit 50.25 I0/gap, FE rho at 5 I0/gap 0.9941
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 167, ks 0.53 rhoA 0.97 zeta 0.76, classifier limit 4.574 I0/gap, FE rho at 5 I0/gap 1.0044
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 184, ks 0.58 rhoA 1.12 zeta 1.13, classifier limit 4.925 I0/gap, FE rho at 5 I0/gap 1.0008
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample  99, ks 0.45 rhoA 0.94 zeta 1.19, classifier limit 4.658 I0/gap, FE rho at 5 I0/gap 1.0043
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample  20, ks 0.60 rhoA 1.05 zeta 0.81, classifier limit 4.715 I0/gap, FE rho at 5 I0/gap 1.0031
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample  14, ks 0.63 rhoA 1.11 zeta 0.74, classifier limit 4.702 I0/gap, FE rho at 5 I0/gap 1.0042
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 197, ks 0.71 rhoA 1.11 zeta 0.54, classifier limit 4.641 I0/gap, FE rho at 5 I0/gap 1.0029
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample  89, ks 1.01 rhoA 0.95 zeta 0.95, classifier limit 114.8 I0/gap, FE rho at 5 I0/gap 0.9854
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 101, ks 1.09 rhoA 0.90 zeta 1.17, classifier limit 119.5 I0/gap, FE rho at 5 I0/gap 0.9821
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 130, ks 0.95 rhoA 1.01 zeta 1.03, classifier limit 6.694 I0/gap, FE rho at 5 I0/gap 0.9911
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 165, ks 0.96 rhoA 0.95 zeta 0.45, classifier limit 111.2 I0/gap, FE rho at 5 I0/gap 0.9855
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 160, ks 1.24 rhoA 0.99 zeta 1.17, classifier limit 117 I0/gap, FE rho at 5 I0/gap 0.9842
+v125, lag 1 ms, Kd 7 ms I0/gap (7 of 200 samples below 5): sample 185, ks 0.85 rhoA 0.97 zeta 0.68, classifier limit 110.5 I0/gap, FE rho at 5 I0/gap 0.9848
+24 of 24 samples: FE model and classifier agree on stability at 5 I0/gap

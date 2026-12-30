@@ -1,0 +1,16 @@
+reference    0.3, ks and zeta x 1.00, {'uniform': 12001, 'old': 12001}: H 3.0e-13, cp 1.6e-12, boundary 7.5e-15 | table 2.1 s, reference 18.5 s
+reference    0.8, ks and zeta x 1.00, {'uniform': 12001, 'old': 12001}: H 7.4e-14, cp 5.7e-14, boundary 5.3e-14 | table 2.2 s, reference 19.1 s
+tube        1000, ks and zeta x 1.00, {'uniform': 12001, 'old': 12001}: H 3.5e-12, cp 2.1e-14, boundary 5.3e-13 | table 1.9 s, reference 18.8 s
+reference   0.15, ks and zeta x 1.00, {'old': 12001}                  : H 9.7e-11, cp 2.4e-07, boundary 1.6e-10 | table 2.3 s, reference 18.4 s
+reference    0.3, ks and zeta x 1.00, {'old': 12001}                  : H 4.2e-10, cp 1.4e-07, boundary 1.7e-10 | table 2.5 s, reference 18.2 s
+reference    0.8, ks and zeta x 1.00, {'old': 12001}                  : H 6.7e-08, cp 6.0e-09, boundary 7.0e-08 | table 2.6 s, reference 17.9 s
+reference    0.1, ks and zeta x 0.40, {}                              : H 7.8e-06, cp 9.8e-06, boundary 4.5e-06 | table 2.3 s, reference 11.5 s
+reference    0.1, ks and zeta x 1.00, {}                              : H 1.0e-11, cp 1.4e-05, boundary 4.9e-14 | table 2.3 s, reference 11.4 s
+reference    0.3, ks and zeta x 0.40, {}                              : H 1.4e-10, cp 5.7e-06, boundary 8.8e-13 | table 2.4 s, reference 12.1 s
+reference    0.3, ks and zeta x 1.00, {}                              : H 1.0e-11, cp 6.3e-06, boundary 4.0e-13 | table 2.5 s, reference 12.2 s
+reference    0.8, ks and zeta x 0.40, {}                              : H 2.6e-10, cp 3.5e-06, boundary 2.4e-13 | table 2.9 s, reference 13.0 s
+reference    0.8, ks and zeta x 1.00, {}                              : H 2.3e-11, cp 1.1e-07, boundary 6.2e-14 | table 2.9 s, reference 12.6 s
+tube         300, ks and zeta x 0.40, {}                              : H 5.2e-02, cp 9.0e-05, boundary 1.9e-01 | table 2.1 s, reference 11.1 s
+tube         300, ks and zeta x 1.00, {}                              : H 8.6e-04, cp 5.0e-06, boundary 7.1e-03 | table 2.3 s, reference 11.9 s
+tube        1000, ks and zeta x 0.40, {}                              : H 6.5e-03, cp 6.0e-07, boundary 1.1e-02 | table 2.3 s, reference 12.0 s
+tube        1000, ks and zeta x 1.00, {}                              : H 3.0e-07, cp 1.4e-06, boundary 4.3e-07 | table 2.5 s, reference 11.9 s

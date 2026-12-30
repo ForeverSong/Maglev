@@ -1,0 +1,22 @@
+tube, configuration 0: Kd 2e+04: stable 1.190e+04-3.678e+05, Omega*/omega1 0.41, FE boundary +1.30 %, rho at the geometric mean 0.9839
+tube, configuration 0: Kd 4e+04: stable 1.190e+04-1.035e+06, Omega*/omega1 0.14, FE boundary -0.57 %, rho at the geometric mean 0.9838
+tube, configuration 0: Kd 6e+04: stable 1.190e+04-1.946e+06, Omega*/omega1 0.07, FE boundary -1.04 %, rho at the geometric mean 0.9838
+tube, configuration 0: Kd 1e+05: stable 1.190e+04-4.564e+06, Omega*/omega1 0.41, FE boundary -1.96 %, rho at the geometric mean 0.9837
+tube, configuration 1: Kd 2e+04: stable 1.190e+04-2.582e+05, Omega*/omega1 0.10, FE boundary +0.17 %, rho at the geometric mean 0.9818
+tube, configuration 1: Kd 4e+04: stable 1.190e+04-6.779e+05, Omega*/omega1 0.28, FE boundary -0.12 %, rho at the geometric mean 0.9818
+tube, configuration 1: Kd 6e+04: stable 1.190e+04-1.221e+06, Omega*/omega1 0.42, FE boundary -0.55 %, rho at the geometric mean 0.9818
+tube, configuration 1: Kd 1e+05: stable 1.190e+04-2.490e+06, Omega*/omega1 0.06, FE boundary +0.33 %, rho at the geometric mean 0.9818
+tube, configuration 2: Kd 6.125: stable 1.225e+03-1.613e+04, Omega*/omega1 0.03, FE boundary +2.46 %, rho at the geometric mean 0.9818
+tube, configuration 2: Kd 12.25: stable 1.225e+03-2.764e+04, Omega*/omega1 0.28, FE boundary -2.33 %, rho at the geometric mean 0.9818
+tube, configuration 2: Kd 24.5: stable 1.225e+03-4.749e+04, Omega*/omega1 0.38, FE boundary -2.99 %, rho at the geometric mean 0.9818
+V/Vc 0.35: Kd 2.5e+05: stable 1.190e+04-1.185e+07, Omega*/omega1 0.30, FE boundary -0.41 %, rho at the geometric mean 0.9410
+V/Vc 0.35: Kd 3e+05: stable 1.190e+04-1.390e+07, Omega*/omega1 0.22, FE boundary -0.41 %, rho at the geometric mean 0.9465
+V/Vc 0.35: Kd 4e+05: stable 1.190e+04-2.576e+07, Omega*/omega1 0.03, FE boundary -0.39 %, rho at the geometric mean 0.9450
+V/Vc 0.50: Kd 3.5e+05: stable 1.190e+04-1.871e+07, Omega*/omega1 0.39, FE boundary -0.66 %, rho at the geometric mean 0.9623
+V/Vc 0.50: Kd 4e+05: stable 1.190e+04-2.075e+07, Omega*/omega1 0.44, FE boundary -0.61 %, rho at the geometric mean 0.9651
+V/Vc 0.50: Kd 5e+05: stable 1.190e+04-3.360e+07, Omega*/omega1 0.47, FE boundary -0.46 %, rho at the geometric mean 0.9643
+V/Vc 0.65: Kd 5e+05: stable 1.189e+04-3.225e+07, Omega*/omega1 0.24, FE boundary -0.73 %, rho at the geometric mean 0.9730
+V/Vc 0.65: Kd 5.5e+05: stable 1.189e+04-3.729e+07, Omega*/omega1 0.27, FE boundary -0.69 %, rho at the geometric mean 0.9736
+V/Vc 0.65: Kd 6e+05: stable 1.189e+04-4.623e+07, Omega*/omega1 0.30, FE boundary -0.60 %, rho at the geometric mean 0.9730
+tube, 11 rows: FE against classifier -2.99 to +2.46 % (median -0.55), not bracketed 0; largest rho inside 0.9839
+range, 9 rows: FE against classifier -0.73 to -0.39 % (median -0.60), not bracketed 0; largest rho inside 0.9736
