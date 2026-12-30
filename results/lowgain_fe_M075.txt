@@ -1,0 +1,24 @@
+v125 Kd=1.5e4, no stable gain for the nominal vehicle, weight 6.4e-05, ks 0.52 rhoA 0.89 zeta 0.39: FE rho at Kp = 1.25 2.10 3.53 5.94 10.00 16.82 28.29 47.58 e4: 1.0006 1.0038 1.0091 1.0180 1.0331 1.0578 1.0958 1.1487
+v125 Kd=1.5e4, no stable gain for the nominal vehicle, weight 5.0e-06, ks 0.40 rhoA 0.92 zeta 0.29: FE rho at Kp = 1.25 2.10 3.53 5.94 10.00 16.82 28.29 47.58 e4: 1.0010 1.0041 1.0093 1.0182 1.0333 1.0582 1.0965 1.1498
+v125 Kd=2.0e4, no stable gain for the nominal vehicle, weight 3.1e-03, ks 0.71 rhoA 1.00 zeta 0.57: FE rho at Kp = 1.25 2.10 3.53 5.94 10.00 16.82 28.29 47.58 e4: 1.0003 1.0027 1.0066 1.0133 1.0245 1.0434 1.0741 1.1208
+v125 Kd=2.0e4, no stable gain for the nominal vehicle, weight 2.8e-03, ks 0.61 rhoA 1.02 zeta 0.78: FE rho at Kp = 1.25 2.10 3.53 5.94 10.00 16.82 28.29 47.58 e4: 1.0003 1.0026 1.0066 1.0132 1.0244 1.0432 1.0737 1.1199
+v125 Kd=2.0e4, no stable gain for the nominal vehicle, weight 2.7e-03, ks 0.61 rhoA 1.03 zeta 0.73: FE rho at Kp = 1.25 2.10 3.53 5.94 10.00 16.82 28.29 47.58 e4: 1.0009 1.0032 1.0073 1.0141 1.0255 1.0448 1.0760 1.1235
+v030: 6 combinations of row and governing guideway sample: FE upper end against classifier -0.02 to +0.03 %, not bracketed 0; largest rho inside the window 0.9805
+   Kd=0.5e4 share 0.01 ks 1.18 rhoA 1.04 zeta 1.01: window 1.19-1.93e4, FE +0.01 %, rho inside 0.9802
+   Kd=0.5e4 share 0.01 ks 0.88 rhoA 0.99 zeta 0.60: window 1.19-1.92e4, FE +0.03 %, rho inside 0.9805
+   Kd=1.0e4 share 0.01 ks 1.31 rhoA 0.95 zeta 0.69: window 1.19-2.69e4, FE +0.01 %, rho inside 0.9789
+   Kd=1.0e4 share 0.01 ks 0.88 rhoA 0.99 zeta 0.60: window 1.19-2.70e4, FE +0.00 %, rho inside 0.9790
+   Kd=2.0e4 share 0.04 ks 1.61 rhoA 0.95 zeta 0.60: window 1.19-4.46e4, FE -0.02 %, rho inside 0.9755
+   Kd=2.0e4 share 0.04 ks 1.56 rhoA 0.95 zeta 0.45: window 1.19-4.43e4, FE -0.02 %, rho inside 0.9760
+v080: 6 combinations of row and governing guideway sample: FE upper end against classifier -0.08 to +0.08 %, not bracketed 0; largest rho inside the window 0.9922
+   Kd=0.5e4 share 0.02 ks 1.67 rhoA 0.97 zeta 0.73: window 1.19-1.96e4, FE +0.02 %, rho inside 0.9921
+   Kd=0.5e4 share 0.02 ks 1.59 rhoA 0.96 zeta 1.03: window 1.19-1.97e4, FE +0.08 %, rho inside 0.9922
+   Kd=1.0e4 share 0.10 ks 1.90 rhoA 0.95 zeta 0.76: window 1.19-2.89e4, FE +0.05 %, rho inside 0.9910
+   Kd=1.0e4 share 0.07 ks 1.67 rhoA 0.97 zeta 0.73: window 1.19-2.98e4, FE +0.01 %, rho inside 0.9902
+   Kd=2.0e4 share 0.26 ks 1.90 rhoA 0.95 zeta 0.76: window 1.19-5.95e4, FE -0.08 %, rho inside 0.9869
+   Kd=2.0e4 share 0.11 ks 2.05 rhoA 1.03 zeta 0.55: window 1.19-6.00e4, FE -0.04 %, rho inside 0.9865
+v125: 4 combinations of row and governing guideway sample: FE upper end against classifier -0.61 to +0.58 %, not bracketed 0; largest rho inside the window 0.9973
+   Kd=0.5e4 share 0.01 ks 0.82 rhoA 0.95 zeta 0.61: window 1.19-1.85e4, FE +0.56 %, rho inside 0.9957
+   Kd=0.5e4 share 0.01 ks 0.79 rhoA 1.02 zeta 0.64: window 1.19-1.85e4, FE +0.58 %, rho inside 0.9956
+   Kd=1.0e4 share 0.09 ks 0.66 rhoA 0.93 zeta 0.45: window 1.19-2.04e4, FE -0.61 %, rho inside 0.9973
+   Kd=1.0e4 share 0.09 ks 0.86 rhoA 0.97 zeta 0.34: window 1.19-2.07e4, FE -0.31 %, rho inside 0.9972

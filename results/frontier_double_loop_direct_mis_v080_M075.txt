@@ -1,0 +1,9 @@
+direct double loops baseline + tailIS, V/Vc = v080: 200 + 400 guideway samples; effective sample size 389
+Kd=4.00e5 nominal 5.526e7 | beta=2 4.668e7 (margin 15.5 %) | beta=3 4.257e7 (margin 23.0 %, 90 % interval 4.187-4.331e7), plain loop 4.209e7 (23.8 %) | largest single share 0.11 | 2T share 0.00
+Kd=4.10e5 nominal 5.676e7 | beta=2 4.801e7 (margin 15.4 %) | beta=3 4.123e7 (margin 27.4 %, 90 % interval 3.977-4.287e7), plain loop 4.145e7 (27.0 %) | largest single share 0.20 | 2T share 0.00
+Kd=4.20e5 nominal 5.797e7 | beta=2 4.813e7 (margin 17.0 %) | beta=3 3.819e7 (margin 34.1 %, 90 % interval 3.697-3.991e7), plain loop 3.788e7 (34.7 %) | largest single share 0.17 | 2T share 0.00
+Kd=4.30e5 nominal 5.864e7 | beta=2 4.580e7 (margin 21.9 %) | beta=3 3.594e7 (margin 38.7 %, 90 % interval 3.483-3.742e7), plain loop 3.571e7 (39.1 %) | largest single share 0.17 | 2T share 0.00
+Kd=4.40e5 nominal 5.846e7 | beta=2 4.302e7 (margin 26.4 %) | beta=3 3.418e7 (margin 41.5 %, 90 % interval 3.321-3.546e7), plain loop 3.398e7 (41.9 %) | largest single share 0.17 | 2T share 0.00
+Kd=4.50e5 nominal 5.742e7 | beta=2 4.080e7 (margin 28.9 %) | beta=3 3.284e7 (margin 42.8 %, 90 % interval 3.199-3.399e7), plain loop 3.260e7 (43.2 %) | largest single share 0.18 | 2T share 0.00
+Kd=4.60e5 nominal 5.593e7 | beta=2 3.907e7 (margin 30.2 %) | beta=3 3.180e7 (margin 43.1 %, 90 % interval 3.103-3.291e7), plain loop 3.170e7 (43.3 %) | largest single share 0.17 | 2T share 0.00
+Kd=4.70e5 nominal 5.437e7 | beta=2 3.771e7 (margin 30.6 %) | beta=3 3.100e7 (margin 43.0 %, 90 % interval 3.031-3.205e7), plain loop 3.091e7 (43.2 %) | largest single share 0.17 | 2T share 0.00

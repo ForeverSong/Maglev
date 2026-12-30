@@ -1,0 +1,27 @@
+v030: 11 rows, median pooled beta=3 margin 35.4 (paper) and 35.4 (here, CoV 0.05); extrapolation accurate on 8 rows (error -0.1 to 1.9 points)
+   all rows       C fixed pooled margin 32.0-41.0 (median 35.5), change -0.1 to +0.1 | guideway share of the variance 94.8-97.9 (median 96.3)
+   all rows       C 0.05  pooled margin 32.1-41.0 (median 35.4), change +0.0 to +0.0 | guideway share of the variance 93.0-95.0 (median 94.7)
+   all rows       C 0.10  pooled margin 32.2-41.2 (median 35.2), change -0.2 to +0.2 | guideway share of the variance 79.8-93.3 (median 90.6)
+   all rows       ratio of the medians pooled / vehicle level: CoV 0.05 35.4 / 7.1 = 5.0; CoV 0.10 35.2 / 7.5 = 4.7
+   accurate rows  C fixed pooled margin 32.0-37.3 (median 34.3), change -0.1 to +0.1 | guideway share of the variance 94.8-96.9 (median 95.8)
+   accurate rows  C 0.05  pooled margin 32.1-37.3 (median 34.3), change +0.0 to +0.0 | guideway share of the variance 94.4-95.0 (median 94.8)
+   accurate rows  C 0.10  pooled margin 32.2-37.1 (median 34.1), change -0.2 to +0.1 | guideway share of the variance 87.0-93.3 (median 92.3)
+   accurate rows  ratio of the medians pooled / vehicle level: CoV 0.05 34.3 / 6.3 = 5.4; CoV 0.10 34.1 / 6.4 = 5.3
+v080: 35 rows, median pooled beta=3 margin 34.2 (paper) and 34.2 (here, CoV 0.05); extrapolation accurate on 26 rows (error -4.8 to 3.6 points)
+   all rows       C fixed pooled margin 22.2-41.9 (median 33.5), change -2.3 to +0.1 | guideway share of the variance 83.2-98.3 (median 94.0)
+   all rows       C 0.05  pooled margin 22.6-42.6 (median 34.2), change +0.0 to +0.0 | guideway share of the variance 79.7-94.6 (median 89.3)
+   all rows       C 0.10  pooled margin 23.6-44.8 (median 34.5), change -0.3 to +7.0 | guideway share of the variance 54.4-90.7 (median 82.1)
+   all rows       ratio of the medians pooled / vehicle level: CoV 0.05 34.2 / 8.3 = 4.1; CoV 0.10 34.5 / 10.5 = 3.3
+   accurate rows  C fixed pooled margin 22.6-36.7 (median 27.1), change -2.3 to +0.1 | guideway share of the variance 85.2-98.3 (median 91.8)
+   accurate rows  C 0.05  pooled margin 22.9-36.6 (median 27.3), change +0.0 to +0.0 | guideway share of the variance 79.7-94.6 (median 89.4)
+   accurate rows  C 0.10  pooled margin 23.6-39.5 (median 28.1), change -0.3 to +7.0 | guideway share of the variance 63.9-90.7 (median 86.6)
+   accurate rows  ratio of the medians pooled / vehicle level: CoV 0.05 27.3 / 7.6 = 3.6; CoV 0.10 28.1 / 9.3 = 3.0
+v125: 23 rows, median pooled beta=3 margin 40.5 (paper) and 40.4 (here, CoV 0.05); extrapolation accurate on 23 rows (error -0.9 to -0.3 points)
+   all rows       C fixed pooled margin 35.9-49.0 (median 39.7), change -3.1 to -0.3 | guideway share of the variance 96.3-99.8 (median 99.5)
+   all rows       C 0.05  pooled margin 38.9-49.9 (median 40.4), change +0.0 to +0.0 | guideway share of the variance 83.6-91.6 (median 90.5)
+   all rows       C 0.10  pooled margin 42.3-54.0 (median 43.0), change +2.4 to +4.0 | guideway share of the variance 58.9-73.4 (median 71.0)
+   all rows       ratio of the medians pooled / vehicle level: CoV 0.05 40.4 / 13.3 = 3.0; CoV 0.10 43.0 / 23.5 = 1.8
+   accurate rows  C fixed pooled margin 35.9-49.0 (median 39.7), change -3.1 to -0.3 | guideway share of the variance 96.3-99.8 (median 99.5)
+   accurate rows  C 0.05  pooled margin 38.9-49.9 (median 40.4), change +0.0 to +0.0 | guideway share of the variance 83.6-91.6 (median 90.5)
+   accurate rows  C 0.10  pooled margin 42.3-54.0 (median 43.0), change +2.4 to +4.0 | guideway share of the variance 58.9-73.4 (median 71.0)
+   accurate rows  ratio of the medians pooled / vehicle level: CoV 0.05 40.4 / 13.3 = 3.0; CoV 0.10 43.0 / 23.5 = 1.8

@@ -1,0 +1,49 @@
+tail v030 nominal guideway, normal:             beta 3.0 5.7-26.2 (median 7.9); beta 5.6 6.1-38.9 (median 10.8)
+tail v030 nominal guideway, C lognormal:        beta 3.0 5.7-27.0 (median 7.8); beta 5.6 6.1-40.7 (median 9.6)
+tail v030 nominal guideway, C and gap lognormal:beta 3.0 5.7-27.0 (median 7.8); beta 5.6 6.1-40.7 (median 9.6)
+fixed v030 nominal guideway, margin 5 %: smallest beta 0.44; beta >= 3 on 0 of 29 rows (0 %), > 4.56 on 0 %, >= 5.6 on 0 %
+fixed v030 nominal guideway, margin 10 %: smallest beta 0.89; beta >= 3 on 19 of 29 rows (66 %), > 4.56 on 52 %, >= 5.6 on 48 %
+fixed v030 nominal guideway, margin 15 %: smallest beta 1.44; beta >= 3 on 24 of 29 rows (83 %), > 4.56 on 69 %, >= 5.6 on 62 %
+fixed v030 nominal guideway, margin 20 %: smallest beta 2.03; beta >= 3 on 26 of 29 rows (90 %), > 4.56 on 76 %, >= 5.6 on 72 %
+tail v030 nominal guideway on the 11 rows of the pooled frontiers: beta 2.0 5.1-8.1 (median 5.8); beta 3.0 5.7-11.4 (median 7.1); beta 4.0 6.0-13.9 (median 7.8); beta 5.6 6.1-16.5 (median 8.2)
+tail v030 95 % of guideways, normal:             beta 3.0 24.9-32.5 (median 26.6); beta 5.6 25.2-34.4 (median 27.0)
+tail v030 95 % of guideways, C lognormal:        beta 3.0 24.9-32.3 (median 26.4); beta 5.6 25.2-34.5 (median 27.0)
+tail v030 95 % of guideways, C and gap lognormal:beta 3.0 24.9-32.3 (median 26.4); beta 5.6 25.2-34.5 (median 27.0)
+margin v030, 11 rows: 30 % meets beta 3.0 on 9 rows; 30 % meets beta 5.6 on 8 rows; 40 % meets beta 3.0 on 11 rows; 40 % meets beta 5.6 on 11 rows; increase from beta 3 to 5.6 per row 0.3-1.9 points (median 0.5)
+tail v080 nominal guideway, normal:             beta 3.0 5.5-18.5 (median 9.4); beta 5.6 5.8-37.8 (median 14.4)
+tail v080 nominal guideway, C lognormal:        beta 3.0 5.5-17.8 (median 9.4); beta 5.6 5.8-40.6 (median 14.4)
+tail v080 nominal guideway, C and gap lognormal:beta 3.0 5.5-17.8 (median 9.4); beta 5.6 5.8-40.6 (median 14.4)
+fixed v080 nominal guideway, margin 5 %: smallest beta 0.74; beta >= 3 on 0 of 46 rows (0 %), > 4.56 on 0 %, >= 5.6 on 0 %
+fixed v080 nominal guideway, margin 10 %: smallest beta 1.54; beta >= 3 on 24 of 46 rows (52 %), > 4.56 on 37 %, >= 5.6 on 30 %
+fixed v080 nominal guideway, margin 15 %: smallest beta 2.39; beta >= 3 on 39 of 46 rows (85 %), > 4.56 on 57 %, >= 5.6 on 52 %
+fixed v080 nominal guideway, margin 20 %: smallest beta 3.25; beta >= 3 on 46 of 46 rows (100 %), > 4.56 on 83 %, >= 5.6 on 70 %
+tail v080 nominal guideway on the 35 rows of the pooled frontiers: beta 2.0 5.0-12.0 (median 6.8); beta 3.0 5.5-16.8 (median 8.1); beta 4.0 5.7-20.8 (median 9.5); beta 5.6 5.8-25.3 (median 11.4)
+tail v080 95 % of guideways, normal:             beta 3.0 19.9-36.7 (median 25.6); beta 5.6 23.1-42.8 (median 27.4)
+tail v080 95 % of guideways, C lognormal:        beta 3.0 19.9-36.6 (median 26.1); beta 5.6 23.3-41.8 (median 27.5)
+tail v080 95 % of guideways, C and gap lognormal:beta 3.0 19.9-36.6 (median 26.1); beta 5.6 23.3-41.8 (median 27.5)
+margin v080, 35 rows: 30 % meets beta 3.0 on 28 rows; 30 % meets beta 5.6 on 22 rows; 40 % meets beta 3.0 on 35 rows; 40 % meets beta 5.6 on 33 rows; increase from beta 3 to 5.6 per row 0.2-6.9 points (median 2.3)
+tail v125 nominal guideway, normal:             beta 3.0 9.2-15.7 (median 13.4); beta 5.6 9.6-26.7 (median 22.4)
+tail v125 nominal guideway, C lognormal:        beta 3.0 9.2-16.6 (median 14.2); beta 5.6 9.6-29.4 (median 24.9)
+tail v125 nominal guideway, C and gap lognormal:beta 3.0 9.2-16.6 (median 14.2); beta 5.6 9.6-29.4 (median 24.9)
+fixed v125 nominal guideway, margin 5 %: smallest beta 0.75; beta >= 3 on 0 of 26 rows (0 %), > 4.56 on 0 %, >= 5.6 on 0 %
+fixed v125 nominal guideway, margin 10 %: smallest beta 1.80; beta >= 3 on 1 of 26 rows (4 %), > 4.56 on 4 %, >= 5.6 on 4 %
+fixed v125 nominal guideway, margin 15 %: smallest beta 2.82; beta >= 3 on 23 of 26 rows (88 %), > 4.56 on 8 %, >= 5.6 on 8 %
+fixed v125 nominal guideway, margin 20 %: smallest beta 3.94; beta >= 3 on 26 of 26 rows (100 %), > 4.56 on 69 %, >= 5.6 on 8 %
+tail v125 nominal guideway on the 23 rows of the pooled frontiers: beta 2.0 8.9-11.0 (median 9.5); beta 3.0 12.8-15.7 (median 13.4); beta 4.0 16.2-20.2 (median 17.2); beta 5.6 21.4-26.7 (median 22.5)
+tail v125 95 % of guideways, normal:             beta 3.0 32.7-41.2 (median 33.3); beta 5.6 39.9-50.5 (median 40.5)
+tail v125 95 % of guideways, C lognormal:        beta 3.0 33.3-41.5 (median 33.9); beta 5.6 41.8-52.3 (median 42.6)
+tail v125 95 % of guideways, C and gap lognormal:beta 3.0 33.3-41.5 (median 33.9); beta 5.6 41.8-52.3 (median 42.6)
+margin v125, 23 rows: 30 % meets beta 3.0 on 0 rows; 30 % meets beta 5.6 on 0 rows; 40 % meets beta 3.0 on 22 rows; 40 % meets beta 5.6 on 5 rows; increase from beta 3 to 5.6 per row 6.7-9.3 points (median 7.1)
+twomass v030 configuration 0: guideway share without surrogates 0.72-0.98 (median 0.94), above one half on 11 of 11 rows; with surrogates 0.71-0.98 (median 0.94); direct pooled beta=3 margin 19.1-41.3 (median 21.9)
+twomass v030 configuration 1: guideway share without surrogates 0.71-0.97 (median 0.78), above one half on 11 of 11 rows; with surrogates 0.70-0.97 (median 0.78); direct pooled beta=3 margin 24.9-50.4 (median 38.1)
+twomass v030 configuration 2: guideway share without surrogates 0.74-0.99 (median 0.80), above one half on 11 of 11 rows; with surrogates 0.74-0.99 (median 0.80); direct pooled beta=3 margin 25.9-53.3 (median 30.3)
+twomass v030 configuration 3: guideway share without surrogates 0.81-0.95 (median 0.93), above one half on 11 of 11 rows; with surrogates 0.82-0.95 (median 0.93); direct pooled beta=3 margin 32.6-87.0 (median 41.3)
+twomass v080 configuration 0: guideway share without surrogates 0.62-0.97 (median 0.91), above one half on 15 of 15 rows; with surrogates 0.62-0.97 (median 0.91); direct pooled beta=3 margin 17.5-46.5 (median 20.0)
+twomass v080 configuration 1: guideway share without surrogates 0.66-0.97 (median 0.90), above one half on 15 of 15 rows; with surrogates 0.66-0.97 (median 0.90); direct pooled beta=3 margin 18.1-51.3 (median 21.9)
+twomass v080 configuration 2: guideway share without surrogates 0.53-0.98 (median 0.83), above one half on 15 of 15 rows; with surrogates 0.54-0.98 (median 0.83); direct pooled beta=3 margin 21.0-54.1 (median 32.9)
+twomass v080 configuration 3: guideway share without surrogates 0.59-0.95 (median 0.87), above one half on 15 of 15 rows; with surrogates 0.60-0.95 (median 0.88); direct pooled beta=3 margin 23.2-53.6 (median 32.9)
+twomass v125 configuration 0: guideway share without surrogates 0.32-0.95 (median 0.75), above one half on 9 of 10 rows; with surrogates 0.34-0.95 (median 0.75); direct pooled beta=3 margin 15.1-40.0 (median 18.2)
+twomass v125 configuration 1: guideway share without surrogates 0.40-0.97 (median 0.80), above one half on 8 of 10 rows; with surrogates 0.42-0.97 (median 0.81); direct pooled beta=3 margin 15.7-45.1 (median 18.8)
+twomass v125 configuration 2: guideway share without surrogates 0.41-0.96 (median 0.80), above one half on 8 of 10 rows; with surrogates 0.42-0.96 (median 0.80); direct pooled beta=3 margin 17.6-48.1 (median 23.2)
+twomass v125 configuration 3: guideway share without surrogates 0.62-0.92 (median 0.90), above one half on 10 of 10 rows; with surrogates 0.62-0.92 (median 0.90); direct pooled beta=3 margin 21.1-40.9 (median 37.2)
+twomass all 108 rows with suspension: share without surrogates median 0.82, above one half on 103; nominal upper end 0.22-2.93 of that of the single mass

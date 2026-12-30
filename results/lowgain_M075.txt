@@ -1,0 +1,36 @@
+v030: 200 + 200 guideway samples, effective sample size 299; 146400 design points and rows: no stable gain 0 (weighted share 0.0e+00), no upper end 0, row reference other than 1: 0; Omega*/omega1 at the upper end 0.157-0.457
+   Kd=0.3e4: window 1.19-1.63 | upper end, beta=3 margin: vehicle 20.7, all 20.7 (20.7-20.8), ratio 1.00 | lower end: vehicle 23.1, all 23.1 | guideway share 0.00 | best beta 1.34 at Kp 1.38e4 (vehicle level 1.34) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=0.5e4: window 1.19-1.93 | upper end, beta=3 margin: vehicle 21.0, all 21.0 (21.0-21.0), ratio 1.00 | lower end: vehicle 23.1, all 23.1 | guideway share 0.00 | best beta 3.29 at Kp 1.49e4 (vehicle level 3.27) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=0.7e4: window 1.19-2.24 | upper end, beta=3 margin: vehicle 21.2, all 21.2 (21.2-21.3), ratio 1.00 | lower end: vehicle 23.1, all 23.1 | guideway share 0.00 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=1.0e4: window 1.19-2.74 | upper end, beta=3 margin: vehicle 21.3, all 21.5 (21.5-21.6), ratio 1.01 | lower end: vehicle 23.1, all 23.1 | guideway share 0.01 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=1.5e4: window 1.19-3.70 | upper end, beta=3 margin: vehicle 21.0, all 22.5 (22.4-22.7), ratio 1.07 | lower end: vehicle 23.1, all 23.1 | guideway share 0.11 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=2.0e4: window 1.19-4.95 | upper end, beta=3 margin: vehicle 20.4, all 24.6 (24.2-24.9), ratio 1.20 | lower end: vehicle 23.1, all 23.1 | guideway share 0.36 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   vehicle level only, first-order shares of the variance of ln hi: M 0.00-0.03; C 0.11-0.26; R 0.72-0.86; gap 0.00-0.02
+   held-out error on the nominal guideway: lower end at most 0.05 %, upper end 0.05 %
+v080: 200 + 200 guideway samples, effective sample size 299; 146400 design points and rows: no stable gain 0 (weighted share 0.0e+00), no upper end 0, row reference other than 1: 0; Omega*/omega1 at the upper end 0.059-0.174
+   Kd=0.3e4: window 1.19-1.66 | upper end, beta=3 margin: vehicle 20.5, all 20.8 (20.7-20.9), ratio 1.02 | lower end: vehicle 23.1, all 23.1 | guideway share 0.01 | best beta 1.55 at Kp 1.40e4 (vehicle level 1.57) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=0.5e4: window 1.19-2.05 | upper end, beta=3 margin: vehicle 20.2, all 21.6 (21.4-21.8), ratio 1.07 | lower end: vehicle 23.1, all 23.1 | guideway share 0.05 | best beta 3.93 at Kp 1.53e4 (vehicle level 4.47) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=0.7e4: window 1.19-2.53 | upper end, beta=3 margin: vehicle 19.6, all 23.2 (22.8-23.5), ratio 1.18 | lower end: vehicle 23.1, all 23.1 | guideway share 0.15 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=1.0e4: window 1.19-3.44 | upper end, beta=3 margin: vehicle 18.5, all 26.3 (25.6-26.8), ratio 1.42 | lower end: vehicle 23.1, all 23.1 | guideway share 0.36 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=1.5e4: window 1.19-5.62 | upper end, beta=3 margin: vehicle 16.6, all 31.6 (30.0-32.7), ratio 1.90 | lower end: vehicle 23.1, all 23.1 | guideway share 0.67 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=2.0e4: window 1.19-8.81 | upper end, beta=3 margin: vehicle 15.0, all 36.1 (33.9-37.7), ratio 2.40 | lower end: vehicle 23.1, all 23.1 | guideway share 0.82 | best beta 4.50 at Kp 1.58e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   vehicle level only, first-order shares of the variance of ln hi: M 0.01-0.03; C 0.11-0.48; R 0.50-0.86; gap 0.00-0.01
+   held-out error on the nominal guideway: lower end at most 0.05 %, upper end 0.05 %
+v125: 200 + 200 guideway samples, effective sample size 299; 146400 design points and rows: no stable gain 1723 (weighted share 4.9e-03), no upper end 0, row reference other than 1: 0; Omega*/omega1 at the upper end 0.037-0.112
+   Kd=0.3e4: window 1.19-1.62 | upper end, beta=3 margin: vehicle 20.8, all 20.9 (20.8-20.9), ratio 1.00 | lower end: vehicle 23.1, all 23.1 | guideway share 0.00 | best beta 1.27 at Kp 1.38e4 (vehicle level 1.27) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=0.5e4: window 1.19-1.88 | upper end, beta=3 margin: vehicle 21.3, all 21.6 (21.5-21.7), ratio 1.02 | lower end: vehicle 23.1, all 23.1 | guideway share 0.01 | best beta 2.89 at Kp 1.47e4 (vehicle level 2.94) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=0.7e4: window 1.19-2.13 | upper end, beta=3 margin: vehicle 21.9, all 23.5 (23.3-23.7), ratio 1.08 | lower end: vehicle 23.1, all 23.1 | guideway share 0.06 | best beta 4.00 at Kp 1.53e4 (vehicle level 4.50) | held-out error < 1 % on 100.0 % of the distribution
+   Kd=1.0e4: window 1.19-2.46 | upper end, beta=3 margin: vehicle 22.8, all 30.1 (29.4-30.7), ratio 1.32 | lower end: vehicle 23.1, all 23.1 | guideway share 0.27 | best beta 3.99 at Kp 1.54e4 (vehicle level 4.50) | held-out error < 1 % on 99.7 % of the distribution
+   Kd=1.5e4: no stable gain (or no upper end) for some vehicles on 7 guideway samples, weight 9.9e-04; for the nominal vehicle on 2, weight 6.9e-05; their ks 0.40-1.07, zeta 0.14-0.39
+   Kd=1.5e4: window 1.19-2.97 | upper end, beta=3 margin: vehicle 24.5, all 56.1 (52.1-100.0), ratio 2.29 | lower end: vehicle 23.1, all 23.1 | guideway share 0.68 | best beta 2.64 at Kp 1.48e4 (vehicle level 4.50) | held-out error < 1 % on 99.5 % of the distribution
+   Kd=2.0e4: no stable gain (or no upper end) for some vehicles on 53 guideway samples, weight 9.2e-02; for the nominal vehicle on 24, weight 2.1e-02; their ks 0.35-1.07, zeta 0.12-1.47
+   Kd=2.0e4: window 1.19-3.51 | upper end, beta=3 margin: vehicle 25.9, all nan (100.0-100.0), ratio nan | lower end: vehicle 23.1, all 22.9 | guideway share 0.80 | best beta 1.27 at Kp 1.47e4 (vehicle level 4.50) | held-out error < 1 % on 99.2 % of the distribution
+   vehicle level only, first-order shares of the variance of ln hi: M 0.00-0.03; C 0.11-0.18; R 0.80-0.87; gap 0.00-0.02
+   held-out error on the nominal guideway: lower end at most 0.05 %, upper end 0.08 %
+rigid guideway, closed form: beta=3 frontier of the lower end 23.2 % above
+   Kd=0.3e4: upper end 1.63e4, beta=3 margin 20.8 %, best beta 1.33
+   Kd=0.5e4: upper end 1.92e4, beta=3 margin 21.1 %, best beta 3.20
+   Kd=0.7e4: upper end 2.21e4, beta=3 margin 21.3 %, best beta 4.50
+   Kd=1.0e4: upper end 2.65e4, beta=3 margin 21.7 %, best beta 4.50
+   Kd=1.5e4: upper end 3.37e4, beta=3 margin 22.1 %, best beta 4.50
+   Kd=2.0e4: upper end 4.10e4, beta=3 margin 22.4 %, best beta 4.50

@@ -1,0 +1,11 @@
+direct double loops v030 + v030_tailIS, V/Vc = v030: 200 + 200 guideway samples; effective sample size 299
+Kd=0.70e5 nominal 0.111e7 | beta=2 0.052e7 (margin 53.3 %) | beta=3 0.041e7 (margin 62.8 %, 90 % interval 0.040-0.044e7), plain loop 0.030e7 (72.9 %) | largest single share 0.15 | 2T share 0.00
+Kd=0.85e5 nominal 0.595e7 | beta=2 0.100e7 (margin 83.3 %) | beta=3 0.075e7 (margin 87.3 %, 90 % interval 0.073-0.080e7), plain loop 0.070e7 (88.2 %) | largest single share 0.32 | 2T share 0.00
+Kd=1.00e5 nominal 0.988e7 | beta=2 0.181e7 (margin 81.7 %) | beta=3 0.128e7 (margin 87.0 %, 90 % interval 0.123-0.138e7), plain loop 0.117e7 (88.2 %) | largest single share 0.38 | 2T share 0.00
+Kd=1.15e5 nominal 1.050e7 | beta=2 0.314e7 (margin 70.1 %) | beta=3 0.204e7 (margin 80.5 %, 90 % interval 0.194-0.223e7), plain loop 0.176e7 (83.2 %) | largest single share 0.40 | 2T share 0.00
+Kd=1.30e5 nominal 1.157e7 | beta=2 0.505e7 (margin 56.3 %) | beta=3 0.305e7 (margin 73.7 %, 90 % interval 0.287-0.339e7), plain loop 0.242e7 (79.1 %) | largest single share 0.46 | 2T share 0.00
+Kd=1.45e5 nominal 1.315e7 | beta=2 0.662e7 (margin 49.7 %) | beta=3 0.430e7 (margin 67.3 %, 90 % interval 0.396-0.468e7), plain loop 0.306e7 (76.7 %) | largest single share 0.52 | 2T share 0.00
+Kd=1.60e5 nominal 1.505e7 | beta=2 0.737e7 (margin 51.1 %) | beta=3 0.543e7 (margin 63.9 %, 90 % interval 0.521-0.565e7), plain loop 0.380e7 (74.8 %) | largest single share 0.33 | 2T share 0.00
+Kd=1.70e5 nominal 1.324e7 | beta=2 0.740e7 (margin 44.1 %) | beta=3 0.594e7 (margin 55.1 %, 90 % interval 0.585-0.614e7), plain loop 0.446e7 (66.3 %) | largest single share 0.45 | 2T share 0.00
+Kd=1.80e5 nominal 1.184e7 | beta=2 0.739e7 (margin 37.5 %) | beta=3 0.618e7 (margin 47.8 %, 90 % interval 0.608-0.641e7), plain loop 0.531e7 (55.1 %) | largest single share 0.29 | 2T share 0.00
+Kd=1.90e5 nominal 1.118e7 | beta=2 0.742e7 (margin 33.7 %) | beta=3 0.630e7 (margin 43.7 %, 90 % interval 0.611-0.650e7), plain loop 0.624e7 (44.2 %) | largest single share 0.30 | 2T share 0.00

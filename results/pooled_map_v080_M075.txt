@@ -1,0 +1,2 @@
+pooled failure probability at the nominal boundary, all 51 rows: 0.35 to 0.69, median 0.52
+density row Kd = 5.60e5: beta = 3 at 0.917 (vehicle) and 0.635 (all) of the deterministic boundary; mass 1.000, 1.000; no stable gain: 0

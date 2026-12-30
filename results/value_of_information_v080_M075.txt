@@ -1,0 +1,11 @@
+value of identifying guideway variables, V/Vc = 0.8, result set 'M075'; 200 guideway samples, 35 rows; n_identified 100, n_rest 1000
+emulator ln q_3: R2 0.746-1.000 (median 0.993); leave-one-out rms error 0.3-12.5 % (median 1.5 %)
+check, pooled beta=3 from the 200 conditional quantiles vs double loop: -0.03 .. +1.06 %
+pooled beta=3 margin (double loop), nothing identified: 24.2-50.3 (median 31.3)
+identified {}                 margin, median line: 23.5-47.4 (median 32.1); expected-gain margin: 23.5-47.4 (median 32.1); expected gain over pooled frontier: -15.6-32.5 (median -0.4)
+identified {ks}               margin, median line: 16.0-34.0 (median 19.8); expected-gain margin: 16.1-33.9 (median 19.4); expected gain over pooled frontier: -0.2-36.5 (median 13.7)
+identified {ks, zeta}         margin, median line: 13.1-31.3 (median 16.8); expected-gain margin: 13.4-31.4 (median 16.0); expected gain over pooled frontier: 5.1-40.3 (median 24.5)
+identified {ks, zeta, rhoA}   margin, median line: 9.9-30.9 (median 11.8); expected-gain margin: 9.7-30.8 (median 11.9); expected gain over pooled frontier: 8.1-43.9 (median 29.2)
+all guideway variables known (conditional frontier, data): margin, median guideway 6.6-18.5 (median 9.6); expected-gain margin 5.9-18.4 (median 8.4)
+  upper branch (Kd >= 4.8e5, 13 rows), identified {ks}: margin, median line 30.8-34.0 (median 31.4)
+  upper branch (Kd >= 4.8e5, 13 rows), identified {ks, zeta}: margin, median line 13.1-24.4 (median 17.8)

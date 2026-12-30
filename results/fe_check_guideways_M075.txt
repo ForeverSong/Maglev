@@ -1,0 +1,7 @@
+governing samples, rising branch, 4 elements: 9 guideway samples and rows, two vehicles: FE against classifier -0.22 to -0.06 %, median |diff| 0.14 %, not bracketed 0
+governing samples, upper branch, 4 elements: 6 guideway samples and rows, two vehicles: FE against classifier -1.39 to -1.07 %, median |diff| 1.27 %, not bracketed 0
+governing samples, upper branch, 6 elements: 6 guideway samples and rows, two vehicles: FE against classifier -0.63 to -0.29 %, median |diff| 0.42 %, not bracketed 0
+nominal guideway, upper branch, 4 elements: 2 guideway samples and rows, two vehicles: FE against classifier -0.74 to -0.62 %, median |diff| 0.70 %, not bracketed 0
+nominal guideway, upper branch, 6 elements: 2 guideway samples and rows, two vehicles: FE against classifier -0.23 to -0.13 %, median |diff| 0.20 %, not bracketed 0
+ks factors 0.58-0.77, zeta 0.27-2.15, rhoA 0.99-1.12
+131 s with 16 processes

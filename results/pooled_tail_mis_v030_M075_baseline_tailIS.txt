@@ -1,0 +1,8 @@
+pooled frontiers by multiple importance sampling, V/Vc = 0.3, result set 'M075'
+runs: ['baseline', 'tailIS']; guideway samples 600; rows common to all runs 11; weights max 2.25, effective sample size 389
+beta=2 pooled margin: baseline run alone 22.9-31.4 (median 26.0) | combined 23.1-30.9 (median 26.1); 90% half-width 1-2 (median 2)
+beta=3 pooled margin: baseline run alone 30.9-37.2 (median 33.6) | combined 32.0-41.0 (median 35.4); 90% half-width 2-2 (median 2)
+baseline run alone, at its own pooled beta=3 frontier (11 rows): largest single-sample share of the pooled Pf median 1.000, rows > 0.9: 9
+largest single-sample share of the pooled Pf at the combined beta=3 frontier: median 0.16, rows > 0.9: 0 of 11
+share of the pooled Pf at the combined beta=3 frontier from samples with held-out surrogate error >= 1 %: median 0.00, max 0.00; >= 3 %: median 0.00, max 0.00
+rows used (Kd, 1e5 V s/m): 2.00, 2.05, 2.10, 2.15, 2.20, 2.25, 2.30, 2.35, 2.40, 2.45, 2.50

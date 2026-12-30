@@ -1,0 +1,11 @@
+value of identifying guideway variables, V/Vc = 0.8, result set 'M075'; 600 guideway samples (baseline and tailIS), 35 rows; n_identified 100, n_rest 4000
+emulator of ln q_3: degree 3 on 32 rows, leave-one-out rms error 0.3-5.6 (median 0.9); weight of samples left out (no stable gain): max 3.2e-08
+pooled beta=3 margin, importance sampling: 22.5-42.6 (median 34.2)
+identified {}                 margin, median line: 23.9-44.6 (median 35.7); expected gain over pooled frontier: -5.0--0.2 (median -1.8); rising branch and below 2T band 23.9-36.5 (median 27.6); upper branch 36.4-44.6 (median 40.1)
+  check, emulator without identification against importance sampling: frontier -5.0 .. -0.2 % (median -1.8 %)
+identified {ks}               margin, median line: 16.8-32.2 (median 20.0); expected gain over pooled frontier: 6.1-26.1 (median 11.1); rising branch and below 2T band 16.8-24.4 (median 18.5); upper branch 30.3-32.2 (median 30.9)
+identified {zeta}             margin, median line: 16.6-33.0 (median 26.8); expected gain over pooled frontier: -1.9-27.1 (median 5.0); rising branch and below 2T band 23.1-33.0 (median 27.1); upper branch 16.6-32.7 (median 24.1)
+identified {rhoA}             margin, median line: 21.8-44.6 (median 35.4); expected gain over pooled frontier: -3.5-2.8 (median -0.8); rising branch and below 2T band 21.8-36.7 (median 25.3); upper branch 36.0-44.6 (median 39.7)
+identified {ks, zeta}         margin, median line: 12.5-23.8 (median 16.4); expected gain over pooled frontier: 7.8-34.8 (median 30.6); rising branch and below 2T band 14.2-22.9 (median 16.3); upper branch 12.5-23.8 (median 16.8)
+identified {ks, zeta, rhoA}   margin, median line: 9.3-20.9 (median 11.8); expected gain over pooled frontier: 13.9-40.3 (median 36.2); rising branch and below 2T band 10.0-17.7 (median 11.7); upper branch 9.3-20.9 (median 13.6)
+all guideway variables known (conditional frontier, data): margin, median guideway 6.8-18.0 (median 9.8)

@@ -1,0 +1,15 @@
+reference guideway, V/Vc = 0.8, unlimited voltage: largest offset without contact (mm), ring model | finite guideway
+   Kd=1.75e+05, 0.80 Kp*: 2.763-2.879 (offset enlarging the gap), 2.879-3.000 (reducing) | 2.792-2.826
+   Kd=1.75e+05, 0.95 Kp*: 1.758-1.831 (offset enlarging the gap), 2.072-2.159 (reducing) | 1.782-1.804
+   Kd=2.5e+05, 0.50 Kp*: 1.908-1.988 (offset enlarging the gap), 2.249-2.344 (reducing) | 1.917-1.940
+   Kd=2.5e+05, 0.80 Kp*: 0.805-0.839 (offset enlarging the gap), 1.073-1.118 (reducing) | 0.829-0.840
+   Kd=2.5e+05, 0.95 Kp*: 0.434-0.453 (offset enlarging the gap), 0.533-0.556 (reducing) | 0.447-0.452
+   Kd=3.25e+05, 0.50 Kp*: 1.619-1.687 (offset enlarging the gap), 1.908-1.988 (reducing) | 1.617-1.637
+   Kd=3.25e+05, 0.80 Kp*: 0.741-0.772 (offset enlarging the gap), 1.118-1.165 (reducing) | 0.762-0.771
+   Kd=3.25e+05, 0.95 Kp*: 0.512-0.533 (offset enlarging the gap), 0.655-0.683 (reducing) | 0.517-0.523
+   Kd=4.25e+05, 0.50 Kp*: 1.373-1.431 (offset enlarging the gap), 1.619-1.687 (reducing) | 1.398-1.415
+   Kd=4.25e+05, 0.80 Kp*: 0.683-0.711 (offset enlarging the gap), 1.030-1.073 (reducing) | 0.700-0.708
+   Kd=4.25e+05, 0.95 Kp*: 0.512-0.533 (offset enlarging the gap), 0.711-0.741 (reducing) | 0.523-0.529
+   Kd=5.25e+05, 0.50 Kp*: 2.344-2.442 (offset enlarging the gap), 2.072-2.159 (reducing) | 2.385-2.414
+   Kd=5.25e+05, 0.80 Kp*: 1.165-1.214 (offset enlarging the gap), 1.318-1.373 (reducing) | 1.194-1.208
+   Kd=5.25e+05, 0.95 Kp*: 0.910-0.949 (offset enlarging the gap), 1.118-1.165 (reducing) | 0.925-0.937

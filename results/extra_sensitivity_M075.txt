@@ -1,0 +1,59 @@
+joint v080: 26 of 35 rows
+   guideway CoVs x 1.0, CoV of C 0.05: median pooled margin 27.3 (range 22.9-36.6), vehicle level 7.6, ratio 3.6, guideway share 89 (80-95) %, more than half on 26 of 26 rows, ESS 389
+   guideway CoVs x 1.0, CoV of C 0.10: median pooled margin 28.1 (range 23.6-39.5), vehicle level 9.3, ratio 3.0, guideway share 87 (64-91) %, more than half on 26 of 26 rows, ESS 389
+   guideway CoVs x 0.5, CoV of C 0.05: median pooled margin 18.1 (range 14.7-24.5), vehicle level 7.6, ratio 2.4, guideway share 70 (58-83) %, more than half on 26 of 26 rows, ESS 70
+   guideway CoVs x 0.5, CoV of C 0.10: median pooled margin 18.9 (range 15.4-26.4), vehicle level 9.3, ratio 2.0, guideway share 65 (32-75) %, more than half on 20 of 26 rows, ESS 70
+joint v030: 8 of 11 rows
+   guideway CoVs x 1.0, CoV of C 0.05: median pooled margin 34.3 (range 32.1-37.3), vehicle level 6.3, ratio 5.4, guideway share 95 (94-95) %, more than half on 8 of 8 rows, ESS 389
+   guideway CoVs x 1.0, CoV of C 0.10: median pooled margin 34.1 (range 32.2-37.1), vehicle level 6.4, ratio 5.3, guideway share 92 (87-93) %, more than half on 8 of 8 rows, ESS 389
+   guideway CoVs x 0.5, CoV of C 0.05: median pooled margin 22.2 (range 20.3-25.6), vehicle level 6.3, ratio 3.5, guideway share 88 (84-89) %, more than half on 8 of 8 rows, ESS 70
+   guideway CoVs x 0.5, CoV of C 0.10: median pooled margin 22.0 (range 20.4-25.4), vehicle level 6.4, ratio 3.4, guideway share 82 (77-83) %, more than half on 8 of 8 rows, ESS 70
+joint v125: 23 of 23 rows
+   guideway CoVs x 1.0, CoV of C 0.05: median pooled margin 40.4 (range 38.9-49.9), vehicle level 13.3, ratio 3.0, guideway share 91 (84-92) %, more than half on 23 of 23 rows, ESS 389
+   guideway CoVs x 1.0, CoV of C 0.10: median pooled margin 43.0 (range 42.3-54.0), vehicle level 23.5, ratio 1.8, guideway share 71 (59-73) %, more than half on 23 of 23 rows, ESS 389
+   guideway CoVs x 0.5, CoV of C 0.05: median pooled margin 26.9 (range 26.0-38.6), vehicle level 13.3, ratio 2.0, guideway share 74 (60-80) %, more than half on 23 of 23 rows, ESS 70
+   guideway CoVs x 0.5, CoV of C 0.10: median pooled margin 32.1 (range 31.6-45.1), vehicle level 23.5, ratio 1.4, guideway share 42 (30-52) %, more than half on 2 of 23 rows, ESS 70
+tube, wall 22 mm, suspension, amplifier lag 0.2 ms: 400 guideway samples, 10 rows
+   as in Table 3:     median beta=3 margin 20.5 (11.8-53.9), guideway share 73 (39-98) %, more than half on 8 of 10 rows, ESS 299
+   CoV of zeta 0.20:  median beta=3 margin 17.3 (11.5-49.9), guideway share 72 (38-98) %, more than half on 8 of 10 rows, ESS 173
+   CoV of zeta 0.60:  median beta=3 margin 23.8 (12.5-57.3), guideway share 75 (40-99) %, more than half on 8 of 10 rows, ESS 292
+   CoV of EI 0.03:    median beta=3 margin 20.9 (11.2-52.2), guideway share 67 (29-98) %, more than half on 8 of 10 rows, ESS 232
+   CoV of rhoA 0.03:  median beta=3 margin 19.2 (11.3-53.9), guideway share 71 (21-97) %, more than half on 8 of 10 rows, ESS 214
+   CoV of rhoA 0.10:  median beta=3 margin 22.5 (12.0-53.3), guideway share 79 (59-99) %, more than half on 10 of 10 rows, ESS 239
+tube, wall 22 mm, single mass, ideal voltage: 400 guideway samples, 10 rows
+   as in Table 3:     median beta=3 margin 38.7 (21.5-94.5), guideway share 69 (58-87) %, more than half on 10 of 10 rows, ESS 299
+   CoV of zeta 0.20:  median beta=3 margin 29.2 (15.2-87.5), guideway share 64 (44-90) %, more than half on 8 of 10 rows, ESS 173
+   CoV of zeta 0.60:  median beta=3 margin 58.8 (22.0-95.6), guideway share 74 (62-85) %, more than half on 10 of 10 rows, ESS 292
+   CoV of EI 0.03:    median beta=3 margin 37.4 (19.7-89.8), guideway share 66 (42-87) %, more than half on 9 of 10 rows, ESS 232
+   CoV of rhoA 0.03:  median beta=3 margin 26.5 (20.1-94.5), guideway share 65 (49-87) %, more than half on 9 of 10 rows, ESS 214
+   CoV of rhoA 0.10:  median beta=3 margin 66.6 (26.1-90.0), guideway share 71 (60-88) %, more than half on 10 of 10 rows, ESS 239
+tube, wall 16 mm, suspension, amplifier lag 0.2 ms: 400 guideway samples, 10 rows
+   as in Table 3:     median beta=3 margin 36.0 (16.0-75.6), guideway share 74 (64-90) %, more than half on 10 of 10 rows, ESS 299
+   CoV of zeta 0.20:  median beta=3 margin 31.3 (8.9-74.5), guideway share 71 (58-92) %, more than half on 10 of 10 rows, ESS 173
+   CoV of zeta 0.60:  median beta=3 margin 41.6 (24.2-77.5), guideway share 77 (70-91) %, more than half on 10 of 10 rows, ESS 292
+   CoV of EI 0.03:    median beta=3 margin 35.5 (13.2-70.8), guideway share 69 (53-91) %, more than half on 10 of 10 rows, ESS 232
+   CoV of rhoA 0.03:  median beta=3 margin 36.0 (12.9-75.4), guideway share 74 (62-88) %, more than half on 10 of 10 rows, ESS 214
+   CoV of rhoA 0.10:  median beta=3 margin 36.2 (15.2-75.0), guideway share 79 (69-94) %, more than half on 10 of 10 rows, ESS 239
+tube, wall 16 mm, single mass, ideal voltage: 400 guideway samples, 10 rows
+   as in Table 3:     median beta=3 margin 63.5 (14.0-96.9), guideway share 75 (55-96) %, more than half on 10 of 10 rows, ESS 299
+   CoV of zeta 0.20:  median beta=3 margin 52.1 (9.6-96.7), guideway share 59 (44-95) %, more than half on 7 of 10 rows, ESS 173
+   CoV of zeta 0.60:  median beta=3 margin 65.2 (22.4-97.3), guideway share 82 (55-92) %, more than half on 10 of 10 rows, ESS 292
+   CoV of EI 0.03:    median beta=3 margin 62.5 (13.9-96.8), guideway share 73 (43-95) %, more than half on 9 of 10 rows, ESS 232
+   CoV of rhoA 0.03:  median beta=3 margin 63.2 (13.9-96.7), guideway share 75 (48-95) %, more than half on 9 of 10 rows, ESS 214
+   CoV of rhoA 0.10:  median beta=3 margin 64.4 (14.1-97.2), guideway share 72 (51-97) %, more than half on 10 of 10 rows, ESS 239
+target v030: at the frontier met for 95 % of the guideways at beta=3.0 (median margin 26.6 %) a random run on a random guideway fails with Pf 1.9e-02 (median over 11 rows, 90 % interval 1.5e-02-2.4e-02; range over the rows 1.4e-02-2.1e-02), beta 2.07 (2.04-2.20)
+target v030: at the frontier met for 95 % of the guideways at beta=5.6 (median margin 27.0 %) a random run on a random guideway fails with Pf 1.6e-02 (median over 11 rows, 90 % interval 1.2e-02-2.0e-02; range over the rows 9.3e-03-1.8e-02), beta 2.14 (2.09-2.35)
+target v080: at the frontier met for 95 % of the guideways at beta=3.0 (median margin 25.6 %) a random run on a random guideway fails with Pf 6.4e-03 (median over 35 rows, 90 % interval 5.3e-03-8.5e-03; range over the rows 4.3e-03-1.9e-02), beta 2.49 (2.07-2.63)
+target v080: at the frontier met for 95 % of the guideways at beta=5.6 (median margin 27.4 %) a random run on a random guideway fails with Pf 2.1e-03 (median over 35 rows, 90 % interval 1.5e-03-2.9e-03; range over the rows 5.4e-04-1.8e-02), beta 2.87 (2.09-3.27)
+target v125: at the frontier met for 95 % of the guideways at beta=3.0 (median margin 33.3 %) a random run on a random guideway fails with Pf 6.9e-03 (median over 23 rows, 90 % interval 4.3e-03-9.5e-03; range over the rows 4.4e-03-7.4e-03), beta 2.46 (2.44-2.62)
+target v125: at the frontier met for 95 % of the guideways at beta=5.6 (median margin 40.5 %) a random run on a random guideway fails with Pf 1.3e-03 (median over 23 rows, 90 % interval 6.1e-04-1.8e-03; range over the rows 5.5e-04-1.5e-03), beta 3.02 (2.96-3.27)
+annual v030, pooled frontier, beta=3: a line has an unstable run in 10000 runs with probability 0.007 (median over 11 rows, 90 % interval 0.004-0.010; range over the rows 0.005-0.008); fraction of lines with Pf > 1/10000: 0.007
+annual v030, frontier for 95 % of the guideways, beta=3.0: a line has an unstable run in 10000 runs with probability 0.053 (median over 11 rows, 90 % interval 0.040-0.069; range over the rows 0.051-0.064); fraction of lines with Pf > 1/10000: 0.053
+annual v030, frontier for 95 % of the guideways, beta=5.6: a line has an unstable run in 10000 runs with probability 0.048 (median over 11 rows, 90 % interval 0.036-0.062; range over the rows 0.045-0.050); fraction of lines with Pf > 1/10000: 0.047
+annual v080, pooled frontier, beta=3: a line has an unstable run in 10000 runs with probability 0.017 (median over 35 rows, 90 % interval 0.012-0.021; range over the rows 0.007-0.024); fraction of lines with Pf > 1/10000: 0.015
+annual v080, frontier for 95 % of the guideways, beta=3.0: a line has an unstable run in 10000 runs with probability 0.064 (median over 35 rows, 90 % interval 0.054-0.075; range over the rows 0.054-0.107); fraction of lines with Pf > 1/10000: 0.062
+annual v080, frontier for 95 % of the guideways, beta=5.6: a line has an unstable run in 10000 runs with probability 0.028 (median over 35 rows, 90 % interval 0.020-0.037; range over the rows 0.008-0.050); fraction of lines with Pf > 1/10000: 0.026
+annual v125, pooled frontier, beta=3: a line has an unstable run in 10000 runs with probability 0.017 (median over 23 rows, 90 % interval 0.010-0.023; range over the rows 0.014-0.032); fraction of lines with Pf > 1/10000: 0.016
+annual v125, frontier for 95 % of the guideways, beta=3.0: a line has an unstable run in 10000 runs with probability 0.078 (median over 23 rows, 90 % interval 0.061-0.096; range over the rows 0.070-0.091); fraction of lines with Pf > 1/10000: 0.074
+annual v125, frontier for 95 % of the guideways, beta=5.6: a line has an unstable run in 10000 runs with probability 0.015 (median over 23 rows, 90 % interval 0.009-0.022; range over the rows 0.010-0.018); fraction of lines with Pf > 1/10000: 0.014
+wide v080: Kp 4.257e+07, pooled Pf per row (Kd in 1e5): 3.5:1.9e-01 4.0:1.7e-03 4.5:3.6e-02 5.0:1.8e-01 5.5:2.4e-01 6.0:1.7e-01 7.0:3.9e-03; ratio of Kd 7.0 to 4.0: 2.3 (90 % interval 0.8-4.7)

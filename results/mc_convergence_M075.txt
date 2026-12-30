@@ -1,0 +1,15 @@
+(a) Kd=2.5e+05, Kp=2.82e+07: reference Pf 0.0947 (1e5 samples), first 2000 samples 0.1015, map 0.0935
+(a) Kd=3.2e+05, Kp=4.08e+07: reference Pf 0.3171 (1e5 samples), first 2000 samples 0.3155, map 0.3215
+(a) Kd=5.5e+05, Kp=4.82e+07: reference Pf 0.4857 (1e5 samples), first 2000 samples 0.4720, map 0.4915
+(b) Kd=2.5e+05: 11 gain pairs, 50 blocks of 2000: rms error 0.0086, binomial 0.0080, mean largest error of a row 0.0154
+    map row against the 1e5 samples: largest difference 0.0201
+(b) Kd=3.2e+05: 13 gain pairs, 50 blocks of 2000: rms error 0.0089, binomial 0.0081, mean largest error of a row 0.0162
+    map row against the 1e5 samples: largest difference 0.0201
+(b) Kd=5.5e+05: 22 gain pairs, 50 blocks of 2000: rms error 0.0078, binomial 0.0073, mean largest error of a row 0.0170
+    map row against the 1e5 samples: largest difference 0.0219
+(c) map against 1000000 surrogate samples: 46 rows, 819 gain pairs; rms 0.0091, largest 0.0276, inside the 95 % range 95.0 %
+mechanism shares, 16 x 12 grid, 2000 samples: only Hopf / with 2T / with Omega=0: [89.9  9.9  0.2] %; 90 % bootstrap intervals 89.7-90.0; 9.8-10.1; 0.1-0.2
+mechanism shares of the map, full grid: [95.2  4.2  0.6] %
+mechanism shares of the map, every second Kd and Kp: [94.4  4.9  0.7] %
+cells stable for the nominal system with Pf >= 0.1: 237 of 3874 (threshold shifted by the 95 % half-width: 221-247)
+largest 95 % half-width of a probability from 2000 samples: 0.0219

@@ -1,0 +1,114 @@
+tube, single mass, ideal voltage: 200 + 200 guideway samples, row reference other than 1: 0 of 219600
+   Kd=1e+04: nominal 1.530e+05 (Omega*/omega1 0.41) | beta=3 margin: vehicle 8.9, all 21.8 (21.0-22.5), direct 21.6 (20.8-22.1), 95 % of the guideways 20.4 | guideway share 0.88 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=1.5e+04: nominal 2.494e+05 (Omega*/omega1 0.49) | beta=3 margin: vehicle 8.0, all 18.1 (17.4-18.7), direct 17.8 (16.9-18.4), 95 % of the guideways 17.6 | guideway share 0.81 | valid 98.7 %, error on the nominal guideway 0.54 %
+   Kd=2e+04: nominal 3.678e+05 (Omega*/omega1 0.41) | beta=3 margin: vehicle 8.4, all 16.3 (15.7-16.9), direct 16.0 (15.5-16.6), 95 % of the guideways 15.7 | guideway share 0.74 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=3e+04: nominal 6.647e+05 (Omega*/omega1 0.26) | beta=3 margin: vehicle 8.3, all 14.9 (14.3-15.3), direct 14.6 (14.1-15.1), 95 % of the guideways 14.5 | guideway share 0.66 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=4e+04: nominal 1.035e+06 (Omega*/omega1 0.14) | beta=3 margin: vehicle 8.2, all 14.3 (13.8-14.8), direct 14.1 (13.6-14.6), 95 % of the guideways 14.2 | guideway share 0.62 | valid 99.9 %, error on the nominal guideway 0.01 %
+   x Kd=5e+04: nominal 1.477e+06 (Omega*/omega1 0.03) | beta=3 margin: vehicle 8.4, all 15.7 (15.1-16.3), direct 15.6 (15.0-16.2), 95 % of the guideways 15.4 | guideway share 0.63 | valid 91.6 %, error on the nominal guideway 0.14 %
+   x Kd=6e+04: nominal 1.946e+06 (Omega*/omega1 0.07) | beta=3 margin: vehicle 9.5, all 15.2 (14.5-15.9), direct 14.9 (14.2-15.6), 95 % of the guideways 16.1 | guideway share 0.57 | valid 84.6 %, error on the nominal guideway 0.42 %
+   Kd=8e+04: nominal 3.159e+06 (Omega*/omega1 0.25) | beta=3 margin: vehicle 8.1, all 13.9 (13.4-14.3), direct 13.8 (13.2-14.2), 95 % of the guideways 14.1 | guideway share 0.59 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=1e+05: nominal 4.564e+06 (Omega*/omega1 0.41) | beta=3 margin: vehicle 8.1, all 13.8 (13.3-14.3), direct 13.8 (13.1-14.1), 95 % of the guideways 14.0 | guideway share 0.58 | valid 100.0 %, error on the nominal guideway 0.01 %
+   medians over the 7 valid rows: vehicle 8.2, all 14.9, 95 % of the guideways 14.5, share 0.66; over all 9 rows: direct 14.9 (range 13.8-21.6), share 0.63 (range 0.57-0.88)
+tube, suspension, amplifier lag 0.2 ms: 200 + 200 guideway samples, row reference other than 1: 0 of 219600
+   Kd=1e+04: nominal 1.081e+05 (Omega*/omega1 0.37) | beta=3 margin: vehicle 7.1, all 12.4 (12.0-12.8), direct 12.3 (11.7-12.6), 95 % of the guideways 12.3 | guideway share 0.66 | valid 100.0 %, error on the nominal guideway 0.02 %
+   Kd=1.5e+04: nominal 1.771e+05 (Omega*/omega1 0.22) | beta=3 margin: vehicle 6.6, all 11.9 (11.4-12.3), direct 11.8 (11.2-12.0), 95 % of the guideways 11.9 | guideway share 0.67 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=2e+04: nominal 2.582e+05 (Omega*/omega1 0.10) | beta=3 margin: vehicle 6.4, all 12.1 (11.6-12.5), direct 11.8 (11.4-12.3), 95 % of the guideways 11.8 | guideway share 0.71 | valid 98.9 %, error on the nominal guideway 0.02 %
+   x Kd=3e+04: nominal 4.510e+05 (Omega*/omega1 0.11) | beta=3 margin: vehicle 7.1, all 13.3 (12.6-14.0), direct 13.3 (12.4-14.0), 95 % of the guideways 13.2 | guideway share 0.68 | valid 88.7 %, error on the nominal guideway 0.23 %
+   Kd=4e+04: nominal 6.779e+05 (Omega*/omega1 0.28) | beta=3 margin: vehicle 5.7, all 12.4 (11.8-12.8), direct 12.3 (11.6-12.8), 95 % of the guideways 11.9 | guideway share 0.78 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=5e+04: nominal 9.358e+05 (Omega*/omega1 0.44) | beta=3 margin: vehicle 5.6, all 12.7 (12.0-13.2), direct 12.5 (11.8-13.1), 95 % of the guideways 12.0 | guideway share 0.80 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=6e+04: nominal 1.221e+06 (Omega*/omega1 0.42) | beta=3 margin: vehicle 5.5, all 13.0 (12.3-13.6), direct 12.8 (12.1-13.6), 95 % of the guideways 12.0 | guideway share 0.81 | valid 100.0 %, error on the nominal guideway 0.01 %
+   Kd=8e+04: nominal 1.867e+06 (Omega*/omega1 0.16) | beta=3 margin: vehicle 5.4, all 13.7 (12.9-14.5), direct 13.7 (12.8-14.4), 95 % of the guideways 12.5 | guideway share 0.83 | valid 97.9 %, error on the nominal guideway 0.02 %
+   x Kd=1e+05: nominal 2.490e+06 (Omega*/omega1 0.06) | beta=3 margin: vehicle 10.6, all 37.0 (32.1-39.3), direct 34.0 (29.1-38.5), 95 % of the guideways 31.0 | guideway share 0.52 | valid 20.6 %, error on the nominal guideway 5.17 %
+   medians over the 7 valid rows: vehicle 5.7, all 12.4, 95 % of the guideways 12.0, share 0.78; over all 9 rows: direct 12.5 (range 11.8-34.0), share 0.71 (range 0.52-0.83)
+tube, suspension, current command 1 ms: 200 + 200 guideway samples, row reference other than 1: 0 of 146400
+   x Kd=6.125: nominal 1.613e+04 (Omega*/omega1 0.03) | beta=3 margin: vehicle 1.7, all 12.9 (12.0-13.7), direct 12.8 (11.8-13.5), 95 % of the guideways 13.2 | guideway share 0.74 | valid 54.6 %, error on the nominal guideway 3.33 %
+   Kd=8.575: nominal 2.135e+04 (Omega*/omega1 0.37) | beta=3 margin: vehicle 3.5, all 24.0 (17.1-26.2), direct 23.8 (19.4-25.9), 95 % of the guideways 9.3 | guideway share 0.82 | valid 96.9 %, error on the nominal guideway 0.01 %
+   Kd=12.25: nominal 2.764e+04 (Omega*/omega1 0.28) | beta=3 margin: vehicle 3.0, all 8.7 (8.0-9.5), direct 8.6 (8.0-9.5), 95 % of the guideways 7.3 | guideway share 0.87 | valid 100.0 %, error on the nominal guideway 0.00 %
+   Kd=18.38: nominal 3.771e+04 (Omega*/omega1 0.20) | beta=3 margin: vehicle 2.4, all 8.1 (7.2-9.0), direct 8.0 (7.1-9.0), 95 % of the guideways 6.5 | guideway share 0.89 | valid 100.0 %, error on the nominal guideway 0.00 %
+   Kd=24.5: nominal 4.749e+04 (Omega*/omega1 0.38) | beta=3 margin: vehicle 2.1, all 7.8 (6.8-8.8), direct 7.8 (6.8-8.8), 95 % of the guideways 6.0 | guideway share 0.91 | valid 100.0 %, error on the nominal guideway 0.00 %
+   Kd=36.75: nominal 6.663e+04 (Omega*/omega1 0.31) | beta=3 margin: vehicle 1.6, all 7.5 (6.4-8.8), direct 7.5 (6.4-8.8), 95 % of the guideways 5.5 | guideway share 0.94 | valid 100.0 %, error on the nominal guideway 0.00 %
+   medians over the 5 valid rows: vehicle 2.4, all 8.1, 95 % of the guideways 6.5, share 0.89; over all 6 rows: direct 8.3 (range 7.5-23.8), share 0.88 (range 0.74-0.94)
+tube, single mass, ideal voltage: cut-off 25.9 rad/s; first-order standard deviation of ln Kp*, guideway and vehicle level
+   Kd 1e+04: critical frequency 45 rad/s, 1.7 times the cut-off | ks +0.34 EI -0.25 rhoA -0.87 zeta -0.00 V +0.22 M +0.71 C -0.24 R +0.18 gap +0.11 | guideway 0.096, vehicle 0.037, share 0.87
+   Kd 1.5e+04: critical frequency 55 rad/s, 2.1 times the cut-off | ks +0.22 EI -0.27 rhoA -0.77 zeta -0.00 V +0.25 M +0.67 C -0.29 R +0.14 gap +0.10 | guideway 0.069, vehicle 0.035, share 0.79
+   Kd 2e+04: critical frequency 65 rad/s, 2.5 times the cut-off | ks +0.16 EI -0.27 rhoA -0.74 zeta -0.00 V +0.23 M +0.65 C -0.32 R +0.12 gap +0.09 | guideway 0.056, vehicle 0.034, share 0.73
+   Kd 3e+04: critical frequency 80 rad/s, 3.1 times the cut-off | ks +0.10 EI -0.27 rhoA -0.72 zeta -0.01 V +0.19 M +0.64 C -0.35 R +0.09 gap +0.07 | guideway 0.046, vehicle 0.034, share 0.65
+   Kd 4e+04: critical frequency 94 rad/s, 3.6 times the cut-off | ks +0.07 EI -0.28 rhoA -0.71 zeta -0.01 V +0.17 M +0.63 C -0.36 R +0.07 gap +0.06 | guideway 0.042, vehicle 0.034, share 0.62
+   Kd 5e+04: critical frequency 106 rad/s, 4.1 times the cut-off | ks +0.06 EI -0.27 rhoA -0.72 zeta -0.02 V +0.14 M +0.63 C -0.36 R +0.06 gap +0.06 | guideway 0.042, vehicle 0.033, share 0.61
+   Kd 6e+04: critical frequency 116 rad/s, 4.5 times the cut-off | ks +0.01 EI -0.79 rhoA -0.28 zeta +0.00 V +0.49 M +0.56 C -0.57 R +0.06 gap +0.05 | guideway 0.042, vehicle 0.038, share 0.55
+   Kd 8e+04: critical frequency 136 rad/s, 5.2 times the cut-off | ks +0.04 EI -0.26 rhoA -0.72 zeta -0.01 V +0.11 M +0.63 C -0.36 R +0.05 gap +0.04 | guideway 0.040, vehicle 0.033, share 0.59
+   Kd 1e+05: critical frequency 154 rad/s, 5.9 times the cut-off | ks +0.03 EI -0.27 rhoA -0.72 zeta -0.02 V +0.10 M +0.63 C -0.37 R +0.04 gap +0.04 | guideway 0.040, vehicle 0.033, share 0.59
+tube, suspension, amplifier lag 0.2 ms: cut-off 25.9 rad/s; first-order standard deviation of ln Kp*, guideway and vehicle level
+   Kd 1e+04: critical frequency 69 rad/s, 2.7 times the cut-off | ks +0.10 EI -0.20 rhoA -0.54 zeta -0.00 V +0.15 M +0.18 C -0.32 R +0.25 gap +0.14 | guideway 0.038, vehicle 0.029, share 0.63
+   Kd 1.5e+04: critical frequency 85 rad/s, 3.3 times the cut-off | ks +0.07 EI -0.22 rhoA -0.59 zeta -0.00 V +0.14 M +0.20 C -0.33 R +0.19 gap +0.13 | guideway 0.036, vehicle 0.026, share 0.66
+   Kd 2e+04: critical frequency 98 rad/s, 3.8 times the cut-off | ks +0.06 EI -0.25 rhoA -0.62 zeta -0.01 V +0.13 M +0.22 C -0.34 R +0.16 gap +0.12 | guideway 0.036, vehicle 0.024, share 0.69
+   Kd 3e+04: critical frequency 121 rad/s, 4.7 times the cut-off | ks +0.04 EI -0.32 rhoA -0.62 zeta -0.02 V +0.15 M +0.25 C -0.35 R +0.13 gap +0.10 | guideway 0.037, vehicle 0.024, share 0.71
+   Kd 4e+04: critical frequency 140 rad/s, 5.4 times the cut-off | ks +0.03 EI -0.26 rhoA -0.73 zeta -0.01 V +0.10 M +0.23 C -0.32 R +0.11 gap +0.09 | guideway 0.040, vehicle 0.021, share 0.78
+   Kd 5e+04: critical frequency 157 rad/s, 6.1 times the cut-off | ks +0.03 EI -0.28 rhoA -0.76 zeta -0.02 V +0.10 M +0.24 C -0.32 R +0.09 gap +0.08 | guideway 0.041, vehicle 0.021, share 0.80
+   Kd 6e+04: critical frequency 173 rad/s, 6.7 times the cut-off | ks +0.02 EI -0.29 rhoA -0.78 zeta -0.02 V +0.09 M +0.24 C -0.32 R +0.08 gap +0.07 | guideway 0.043, vehicle 0.020, share 0.81
+   Kd 8e+04: critical frequency 200 rad/s, 7.7 times the cut-off | ks +0.02 EI -0.32 rhoA -0.81 zeta -0.02 V +0.08 M +0.25 C -0.32 R +0.07 gap +0.06 | guideway 0.045, vehicle 0.020, share 0.83
+   Kd 1e+05: critical frequency 224 rad/s, 8.7 times the cut-off | ks -0.11 EI -1.64 rhoA +0.26 zeta +0.03 V -0.86 M +1.22 C -1.28 R +0.07 gap +0.06 | guideway 0.088, vehicle 0.083, share 0.53
+tube, suspension, current command 1 ms: cut-off 25.9 rad/s; first-order standard deviation of ln Kp*, guideway and vehicle level
+   Kd 6.125: critical frequency 221 rad/s, 8.5 times the cut-off | ks -0.04 EI +0.20 rhoA -0.62 zeta +0.04 V +0.22 M -0.30 C -0.29 R +0.00 gap +0.60 | guideway 0.037, vehicle 0.023, share 0.72
+   Kd 8.575: critical frequency 258 rad/s, 10.0 times the cut-off | ks +0.01 EI -0.20 rhoA -0.56 zeta -0.03 V +0.06 M -0.19 C -0.15 R +0.00 gap +0.34 | guideway 0.032, vehicle 0.013, share 0.85
+   Kd 12.25: critical frequency 297 rad/s, 11.5 times the cut-off | ks +0.01 EI -0.18 rhoA -0.50 zeta -0.03 V +0.05 M -0.16 C -0.13 R +0.00 gap +0.29 | guideway 0.029, vehicle 0.011, share 0.87
+   Kd 18.38: critical frequency 350 rad/s, 13.5 times the cut-off | ks +0.00 EI -0.15 rhoA -0.43 zeta -0.03 V +0.04 M -0.13 C -0.11 R +0.00 gap +0.23 | guideway 0.026, vehicle 0.009, share 0.89
+   Kd 24.5: critical frequency 394 rad/s, 15.2 times the cut-off | ks +0.00 EI -0.14 rhoA -0.39 zeta -0.03 V +0.03 M -0.11 C -0.09 R +0.00 gap +0.20 | guideway 0.024, vehicle 0.008, share 0.91
+   Kd 36.75: critical frequency 470 rad/s, 18.2 times the cut-off | ks +0.00 EI -0.12 rhoA -0.35 zeta -0.04 V +0.02 M -0.08 C -0.07 R +0.00 gap +0.16 | guideway 0.023, vehicle 0.006, share 0.94
+v030: cut-off 141.4 rad/s; first-order standard deviation of ln Kp*, guideway and vehicle level
+   Kd 1e+05: critical frequency 157 rad/s, 1.1 times the cut-off | ks +1.30 EI -0.44 rhoA -1.39 zeta +0.00 V +0.45 M +0.82 C +0.28 R +0.02 gap +0.02 | guideway 0.327, vehicle 0.038, share 0.99
+   Kd 1.2e+05: critical frequency 173 rad/s, 1.2 times the cut-off | ks +0.99 EI -0.57 rhoA -1.06 zeta +0.03 V +0.73 M +0.78 C +0.12 R +0.02 gap +0.02 | guideway 0.250, vehicle 0.034, share 0.98
+   Kd 1.5e+05: critical frequency 195 rad/s, 1.4 times the cut-off | ks +0.64 EI -0.73 rhoA -0.84 zeta -0.10 V +0.38 M +0.76 C -0.19 R +0.02 gap +0.02 | guideway 0.171, vehicle 0.034, share 0.96
+   Kd 1.8e+05: critical frequency 100 rad/s, 0.7 times the cut-off | ks -0.38 EI +2.64 rhoA -1.26 zeta +0.50 V +1.89 M +0.26 C +1.12 R +0.02 gap +0.02 | guideway 0.259, vehicle 0.057, share 0.95
+   Kd 2e+05: critical frequency 106 rad/s, 0.7 times the cut-off | ks -0.25 EI +1.98 rhoA -1.58 zeta +0.37 V +0.81 M +0.58 C +0.70 R +0.03 gap +0.03 | guideway 0.201, vehicle 0.043, share 0.96
+   Kd 2.2e+05: critical frequency 240 rad/s, 1.7 times the cut-off | ks -0.03 EI +1.33 rhoA -1.59 zeta +0.33 V +0.27 M +0.68 C +0.35 R +0.03 gap +0.03 | guideway 0.165, vehicle 0.035, share 0.96
+   Kd 2.4e+05: critical frequency 245 rad/s, 1.7 times the cut-off | ks +0.06 EI +0.84 rhoA -1.52 zeta +0.29 V -0.15 M +0.72 C +0.06 R +0.03 gap +0.03 | guideway 0.143, vehicle 0.031, share 0.95
+   Kd 3e+05: critical frequency 264 rad/s, 1.9 times the cut-off | ks +0.13 EI +0.02 rhoA -1.25 zeta +0.23 V -0.66 M +0.71 C -0.42 R +0.03 gap +0.03 | guideway 0.114, vehicle 0.038, share 0.90
+   Kd 4e+05: critical frequency 293 rad/s, 2.1 times the cut-off | ks -0.40 EI -0.90 rhoA -0.30 zeta +0.31 V -0.92 M +0.40 C -1.23 R +0.02 gap +0.02 | guideway 0.162, vehicle 0.064, share 0.86
+v080: cut-off 141.4 rad/s; first-order standard deviation of ln Kp*, guideway and vehicle level
+   Kd 1e+05: critical frequency 124 rad/s, 0.9 times the cut-off | ks -0.35 EI +0.06 rhoA -0.77 zeta -0.11 V -1.51 M +0.34 C -0.78 R +0.06 gap +0.06 | guideway 0.105, vehicle 0.042, share 0.86
+   Kd 1.4e+05: critical frequency 149 rad/s, 1.1 times the cut-off | ks -0.49 EI -0.02 rhoA -0.79 zeta -0.10 V -1.66 M +0.40 C -0.93 R +0.04 gap +0.04 | guideway 0.134, vehicle 0.050, share 0.88
+   Kd 2e+05: critical frequency 197 rad/s, 1.4 times the cut-off | ks -0.06 EI -0.32 rhoA -1.20 zeta -0.10 V -1.23 M +0.85 C -0.74 R +0.02 gap +0.02 | guideway 0.075, vehicle 0.052, share 0.67
+   Kd 2.5e+05: critical frequency 236 rad/s, 1.7 times the cut-off | ks +0.42 EI -0.46 rhoA -1.09 zeta -0.05 V +0.05 M +0.89 C -0.26 R +0.02 gap +0.02 | guideway 0.121, vehicle 0.041, share 0.90
+   Kd 3e+05: critical frequency 267 rad/s, 1.9 times the cut-off | ks +0.43 EI -0.44 rhoA -0.96 zeta -0.04 V +0.38 M +0.82 C -0.16 R +0.02 gap +0.01 | guideway 0.119, vehicle 0.037, share 0.91
+   Kd 3.5e+05: critical frequency 293 rad/s, 2.1 times the cut-off | ks +0.35 EI -0.39 rhoA -0.88 zeta -0.04 V +0.45 M +0.78 C -0.16 R +0.01 gap +0.01 | guideway 0.101, vehicle 0.035, share 0.89
+   Kd 4e+05: critical frequency 318 rad/s, 2.2 times the cut-off | ks +0.20 EI -0.15 rhoA -0.85 zeta -0.05 V +0.55 M +0.74 C -0.08 R +0.01 gap +0.01 | guideway 0.069, vehicle 0.032, share 0.82
+   Kd 4.5e+05: critical frequency 346 rad/s, 2.4 times the cut-off | ks +0.01 EI +1.07 rhoA -0.76 zeta +0.09 V +3.01 M +0.72 C +1.02 R +0.01 gap +0.01 | guideway 0.081, vehicle 0.060, share 0.65
+   Kd 5e+05: critical frequency 360 rad/s, 2.5 times the cut-off | ks +0.33 EI +0.60 rhoA -0.76 zeta +0.24 V +3.24 M +0.78 C +0.93 R +0.01 gap +0.01 | guideway 0.135, vehicle 0.057, share 0.85
+   Kd 5.5e+05: critical frequency 372 rad/s, 2.6 times the cut-off | ks +0.34 EI +0.12 rhoA -0.69 zeta +0.28 V +2.43 M +0.78 C +0.53 R +0.02 gap +0.02 | guideway 0.144, vehicle 0.043, share 0.92
+   Kd 6e+05: critical frequency 377 rad/s, 2.7 times the cut-off | ks +0.25 EI -0.18 rhoA -0.69 zeta +0.31 V +1.56 M +0.71 C +0.06 R +0.02 gap +0.02 | guideway 0.141, vehicle 0.031, share 0.95
+v125: cut-off 141.4 rad/s; first-order standard deviation of ln Kp*, guideway and vehicle level
+   Kd 1e+05: critical frequency 119 rad/s, 0.8 times the cut-off | ks -0.45 EI +1.33 rhoA -1.64 zeta -0.19 V -4.88 M -0.19 C -1.09 R +0.14 gap +0.13 | guideway 0.176, vehicle 0.057, share 0.91
+   Kd 1.3e+05: critical frequency 136 rad/s, 1.0 times the cut-off | ks -0.54 EI +0.91 rhoA -1.22 zeta -0.17 V -3.62 M -0.05 C -0.99 R +0.09 gap +0.08 | guideway 0.170, vehicle 0.050, share 0.92
+   Kd 1.6e+05: critical frequency 150 rad/s, 1.1 times the cut-off | ks -0.57 EI +0.66 rhoA -1.02 zeta -0.15 V -3.06 M +0.03 C -0.96 R +0.06 gap +0.06 | guideway 0.166, vehicle 0.048, share 0.92
+   Kd 2.2e+05: critical frequency 176 rad/s, 1.2 times the cut-off | ks -0.58 EI +0.38 rhoA -0.92 zeta -0.14 V -2.62 M +0.15 C -1.01 R +0.04 gap +0.04 | guideway 0.163, vehicle 0.051, share 0.91
+   Kd 2.8e+05: critical frequency 207 rad/s, 1.5 times the cut-off | ks -0.56 EI +0.15 rhoA -1.04 zeta -0.14 V -2.57 M +0.38 C -1.09 R +0.03 gap +0.03 | guideway 0.158, vehicle 0.057, share 0.88
+   Kd 3.5e+05: critical frequency 260 rad/s, 1.8 times the cut-off | ks -0.22 EI -0.31 rhoA -1.28 zeta -0.13 V -0.79 M +0.87 C -1.03 R +0.02 gap +0.02 | guideway 0.100, vehicle 0.064, share 0.71
+   Kd 4e+05: critical frequency 268 rad/s, 1.9 times the cut-off | ks -0.17 EI -0.09 rhoA -0.68 zeta -0.06 V +2.06 M +1.10 C +0.15 R +0.02 gap +0.01 | guideway 0.062, vehicle 0.048, share 0.62
+tube, single mass, ideal voltage: nominal upper end at 200 300 400 500 600 700 800 900 1000 km/h relative to that at 1000 km/h
+   Kd 1e+04: 0.32 0.41 0.85 0.87 0.90 0.92 0.95 0.98 1.00 | smallest 0.32
+   Kd 1.5e+04: 0.46 0.87 0.88 0.89 0.91 0.93 0.95 0.97 1.00 | smallest 0.46
+   Kd 2e+04: 0.88 0.89 0.90 0.91 0.92 0.94 0.96 0.98 1.00 | smallest 0.88
+   Kd 3e+04: 0.91 0.91 0.92 0.93 0.94 0.95 0.97 0.98 1.00 | smallest 0.91
+   Kd 4e+04: 0.92 0.92 0.93 0.94 0.95 0.96 0.97 0.98 1.00 | smallest 0.92
+   Kd 5e+04: 0.93 0.93 0.94 0.94 0.95 0.96 0.97 0.99 1.00 | smallest 0.93
+   Kd 6e+04: 0.95 0.95 0.96 0.96 0.97 0.98 0.99 0.99 1.00 | smallest 0.95
+   Kd 8e+04: 0.95 0.95 0.96 0.96 0.93 0.97 0.98 0.99 1.00 | smallest 0.93
+   Kd 1e+05: 0.94 0.92 0.96 0.96 0.97 0.97 0.98 0.99 1.00 | smallest 0.92
+tube, suspension, amplifier lag 0.2 ms: nominal upper end at 200 300 400 500 600 700 800 900 1000 km/h relative to that at 1000 km/h
+   Kd 1e+04: 0.92 0.93 0.93 0.94 0.95 0.96 0.97 0.99 1.00 | smallest 0.92
+   Kd 1.5e+04: 0.93 0.93 0.94 0.95 0.95 0.96 0.97 0.99 1.00 | smallest 0.93
+   Kd 2e+04: 0.94 0.94 0.94 0.95 0.96 0.97 0.98 0.99 1.00 | smallest 0.94
+   Kd 3e+04: 0.94 0.95 0.95 0.96 0.96 0.97 0.97 0.97 1.00 | smallest 0.94
+   Kd 4e+04: 0.95 0.96 0.96 0.93 0.96 0.98 0.98 0.99 1.00 | smallest 0.93
+   Kd 5e+04: 0.91 0.95 0.96 0.96 0.97 0.98 0.98 0.99 1.00 | smallest 0.91
+   Kd 6e+04: 0.95 0.96 0.96 0.97 0.97 0.98 0.98 0.99 1.00 | smallest 0.95
+   Kd 8e+04: 0.96 0.96 0.97 0.97 0.92 0.97 0.99 0.99 1.00 | smallest 0.92
+   Kd 1e+05: 1.00 1.00 1.00 1.01 1.01 1.02 1.03 1.04 1.00 | smallest 1.00
+tube, suspension, current command 1 ms: nominal upper end at 200 300 400 500 600 700 800 900 1000 km/h relative to that at 1000 km/h
+   Kd 6.125: 1.01 1.02 1.02 1.02 1.03 1.03 1.04 1.05 1.00 | smallest 1.00
+   Kd 8.575: 0.97 0.97 0.97 0.98 0.98 0.98 0.99 0.99 1.00 | smallest 0.97
+   Kd 12.25: 0.98 0.98 0.98 0.98 0.98 0.99 0.99 1.00 1.00 | smallest 0.98
+   Kd 18.38: 0.98 0.98 0.99 0.99 0.99 0.99 0.99 1.00 1.00 | smallest 0.98
+   Kd 24.5: inf 0.99 0.99 0.99 0.99 0.99 0.99 1.00 1.00 | smallest 0.99
+   Kd 36.75: inf 0.99 0.99 0.99 0.99 0.99 1.00 1.00 1.00 | smallest 0.99

@@ -1,0 +1,216 @@
+result set 'M075'; M uniform hw=0.07527; C normal cov=0.05000; R uniform hw=0.15700; gap normal cov=0.02000
+FORM on the vehicle-level surrogates (nominal guideway) against 4e6 samples of the same surrogates
+
+V/Vc 0p30: 29 valid rows
+  beta = 2
+    margin MC     5.14 to 19.37 (median 6.42)
+    margin FORM   5.41 to 20.49 (median 6.71)
+    FORM - MC margin (points)  0.17 to 1.13 (median 0.32)
+    beta_MC of the FORM frontier  2.10 to 2.34 (median 2.18)
+    beta_FORM of the MC frontier  1.73 to 1.91 (median 1.83)
+    HL-RF at the MC frontier: not converged on 2 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 0 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 17, C 12, R 0, gap 0
+    alpha^2 median: M 0.58, C 0.40, R 0.04, gap 0.00
+    rows with a second local minimum on the sphere: 0 (within 1e-3 in ln Kp: 0)
+  beta = 3
+    margin MC     5.74 to 25.42 (median 7.88)
+    margin FORM   5.89 to 26.34 (median 8.20)
+    FORM - MC margin (points)  0.11 to 0.95 (median 0.28)
+    beta_MC of the FORM frontier  3.11 to 3.53 (median 3.21)
+    beta_FORM of the MC frontier  2.54 to 2.89 (median 2.79)
+    HL-RF at the MC frontier: not converged on 29 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 1 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 12, C 17, R 0, gap 0
+    alpha^2 median: M 0.38, C 0.55, R 0.06, gap 0.00
+    rows with a second local minimum on the sphere: 0 (within 1e-3 in ln Kp: 0)
+  beta = 4
+    margin MC     5.97 to 30.14 (median 8.99)
+    margin FORM   6.06 to 30.81 (median 9.21)
+    FORM - MC margin (points)  0.06 to 0.74 (median 0.22)
+    beta_MC of the FORM frontier  4.07 to 4.75 (median 4.21)
+    beta_FORM of the MC frontier  3.41 to 3.91 (median 3.79)
+    HL-RF at the MC frontier: not converged on 29 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 2 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 9, C 20, R 0, gap 0
+    alpha^2 median: M 0.28, C 0.67, R 0.07, gap 0.00
+    rows with a second local minimum on the sphere: 0 (within 1e-3 in ln Kp: 0)
+  dominant variable changes between beta=2 and 4 on 8 rows
+  per row: Kd [1e5 V s/m]; margin MC / FORM at beta 2, 3, 4; beta_MC(FORM frontier) at 2, 3, 4; dominant variable at 2, 3, 4; HL-RF converged at 2, 3, 4
+    0.60   16.1/ 17.2  22.1/ 23.1  27.1/ 27.9   2.17 3.19 4.14   C   C   C    ynn
+    0.65   17.6/ 18.7  23.7/ 24.6  28.6/ 29.3   2.16 3.18 4.14   C   C   C    ynn
+    0.70   19.4/ 20.5  25.4/ 26.3  30.1/ 30.8   2.17 3.18 4.14   C   C   C    ynn
+    1.00    6.9/  7.1   9.0/  9.3  11.5/ 11.7   2.10 3.11 4.07   M   C   C    ynn
+    1.05    6.7/  7.1   8.5/  8.8  10.0/ 10.2   2.16 3.18 4.17   M   C   C    ynn
+    1.10    6.4/  6.7   7.9/  8.1   9.0/  9.2   2.17 3.20 4.19   M   C   C    ynn
+    1.15    6.1/  6.3   7.2/  7.4   7.9/  8.0   2.18 3.25 4.25   M   M   C    ynn
+    1.20    5.8/  6.0   6.5/  6.7   6.9/  7.0   2.20 3.34 4.38   M   M   M    ynn
+    1.25    5.6/  5.8   6.1/  6.2   6.3/  6.4   2.24 3.45 4.53   M   M   M    ynn
+    1.30    5.5/  5.7   6.0/  6.1   6.2/  6.3   2.25 3.48 4.64   M   M   M    ynn
+    1.35    5.6/  5.8   6.2/  6.4   6.5/  6.6   2.22 3.38 4.43   M   M   M    ynn
+    1.40    5.7/  5.9   6.6/  6.8   7.1/  7.2   2.20 3.29 4.35   M   M   C    ynn
+    1.45    5.8/  6.1   6.9/  7.1   7.5/  7.7   2.19 3.24 4.25   M   M   C    ynn
+    1.75   12.0/ 12.5  16.7/ 17.3  20.5/ 20.9   2.10 3.13 4.11   C   C   C    ynn
+    1.80   10.7/ 11.2  15.4/ 15.9  19.4/ 19.9   2.11 3.12 4.12   C   C   C    ynn
+    1.85    9.9/ 10.5  14.4/ 15.0  18.4/ 18.9   2.12 3.12 4.12   C   C   C    ynn
+    1.90    9.4/  9.9  13.6/ 14.1  17.4/ 17.8   2.13 3.13 4.12   C   C   C    ynn
+    1.95    8.8/  9.4  12.7/ 13.2  16.1/ 16.5   2.14 3.14 4.12   C   C   C    ynn
+    2.00    8.3/  8.8  11.7/ 12.2  14.7/ 15.0   2.15 3.15 4.14   C   C   C    ynn
+    2.05    7.7/  8.2  10.7/ 11.1  13.1/ 13.4   2.17 3.16 4.16   C   C   C    ynn
+    2.10    7.2/  7.7   9.7/ 10.1  11.6/ 11.9   2.18 3.18 4.17   C   C   C    ynn
+    2.15    6.7/  7.1   8.7/  9.1  10.2/ 10.5   2.19 3.21 4.21   C   C   C    nnn
+    2.20    6.2/  6.6   7.9/  8.2   9.0/  9.2   2.21 3.25 4.24   M   C   C    nnn
+    2.25    5.8/  6.2   7.1/  7.4   7.9/  8.1   2.23 3.30 4.34   M   C   C    ynn
+    2.30    5.5/  5.9   6.5/  6.8   7.1/  7.2   2.26 3.37 4.42   M   M   M    ynn
+    2.35    5.3/  5.6   6.1/  6.3   6.4/  6.6   2.30 3.44 4.75   M   M   M    ynn
+    2.40    5.2/  5.5   5.8/  6.0   6.1/  6.2   2.33 3.51 4.61   M   M   M    ynn
+    2.45    5.1/  5.4   5.7/  5.9   6.0/  6.1   2.34 3.53 4.56   M   M   M    ynn
+    2.50    5.2/  5.5   5.8/  6.0   6.1/  6.1   2.33 3.52 4.75   M   M   M    ynn
+
+V/Vc 0p80: 46 valid rows
+  beta = 2
+    margin MC     4.99 to 12.93 (median 7.26)
+    margin FORM   5.24 to 13.50 (median 7.64)
+    FORM - MC margin (points)  -0.20 to 0.63 (median 0.33)
+    beta_MC of the FORM frontier  1.82 to 2.38 (median 2.16)
+    beta_FORM of the MC frontier  1.72 to 2.13 (median 1.85)
+    HL-RF at the MC frontier: not converged on 6 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 1 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 25, C 21, R 0, gap 0
+    alpha^2 median: M 0.53, C 0.46, R 0.01, gap 0.00
+    rows with a second local minimum on the sphere: 1 (within 1e-3 in ln Kp: 1)
+  beta = 3
+    margin MC     5.48 to 19.37 (median 9.50)
+    margin FORM   5.61 to 19.85 (median 9.82)
+    FORM - MC margin (points)  -0.08 to 0.55 (median 0.32)
+    beta_MC of the FORM frontier  2.96 to 3.58 (median 3.17)
+    beta_FORM of the MC frontier  2.49 to 3.03 (median 2.83)
+    HL-RF at the MC frontier: not converged on 37 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 1 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 4, C 42, R 0, gap 0
+    alpha^2 median: M 0.33, C 0.66, R 0.02, gap 0.00
+    rows with a second local minimum on the sphere: 1 (within 1e-3 in ln Kp: 0)
+  beta = 4
+    margin MC     5.67 to 26.38 (median 11.11)
+    margin FORM   5.75 to 26.74 (median 11.41)
+    FORM - MC margin (points)  -0.02 to 0.50 (median 0.27)
+    beta_MC of the FORM frontier  3.99 to 4.67 (median 4.17)
+    beta_FORM of the MC frontier  3.35 to 4.01 (median 3.83)
+    HL-RF at the MC frontier: not converged on 46 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 4 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 4, C 42, R 0, gap 0
+    alpha^2 median: M 0.22, C 0.77, R 0.02, gap 0.00
+    rows with a second local minimum on the sphere: 1 (within 1e-3 in ln Kp: 0)
+  dominant variable changes between beta=2 and 4 on 21 rows
+  per row: Kd [1e5 V s/m]; margin MC / FORM at beta 2, 3, 4; beta_MC(FORM frontier) at 2, 3, 4; dominant variable at 2, 3, 4; HL-RF converged at 2, 3, 4
+    1.00    7.8/  8.1  11.1/ 11.5  14.1/ 14.4   2.09 3.12 4.12   C   C   C    yyn
+    1.10    8.0/  8.3  11.4/ 11.8  14.4/ 14.8   2.09 3.11 4.11   C   C   C    yyn
+    1.20    8.3/  8.6  11.8/ 12.1  14.8/ 15.2   2.09 3.11 4.10   C   C   C    yyn
+    1.30    8.6/  8.9  12.2/ 12.5  15.3/ 15.6   2.08 3.10 4.11   C   C   C    yyn
+    1.40    8.9/  9.3  12.6/ 13.0  15.8/ 16.2   2.08 3.10 4.12   C   C   C    yyn
+    1.50    9.5/  9.9  13.7/ 14.2  17.6/ 18.0   2.09 3.11 4.11   C   C   C    yyn
+    2.10    9.1/  9.6  12.6/ 13.1  16.1/ 16.5   2.15 3.14 4.16   C   C   C    ynn
+    2.20    8.4/  8.9  11.5/ 11.9  14.4/ 14.8   2.16 3.15 4.16   C   C   C    ynn
+    2.30    7.9/  8.3  10.4/ 10.8  12.8/ 13.2   2.16 3.16 4.17   M   C   C    ynn
+    2.40    7.5/  7.8   9.6/ 10.0  11.6/ 11.9   2.16 3.17 4.17   M   C   C    ynn
+    2.50    7.1/  7.5   9.0/  9.3  10.6/ 10.9   2.16 3.18 4.19   M   C   C    ynn
+    2.60    6.9/  7.2   8.5/  8.8   9.9/ 10.2   2.16 3.18 4.20   M   C   C    ynn
+    2.70    6.7/  7.0   8.2/  8.4   9.4/  9.6   2.16 3.18 4.21   M   C   C    ynn
+    2.80    6.5/  6.8   7.9/  8.1   9.0/  9.2   2.16 3.19 4.21   M   C   C    ynn
+    2.90    6.4/  6.7   7.7/  7.9   8.7/  8.9   2.16 3.19 4.21   M   C   C    ynn
+    3.00    6.3/  6.5   7.6/  7.8   8.5/  8.7   2.16 3.20 4.23   M   C   C    ynn
+    3.10    6.2/  6.5   7.4/  7.6   8.4/  8.5   2.16 3.20 4.22   M   C   C    ynn
+    3.20    6.2/  6.4   7.3/  7.5   8.2/  8.4   2.16 3.20 4.22   M   C   C    ynn
+    3.30    6.1/  6.3   7.3/  7.4   8.1/  8.3   2.16 3.20 4.22   M   C   C    ynn
+    3.40    6.0/  6.3   7.2/  7.4   8.1/  8.2   2.17 3.20 4.22   M   C   C    ynn
+    3.50    6.0/  6.2   7.1/  7.3   8.0/  8.2   2.17 3.20 4.23   M   C   C    ynn
+    3.60    5.9/  6.1   7.1/  7.3   8.0/  8.2   2.17 3.20 4.23   M   C   C    ynn
+    3.70    5.9/  6.1   7.1/  7.3   8.0/  8.2   2.16 3.20 4.21   M   C   C    ynn
+    3.80    5.8/  6.0   7.0/  7.2   8.2/  8.4   2.16 3.19 4.21   M   C   C    ynn
+    3.90    5.7/  5.9   7.0/  7.3   8.4/  8.7   2.16 3.19 4.20   M   C   C    ynn
+    4.00    5.6/  5.8   7.0/  7.4   8.9/  9.2   2.14 3.18 4.20   M   C   C    ynn
+    4.10    5.7/  5.5   7.5/  7.4  10.0/ 10.0   1.82 2.96 3.99   M   C   C    ynn
+    4.20    6.9/  7.2  10.6/ 11.1  15.4/ 15.8   2.11 3.10 4.08   C   C   C    ynn
+    4.30    9.2/  9.7  14.8/ 15.3  21.4/ 21.7   2.09 3.07 4.06   C   C   C    yyn
+    4.40   11.5/ 12.0  18.1/ 18.6  25.3/ 25.7   2.08 3.07 4.05   C   C   C    yyn
+    4.50   12.6/ 13.1  19.4/ 19.8  26.4/ 26.7   2.08 3.07 4.05   C   C   C    yyn
+    4.60   12.9/ 13.5  19.3/ 19.8  25.7/ 26.1   2.09 3.08 4.07   C   C   C    ynn
+    4.70   12.6/ 13.2  18.3/ 18.9  23.7/ 24.1   2.10 3.10 4.08   C   C   C    ynn
+    4.80   12.0/ 12.6  17.2/ 17.7  21.8/ 22.3   2.12 3.11 4.08   C   C   C    ynn
+    4.90   11.4/ 12.0  16.1/ 16.6  20.1/ 20.6   2.13 3.12 4.09   C   C   C    ynn
+    5.00   10.7/ 11.3  15.0/ 15.5  18.6/ 19.0   2.14 3.13 4.10   C   C   C    ynn
+    5.10   10.0/ 10.6  13.8/ 14.3  17.0/ 17.3   2.15 3.14 4.11   C   C   C    ynn
+    5.20    9.4/  9.9  12.7/ 13.2  15.4/ 15.7   2.15 3.15 4.13   C   C   C    ynn
+    5.30    8.7/  9.2  11.6/ 12.0  13.8/ 14.1   2.16 3.16 4.16   C   C   C    ynn
+    5.40    8.0/  8.5  10.5/ 10.8  12.2/ 12.5   2.17 3.17 4.18   C   C   C    ynn
+    5.50    7.4/  7.8   9.4/  9.7  10.6/ 10.8   2.18 3.19 4.22   M   C   C    nnn
+    5.60    6.8/  7.2   8.3/  8.6   9.1/  9.3   2.20 3.23 4.28   M   C   C    nnn
+    5.70    6.2/  6.5   7.3/  7.5   7.8/  7.9   2.21 3.33 4.45   M   M   M    nnn
+    5.80    5.7/  6.0   6.5/  6.6   6.7/  6.8   2.25 3.45 4.67   M   M   M    nnn
+    5.90    5.3/  5.5   5.8/  6.0   6.0/  6.1   2.33 3.54 4.64   M   M   M    nnn
+    6.00    5.0/  5.2   5.5/  5.6   5.7/  5.8   2.38 3.58 4.67   M   M   M    nnn
+
+V/Vc 1p25: 26 valid rows
+  beta = 2
+    margin MC     8.48 to 10.98 (median 9.47)
+    margin FORM   8.86 to 11.41 (median 9.56)
+    FORM - MC margin (points)  0.01 to 0.54 (median 0.11)
+    beta_MC of the FORM frontier  2.00 to 2.31 (median 2.03)
+    beta_FORM of the MC frontier  1.74 to 2.00 (median 1.97)
+    HL-RF at the MC frontier: not converged on 2 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 0 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 2, C 24, R 0, gap 0
+    alpha^2 median: M 0.04, C 0.93, R 0.01, gap 0.00
+    rows with a second local minimum on the sphere: 0 (within 1e-3 in ln Kp: 0)
+  beta = 3
+    margin MC     9.28 to 15.79 (median 13.29)
+    margin FORM   9.43 to 16.32 (median 13.44)
+    FORM - MC margin (points)  0.04 to 0.53 (median 0.16)
+    beta_MC of the FORM frontier  3.01 to 3.57 (median 3.05)
+    beta_FORM of the MC frontier  2.57 to 2.99 (median 2.95)
+    HL-RF at the MC frontier: not converged on 2 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 0 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 2, C 24, R 0, gap 0
+    alpha^2 median: M 0.04, C 0.94, R 0.01, gap 0.00
+    rows with a second local minimum on the sphere: 0 (within 1e-3 in ln Kp: 0)
+  beta = 4
+    margin MC     9.55 to 20.27 (median 16.80)
+    margin FORM   9.73 to 20.74 (median 16.96)
+    FORM - MC margin (points)  0.02 to 0.47 (median 0.16)
+    beta_MC of the FORM frontier  4.01 to 4.59 (median 4.05)
+    beta_FORM of the MC frontier  3.41 to 3.99 (median 3.95)
+    HL-RF at the MC frontier: not converged on 5 rows, converged to a non-global point on 0
+    iHL-RF (line search):     not converged on 0 rows, converged to a non-global point on 0
+    dominant variable of the design point: M 1, C 24, R 0, gap 1
+    alpha^2 median: M 0.04, C 0.95, R 0.01, gap 0.00
+    rows with a second local minimum on the sphere: 0 (within 1e-3 in ln Kp: 0)
+  dominant variable changes between beta=2 and 4 on 1 rows
+  per row: Kd [1e5 V s/m]; margin MC / FORM at beta 2, 3, 4; beta_MC(FORM frontier) at 2, 3, 4; dominant variable at 2, 3, 4; HL-RF converged at 2, 3, 4
+    0.90   11.0/ 11.4  15.8/ 16.3  20.3/ 20.7   2.09 3.12 4.09   C   C   C    yyn
+    1.00   10.4/ 10.7  14.9/ 15.3  19.1/ 19.5   2.07 3.10 4.06   C   C   C    yyy
+    1.10    9.9/ 10.1  14.2/ 14.5  18.2/ 18.5   2.05 3.08 4.05   C   C   C    yyy
+    1.20    9.6/  9.7  13.7/ 13.9  17.6/ 17.8   2.03 3.06 4.05   C   C   C    yyy
+    1.30    9.3/  9.4  13.3/ 13.5  17.1/ 17.2   2.02 3.05 4.04   C   C   C    yyy
+    1.40    9.1/  9.2  13.1/ 13.2  16.7/ 16.8   2.02 3.03 4.02   C   C   C    yyy
+    1.50    9.0/  9.0  12.9/ 13.0  16.4/ 16.5   2.01 3.02 4.02   C   C   C    yyy
+    1.60    8.9/  9.0  12.8/ 12.8  16.3/ 16.3   2.01 3.02 4.01   C   C   C    yyy
+    1.70    8.9/  8.9  12.7/ 12.7  16.2/ 16.2   2.00 3.01 4.01   C   C   C    yyy
+    1.80    8.9/  8.9  12.7/ 12.7  16.1/ 16.1   2.00 3.01 4.01   C   C   C    yyy
+    1.90    8.9/  8.9  12.7/ 12.7  16.1/ 16.1   2.00 3.01 4.01   C   C   C    yyy
+    2.00    9.0/  9.0  12.7/ 12.8  16.1/ 16.2   2.00 3.02 4.02   C   C   C    yyy
+    2.10    9.0/  9.1  12.8/ 12.9  16.2/ 16.3   2.01 3.02 4.02   C   C   C    yyy
+    2.20    9.1/  9.2  12.9/ 13.0  16.3/ 16.4   2.01 3.03 4.05   C   C   C    yyy
+    2.30    9.3/  9.3  13.1/ 13.2  16.5/ 16.6   2.01 3.03 4.05   C   C   C    yyy
+    2.40    9.4/  9.5  13.2/ 13.4  16.7/ 16.8   2.02 3.04 4.05   C   C   C    yyy
+    2.50    9.6/  9.6  13.5/ 13.6  16.9/ 17.1   2.02 3.04 4.06   C   C   C    yyy
+    2.60    9.7/  9.8  13.7/ 13.9  17.2/ 17.4   2.03 3.05 4.07   C   C   C    yyy
+    2.70    9.9/ 10.1  13.9/ 14.1  17.5/ 17.7   2.04 3.05 4.07   C   C   C    yyy
+    2.80   10.1/ 10.3  14.2/ 14.4  17.8/ 18.0   2.05 3.06 4.09   C   C   C    yyy
+    2.90   10.3/ 10.6  14.5/ 14.8  18.1/ 18.4   2.05 3.07 4.10   C   C   C    yyy
+    3.00   10.5/ 10.8  14.8/ 15.1  18.5/ 18.8   2.06 3.08 4.09   C   C   C    yyy
+    3.10   10.8/ 11.1  15.1/ 15.4  18.9/ 19.2   2.07 3.09 4.11   C   C   C    yyn
+    3.20   10.9/ 11.3  15.3/ 15.7  19.2/ 19.6   2.08 3.09 4.10   C   C   C    yyn
+    3.80   10.4/ 11.0  12.3/ 12.5  12.8/ 12.9   2.21 3.29 4.54   M   M   M    nnn
+    3.90    8.5/  8.9   9.3/  9.4   9.5/  9.7   2.31 3.57 4.59   M   M   gap  nnn
+
+elapsed 175 s

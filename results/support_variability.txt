@@ -1,0 +1,47 @@
+boundary with independent support stiffnesses (mean kept) relative to identical supports, 8 sequences of 1000 spans
+V/Vc=0.80: FE boundary with identical supports against the classifier: [-0.18, -0.22, -0.25, -0.3, -0.55, -0.64, -0.66] %
+V/Vc=0.80 Kd=2.70e5 CoV 0.05: boundary shift -0.00 % (mean exponent); single sequences -0.14 to +0.11 %
+V/Vc=0.80 Kd=3.20e5 CoV 0.05: boundary shift +0.02 % (mean exponent); single sequences -0.10 to +0.11 %
+V/Vc=0.80 Kd=3.80e5 CoV 0.05: boundary shift +0.02 % (mean exponent); single sequences -0.06 to +0.10 %
+V/Vc=0.80 Kd=4.30e5 CoV 0.05: boundary shift -0.00 % (mean exponent); single sequences -0.01 to +0.00 %
+V/Vc=0.80 Kd=4.80e5 CoV 0.05: boundary shift +0.06 % (mean exponent); single sequences -0.01 to +0.13 %
+V/Vc=0.80 Kd=5.30e5 CoV 0.05: boundary shift +0.10 % (mean exponent); single sequences -0.00 to +0.20 %
+V/Vc=0.80 Kd=5.80e5 CoV 0.05: boundary shift +0.11 % (mean exponent); single sequences +0.03 to +0.18 %
+V/Vc=0.80 Kd=2.70e5 CoV 0.10: boundary shift -0.07 % (mean exponent); single sequences -0.34 to +0.16 %
+V/Vc=0.80 Kd=3.20e5 CoV 0.10: boundary shift +0.03 % (mean exponent); single sequences -0.21 to +0.22 %
+V/Vc=0.80 Kd=3.80e5 CoV 0.10: boundary shift +0.06 % (mean exponent); single sequences -0.08 to +0.22 %
+V/Vc=0.80 Kd=4.30e5 CoV 0.10: boundary shift -0.01 % (mean exponent); single sequences -0.03 to -0.00 %
+V/Vc=0.80 Kd=4.80e5 CoV 0.10: boundary shift +0.21 % (mean exponent); single sequences +0.07 to +0.33 %
+V/Vc=0.80 Kd=5.30e5 CoV 0.10: boundary shift +0.38 % (mean exponent); single sequences +0.17 to +0.57 %
+V/Vc=0.80 Kd=5.80e5 CoV 0.10: boundary shift +0.41 % (mean exponent); single sequences +0.26 to +0.56 %
+V/Vc=0.80 Kd=2.70e5 CoV 0.25: boundary shift -0.78 % (mean exponent); single sequences -1.31 to -0.33 %
+V/Vc=0.80 Kd=3.20e5 CoV 0.25: boundary shift -0.05 % (mean exponent); single sequences -0.72 to +0.52 %
+V/Vc=0.80 Kd=3.80e5 CoV 0.25: boundary shift +0.23 % (mean exponent); single sequences -0.18 to +0.69 %
+V/Vc=0.80 Kd=4.30e5 CoV 0.25: boundary shift -0.03 % (mean exponent); single sequences -0.05 to -0.01 %
+V/Vc=0.80 Kd=4.80e5 CoV 0.25: boundary shift +1.01 % (mean exponent); single sequences +0.74 to +1.38 %
+V/Vc=0.80 Kd=5.30e5 CoV 0.25: boundary shift +1.98 % (mean exponent); single sequences +1.51 to +2.52 %
+V/Vc=0.80 Kd=5.80e5 CoV 0.25: boundary shift +2.28 % (mean exponent); single sequences +1.85 to +2.76 %
+V/Vc=0.30: FE boundary with identical supports against the classifier: [-0.15, -0.2, -0.27, -0.31] %
+V/Vc=0.30 Kd=1.20e5 CoV 0.05: boundary shift +0.28 % (mean exponent); single sequences +0.01 to +0.54 %
+V/Vc=0.30 Kd=1.40e5 CoV 0.05: boundary shift +0.13 % (mean exponent); single sequences -0.09 to +0.27 %
+V/Vc=0.30 Kd=2.00e5 CoV 0.05: boundary shift +0.04 % (mean exponent); single sequences -0.02 to +0.11 %
+V/Vc=0.30 Kd=2.40e5 CoV 0.05: boundary shift +0.08 % (mean exponent); single sequences +0.06 to +0.10 %
+V/Vc=0.30 Kd=1.20e5 CoV 0.10: boundary shift +0.97 % (mean exponent); single sequences +0.31 to +1.50 %
+V/Vc=0.30 Kd=1.40e5 CoV 0.10: boundary shift +0.46 % (mean exponent); single sequences -0.05 to +0.77 %
+V/Vc=0.30 Kd=2.00e5 CoV 0.10: boundary shift +0.23 % (mean exponent); single sequences +0.08 to +0.36 %
+V/Vc=0.30 Kd=2.40e5 CoV 0.10: boundary shift +0.30 % (mean exponent); single sequences +0.25 to +0.35 %
+V/Vc=0.30 Kd=1.20e5 CoV 0.25: boundary shift -2.51 % (mean exponent); single sequences -4.53 to -0.87 %
+V/Vc=0.30 Kd=1.40e5 CoV 0.25: boundary shift -0.29 % (mean exponent); single sequences -1.40 to +1.05 %
+V/Vc=0.30 Kd=2.00e5 CoV 0.25: boundary shift +2.45 % (mean exponent); single sequences +1.95 to +2.73 %
+V/Vc=0.30 Kd=2.40e5 CoV 0.25: boundary shift +1.74 % (mean exponent); single sequences +1.54 to +2.01 %
+V/Vc=1.25: FE boundary with identical supports against the classifier: [0.06, 0.04, 0.01] %
+V/Vc=1.25 Kd=1.50e5 CoV 0.05: boundary shift +0.02 % (mean exponent); single sequences -0.31 to +0.16 %
+V/Vc=1.25 Kd=2.20e5 CoV 0.05: boundary shift -0.05 % (mean exponent); single sequences -0.27 to +0.22 %
+V/Vc=1.25 Kd=3.00e5 CoV 0.05: boundary shift +0.05 % (mean exponent); single sequences -0.04 to +0.16 %
+V/Vc=1.25 Kd=1.50e5 CoV 0.10: boundary shift +0.14 % (mean exponent); single sequences -0.46 to +0.44 %
+V/Vc=1.25 Kd=2.20e5 CoV 0.10: boundary shift +0.07 % (mean exponent); single sequences -0.48 to +0.57 %
+V/Vc=1.25 Kd=3.00e5 CoV 0.10: boundary shift +0.25 % (mean exponent); single sequences +0.09 to +0.45 %
+V/Vc=1.25 Kd=1.50e5 CoV 0.25: boundary shift +0.93 % (mean exponent); single sequences -0.79 to +1.73 %
+V/Vc=1.25 Kd=2.20e5 CoV 0.25: boundary shift +1.49 % (mean exponent); single sequences +0.04 to +2.68 %
+V/Vc=1.25 Kd=3.00e5 CoV 0.25: boundary shift +1.44 % (mean exponent); single sequences +0.82 to +2.07 %
+474 s with 12 processes

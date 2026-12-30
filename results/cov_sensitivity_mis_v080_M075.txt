@@ -1,0 +1,66 @@
+pooled frontiers for other coefficients of variation, V/Vc = 0.8, result set 'M075', 600 guideway samples
+check: baseline against pooled_tail_mis, largest relative difference 1.3e-06
+ks   0.15  ESS 264, rows 35 (left out: none); largest single-sample share at beta=3 median 0.14, max 0.26
+ks   0.15  beta=2: median margin 17.6 [16.6, 18.8], range 13.1-27.1; baseline on the same rows 21.7; change of the median -4.1 [-5.2, -3.0]; change per row -4.7 to -0.6 (median -3.5), largest at Kd 1.0; Kd<=3.9: 16.0 from 19.9, upper branch: 26.2 from 28.3
+ks   0.15  beta=3: median margin 26.4 [24.8, 27.6], range 19.2-37.6; baseline on the same rows 34.2; change of the median -7.8 [-9.6, -5.8]; change per row -10.0 to -1.4 (median -3.6), largest at Kd 1.0; Kd<=3.9: 22.7 from 26.4, upper branch: 34.7 from 38.0
+ks   0.15  with the three further loops (1200 samples): beta=2 17.6 from 21.6, beta=3 26.9 from 34.2
+ks   0.20  ESS 339, rows 35 (left out: none); largest single-sample share at beta=3 median 0.16, max 0.24
+ks   0.20  beta=2: median margin 19.4 [18.5, 20.7], range 14.6-29.1; baseline on the same rows 21.7; change of the median -2.3 [-2.9, -1.5]; change per row -2.7 to -0.2 (median -1.5), largest at Kd 1.0; Kd<=3.9: 18.3 from 19.9, upper branch: 27.4 from 28.3
+ks   0.20  beta=3: median margin 30.5 [28.2, 32.3], range 20.7-40.4; baseline on the same rows 34.2; change of the median -3.6 [-5.7, -1.8]; change per row -7.5 to -0.6 (median -1.8), largest at Kd 2.3; Kd<=3.9: 24.4 from 26.4, upper branch: 36.7 from 38.0
+ks   0.20  with the three further loops (1200 samples): beta=2 19.5 from 21.6, beta=3 29.7 from 34.2
+ks   0.25* ESS 389, rows 35 (left out: none); largest single-sample share at beta=3 median 0.19, max 0.23
+ks   0.25* beta=2: median margin 21.7 [20.3, 23.1], range 15.9-30.8; baseline on the same rows 21.7; change of the median +0.0 [+0.0, +0.0]; change per row +0.0 to +0.0 (median +0.0), largest at Kd 1.0; Kd<=3.9: 19.9 from 19.9, upper branch: 28.3 from 28.3
+ks   0.25* beta=3: median margin 34.2 [32.5, 35.3], range 22.5-42.6; baseline on the same rows 34.2; change of the median +0.0 [+0.0, +0.0]; change per row +0.0 to +0.0 (median +0.0), largest at Kd 1.0; Kd<=3.9: 26.4 from 26.4, upper branch: 38.0 from 38.0
+ks   0.25* with the three further loops (1200 samples): beta=2 21.6 from 21.6, beta=3 34.2 from 34.2
+ks   0.30  ESS 413, rows 35 (left out: none); largest single-sample share at beta=3 median 0.14, max 0.37
+ks   0.30  beta=2: median margin 24.3 [22.4, 25.7], range 17.0-31.9; baseline on the same rows 21.7; change of the median +2.6 [+1.6, +3.5]; change per row +0.1 to +3.7 (median +1.1), largest at Kd 1.0; Kd<=3.9: 21.1 from 19.9, upper branch: 28.8 from 28.3
+ks   0.30  beta=3: median margin 35.5 [34.3, 37.9], range 25.2-60.8; baseline on the same rows 34.2; change of the median +1.4 [+0.6, +3.6]; change per row +0.7 to +27.6 (median +2.1), largest at Kd 2.3; Kd<=3.9: 28.5 from 26.4, upper branch: 39.6 from 38.0
+ks   0.30  with the three further loops (1200 samples): beta=2 23.9 from 21.6, beta=3 35.8 from 34.2
+ks   0.35  ESS 418, rows 35 (left out: none); largest single-sample share at beta=3 median 0.25, max 0.64
+ks   0.35  beta=2: median margin 25.8 [24.3, 26.9], range 17.9-32.9; baseline on the same rows 21.7; change of the median +4.1 [+2.4, +5.7]; change per row +0.2 to +8.3 (median +2.0), largest at Kd 1.0; Kd<=3.9: 22.1 from 19.9, upper branch: 29.3 from 28.3
+ks   0.35  beta=3: median margin 38.6 [35.8, 40.8], range 27.4-71.3; baseline on the same rows 34.2; change of the median +4.5 [+2.0, +6.7]; change per row +1.7 to +38.1 (median +3.9), largest at Kd 2.3; Kd<=3.9: 30.4 from 26.4, upper branch: 41.5 from 38.0
+ks   0.35  with the three further loops (1200 samples): beta=2 25.9 from 21.6, beta=3 38.7 from 34.2
+zeta 0.20  ESS 223, rows 35 (left out: none); largest single-sample share at beta=3 median 0.24, max 0.32
+zeta 0.20  beta=2: median margin 20.1 [19.2, 20.5], range 15.5-24.7; baseline on the same rows 21.7; change of the median -1.6 [-3.1, -0.6]; change per row -8.1 to -0.1 (median -1.1), largest at Kd 6.0; Kd<=3.9: 19.7 from 19.9, upper branch: 21.6 from 28.3
+zeta 0.20  beta=3: median margin 26.1 [25.2, 27.2], range 21.3-34.9; baseline on the same rows 34.2; change of the median -8.0 [-9.5, -5.9]; change per row -10.0 to -0.8 (median -1.7), largest at Kd 6.0; Kd<=3.9: 25.6 from 26.4, upper branch: 29.0 from 38.0
+zeta 0.20  with the three further loops (1200 samples): beta=2 20.3 from 21.6, beta=3 27.0 from 34.2
+zeta 0.30  ESS 321, rows 35 (left out: none); largest single-sample share at beta=3 median 0.20, max 0.22
+zeta 0.30  beta=2: median margin 20.8 [19.9, 21.8], range 15.8-27.9; baseline on the same rows 21.7; change of the median -0.9 [-1.8, -0.1]; change per row -3.7 to +0.0 (median -0.7), largest at Kd 6.0; Kd<=3.9: 19.9 from 19.9, upper branch: 25.2 from 28.3
+zeta 0.30  beta=3: median margin 30.4 [29.1, 31.1], range 21.7-38.8; baseline on the same rows 34.2; change of the median -3.8 [-5.2, -2.4]; change per row -4.4 to -0.4 (median -1.0), largest at Kd 6.0; Kd<=3.9: 26.0 from 26.4, upper branch: 34.4 from 38.0
+zeta 0.30  with the three further loops (1200 samples): beta=2 20.9 from 21.6, beta=3 30.2 from 34.2
+zeta 0.40* ESS 389, rows 35 (left out: none); largest single-sample share at beta=3 median 0.19, max 0.23
+zeta 0.40* beta=2: median margin 21.7 [20.3, 23.1], range 15.9-30.8; baseline on the same rows 21.7; change of the median +0.0 [+0.0, +0.0]; change per row +0.0 to +0.0 (median +0.0), largest at Kd 1.0; Kd<=3.9: 19.9 from 19.9, upper branch: 28.3 from 28.3
+zeta 0.40* beta=3: median margin 34.2 [32.5, 35.3], range 22.5-42.6; baseline on the same rows 34.2; change of the median +0.0 [+0.0, +0.0]; change per row +0.0 to +0.0 (median +0.0), largest at Kd 1.0; Kd<=3.9: 26.4 from 26.4, upper branch: 38.0 from 38.0
+zeta 0.40* with the three further loops (1200 samples): beta=2 21.6 from 21.6, beta=3 34.2 from 34.2
+zeta 0.50  ESS 418, rows 34 (left out: 3.9); largest single-sample share at beta=3 median 0.23, max 0.32
+zeta 0.50  beta=2: median margin 22.7 [21.1, 24.5], range 16.5-33.2; baseline on the same rows 21.7; change of the median +1.0 [+0.3, +1.8]; change per row +0.0 to +3.3 (median +0.9), largest at Kd 6.0; Kd<=3.9: 20.0 from 20.0, upper branch: 31.0 from 28.3
+zeta 0.50  beta=3: median margin 36.4 [33.6, 38.5], range 23.8-46.6; baseline on the same rows 34.4; change of the median +2.0 [+0.4, +4.2]; change per row +0.5 to +5.5 (median +1.3), largest at Kd 5.9; Kd<=3.9: 27.0 from 26.5, upper branch: 43.0 from 38.0
+zeta 0.50  with the three further loops (1200 samples): beta=2 22.7 from 21.6, beta=3 35.7 from 34.2
+zeta 0.60  ESS 409, rows 24 (left out: 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.9); largest single-sample share at beta=3 median 0.32, max 0.58
+zeta 0.60  beta=2: median margin 31.4 [29.7, 33.3], range 16.7-35.5; baseline on the same rows 25.7; change of the median +5.6 [+4.0, +8.1]; change per row +0.1 to +5.7 (median +4.8), largest at Kd 6.0; Kd<=3.9: 18.6 from 18.5, upper branch: 33.4 from 28.3
+zeta 0.60  beta=3: median margin 43.2 [40.8, 45.7], range 25.0-49.9; baseline on the same rows 35.3; change of the median +7.9 [+5.2, +10.6]; change per row +1.4 to +8.9 (median +7.3), largest at Kd 6.0; Kd<=3.9: 26.6 from 24.8, upper branch: 46.2 from 38.0
+zeta 0.60  with the three further loops (1200 samples): beta=2 31.1 from 25.9, beta=3 42.8 from 35.2
+rhoA 0.03  ESS 270, rows 35 (left out: none); largest single-sample share at beta=3 median 0.25, max 0.35
+rhoA 0.03  beta=2: median margin 20.7 [19.1, 22.5], range 14.8-30.3; baseline on the same rows 21.7; change of the median -1.0 [-1.8, -0.3]; change per row -1.6 to +0.2 (median -1.0), largest at Kd 2.3; Kd<=3.9: 18.8 from 19.9, upper branch: 28.1 from 28.3
+rhoA 0.03  beta=3: median margin 33.6 [30.3, 34.7], range 20.0-41.3; baseline on the same rows 34.2; change of the median -0.5 [-3.2, -0.0]; change per row -4.9 to -0.4 (median -1.3), largest at Kd 2.3; Kd<=3.9: 23.9 from 26.4, upper branch: 37.3 from 38.0
+rhoA 0.03  with the three further loops (1200 samples): beta=2 20.8 from 21.6, beta=3 32.5 from 34.2
+rhoA 0.04  ESS 337, rows 35 (left out: none); largest single-sample share at beta=3 median 0.22, max 0.30
+rhoA 0.04  beta=2: median margin 21.2 [19.7, 22.8], range 15.3-30.5; baseline on the same rows 21.7; change of the median -0.5 [-0.9, -0.2]; change per row -0.9 to +0.0 (median -0.5), largest at Kd 2.3; Kd<=3.9: 19.3 from 19.9, upper branch: 28.1 from 28.3
+rhoA 0.04  beta=3: median margin 33.8 [31.5, 34.8], range 21.2-41.9; baseline on the same rows 34.2; change of the median -0.4 [-1.5, -0.0]; change per row -2.8 to -0.4 (median -0.7), largest at Kd 2.3; Kd<=3.9: 25.0 from 26.4, upper branch: 37.5 from 38.0
+rhoA 0.04  with the three further loops (1200 samples): beta=2 21.3 from 21.6, beta=3 33.3 from 34.2
+rhoA 0.05* ESS 389, rows 35 (left out: none); largest single-sample share at beta=3 median 0.19, max 0.23
+rhoA 0.05* beta=2: median margin 21.7 [20.3, 23.1], range 15.9-30.8; baseline on the same rows 21.7; change of the median +0.0 [+0.0, +0.0]; change per row +0.0 to +0.0 (median +0.0), largest at Kd 1.0; Kd<=3.9: 19.9 from 19.9, upper branch: 28.3 from 28.3
+rhoA 0.05* beta=3: median margin 34.2 [32.5, 35.3], range 22.5-42.6; baseline on the same rows 34.2; change of the median +0.0 [+0.0, +0.0]; change per row +0.0 to +0.0 (median +0.0), largest at Kd 1.0; Kd<=3.9: 26.4 from 26.4, upper branch: 38.0 from 38.0
+rhoA 0.05* with the three further loops (1200 samples): beta=2 21.6 from 21.6, beta=3 34.2 from 34.2
+rhoA 0.06  ESS 420, rows 35 (left out: none); largest single-sample share at beta=3 median 0.15, max 0.19
+rhoA 0.06  beta=2: median margin 22.2 [21.0, 23.5], range 16.6-31.0; baseline on the same rows 21.7; change of the median +0.5 [+0.2, +0.9]; change per row +0.1 to +0.9 (median +0.5), largest at Kd 2.3; Kd<=3.9: 20.5 from 19.9, upper branch: 28.5 from 28.3
+rhoA 0.06  beta=3: median margin 35.0 [33.1, 35.8], range 23.5-43.4; baseline on the same rows 34.2; change of the median +0.9 [+0.1, +1.2]; change per row +0.4 to +2.3 (median +0.8), largest at Kd 2.3; Kd<=3.9: 27.4 from 26.4, upper branch: 38.8 from 38.0
+rhoA 0.06  with the three further loops (1200 samples): beta=2 22.0 from 21.6, beta=3 34.7 from 34.2
+rhoA 0.08  ESS 431, rows 35 (left out: none); largest single-sample share at beta=3 median 0.16, max 0.22
+rhoA 0.08  beta=2: median margin 23.1 [22.4, 24.3], range 17.9-31.5; baseline on the same rows 21.7; change of the median +1.4 [+0.8, +2.4]; change per row +0.2 to +2.4 (median +1.5), largest at Kd 2.3; Kd<=3.9: 21.7 from 19.9, upper branch: 29.0 from 28.3
+rhoA 0.08  beta=3: median margin 36.1 [34.1, 37.1], range 25.2-45.2; baseline on the same rows 34.2; change of the median +1.9 [+0.5, +2.8]; change per row +0.9 to +5.0 (median +2.6), largest at Kd 2.3; Kd<=3.9: 29.2 from 26.4, upper branch: 40.2 from 38.0
+rhoA 0.08  with the three further loops (1200 samples): beta=2 23.1 from 21.6, beta=3 36.2 from 34.2
+rhoA 0.10  ESS 385, rows 35 (left out: none); largest single-sample share at beta=3 median 0.22, max 0.48
+rhoA 0.10  beta=2: median margin 24.0 [23.2, 25.2], range 18.8-31.8; baseline on the same rows 21.7; change of the median +2.3 [+1.3, +3.6]; change per row +0.3 to +3.6 (median +2.3), largest at Kd 2.3; Kd<=3.9: 22.6 from 19.9, upper branch: 29.3 from 28.3
+rhoA 0.10  beta=3: median margin 36.5 [34.4, 37.6], range 27.1-46.8; baseline on the same rows 34.2; change of the median +2.3 [+0.6, +3.8]; change per row +1.1 to +5.9 (median +4.2), largest at Kd 2.3; Kd<=3.9: 31.3 from 26.4, upper branch: 41.3 from 38.0
+rhoA 0.10  with the three further loops (1200 samples): beta=2 24.7 from 21.6, beta=3 36.9 from 34.2
