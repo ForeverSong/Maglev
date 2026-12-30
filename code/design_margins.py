@@ -7,7 +7,7 @@ Inputs (results dir, current result set of results.py):
         double_loop_pack (_v030, _v125)                  per-guideway vehicle-level surrogates (200 guideways)
         frontier_double_loop_v080 (_v030, _v125)         rows on which the double loop is valid
 Output: design_margins[_TAG].npz and .txt with, for each speed,
-        beta_veh[m, row]  vehicle-level variables, margins M_VEH, 400 000 samples per row (as Table 5)
+        beta_veh[m, row]  vehicle-level variables, margins M_VEH, 400 000 samples per row (as Table S12)
         beta_all[m, row]  all variables pooled over the guideway samples, margins M_ALL,
                           2 000 vehicle samples per guideway sample (400 000 per row)
         +inf where no sample fails; rows not represented by the surrogate are NaN.
@@ -75,7 +75,7 @@ def main(tmp):
     for tag, fname, sub in SPEEDS:
         f = np.load(results.path(tmp, fname))
         k, v, KDF = f["k_det"], f["valid"].astype(bool), f["KDF"]
-        Y = fa.sample(f["coef"], rl.VEHICLE, 400_000, seed=11)            # same draws as Table 5
+        Y = fa.sample(f["coef"], rl.VEHICLE, 400_000, seed=11)            # same draws as Table S12
         bv = np.full((len(M_VEH), len(KDF)), np.nan)
         for i, m in enumerate(M_VEH):
             pf = np.mean(Y <= np.log((1 - m) * k)[None, :], axis=0)

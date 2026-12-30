@@ -1,4 +1,4 @@
-"""Nominal stable interval over the speeds passed during acceleration, with FE Floquet multipliers for the gains of the example in Section 6.6.
+"""Nominal stable interval over the speeds passed during acceleration, with FE Floquet multipliers for the gains of the example in Supplement S6.
 
 Usage (from the code folder):   python speed_range_nominal.py <results dir> [n_processes]          (about 3 min with 16 processes)
 

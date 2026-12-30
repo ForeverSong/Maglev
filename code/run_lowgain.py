@@ -41,6 +41,9 @@ def low_priority():
         k = ctypes.WinDLL("kernel32", use_last_error=True)
         k.GetCurrentProcess.restype = ctypes.c_void_p
         k.SetPriorityClass(ctypes.c_void_p(k.GetCurrentProcess()), 0x4000)
+        if os.environ.get("RESS_CORES"):                    # logical processors to use, for example 16-31
+            a, b = map(int, os.environ["RESS_CORES"].split("-"))
+            k.SetProcessAffinityMask(ctypes.c_void_p(k.GetCurrentProcess()), ctypes.c_size_t((1 << b + 1) - (1 << a)))
 
 
 def windows(pp, tab, rows, anchor):

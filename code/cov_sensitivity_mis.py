@@ -5,7 +5,7 @@ Usage (from the code folder):  python cov_sensitivity_mis.py <results dir> [n_bo
 e.g.  python cov_sensitivity_mis.py ../results 300
 No classifier runs.  About one minute.
 
-Each guideway sample receives the weight p_c(theta) / mixture density, with p_c the density of Table 3 in which one
+Each guideway sample receives the weight p_c(theta) / mixture density, with p_c the density of Table 2 in which one
 coefficient of variation is replaced by c (balance heuristic of pooled_tail_mis.py; the widened loop was drawn with
 CoV 0.45, 0.70 and 0.10 for ks, zeta and rho A, so that all values of c used here lie within the sampled range).
 Rows: those of the baseline estimate on which at least 95 % of the target distribution, measured with these weights, falls

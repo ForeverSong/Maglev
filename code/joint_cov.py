@@ -2,7 +2,7 @@
 
 Usage (from the code folder):   python joint_cov.py <results dir> [n_boot]                 No classifier runs, less than a minute.
 
-The coefficients of variation of ks, zeta and rho A of Table 3 are multiplied by a common factor s (EI and V keep theirs), and the
+The coefficients of variation of ks, zeta and rho A of Table 2 are multiplied by a common factor s (EI and V keep theirs), and the
 guideway samples of the two combined double loops are reweighted as in cov_sensitivity_mis.py.  For every s, on the rows of
 pooled_tail_mis.py: median beta = 3 margin with all variables, vehicle level only on the same rows, and the median share of the
 guideway level in the variance of ln Kp*.  Printed as well: a joint low-scatter case (CoV 0.15, 0.20 and 0.03) and the factor s at

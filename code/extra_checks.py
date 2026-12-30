@@ -8,7 +8,7 @@ Usage (from the code folder):   python extra_checks.py <results dir>
 2. margin  rows on which a uniform margin of 30 or 40 % below the nominal boundary meets the target on 95 % of the guideways
 3. twomass share of the guideway level in the variance of ln hi without surrogates: the 48 design points per guideway sample are a
            Latin-hypercube sample of the vehicle level (|u| <= 4), so that mean and variance per guideway follow directly from them
-Output: extra_checks[_TAG].txt
+Output: extra_checks[_TAG].txt, and extra_checks[_TAG].npz with the indices of 'fixed' per row (drawn in Fig. S2)
 """
 import glob
 import os
@@ -40,7 +40,7 @@ def lognormal_factor(U, cols):
 
 
 def main(tmp):
-    L, B = [], ct.BETAS.tolist()
+    L, B, fixed = [], ct.BETAS.tolist(), {"margins": np.array([0.05, 0.10, 0.15, 0.20])}
     d = os.path.join(tmp, "conditional_tail_" + results.TAG)
     ref = np.load(results.path(tmp, "conditional_tail"))
     show = [B.index(b) for b in (3.0, 5.6)]
@@ -52,8 +52,10 @@ def main(tmp):
             m = 100 * (1 - ct.quantiles(U, K, lognormal_factor(U, cols)) / ref["nom_kdet_" + case])
             L.append("tail %s nominal guideway, %-20s" % (case, name + ":") + "; ".join("beta %.1f %.1f-%.1f (median %.1f)" % (B[i], m[i].min(), m[i].max(), np.median(m[i])) for i in show))
         w0, k0 = np.exp(ct.ln_weight(U)) / len(U), ref["nom_kdet_" + case]
+        fixed["rows_" + case], fixed["beta_" + case] = ref["nom_rows_" + case], []
         for u in (5, 10, 15, 20):
             b = -norm.ppf([(w0 * ~(K[:, j] > (1 - u / 100) * k0[j])).sum() for j in range(len(k0))])       # nan (no boundary) counts as failure
+            fixed["beta_" + case].append(b)
             L.append("fixed %s nominal guideway, margin %d %%: smallest beta %.2f; beta >= 3 on %d of %d rows (%.0f %%), > 4.56 on %.0f %%, >= 5.6 on %.0f %%"
                      % (case, u, b.min(), (b >= 3).sum(), len(b), 100 * (b >= 3).mean(), 100 * (b > 4.56).mean(), 100 * (b >= 5.6).mean()))
         D, need = ct.selection(tmp, case)
@@ -104,6 +106,7 @@ def main(tmp):
     a = np.concatenate(share_all, axis=1)
     L.append("twomass all %d rows with suspension: share without surrogates median %.2f, above one half on %d; nominal upper end %.2f-%.2f of that of the single mass"
              % (a.shape[1], np.median(a[1]), (a[1] > 0.5).sum(), a[3].min(), a[3].max()))
+    np.savez(results.path(tmp, "extra_checks"), **fixed)
     with open(results.path(tmp, "extra_checks")[:-4] + ".txt", "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
     print("\n".join(L))

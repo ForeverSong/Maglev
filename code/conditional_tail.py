@@ -78,17 +78,17 @@ def crossings(z, frac):
     return ps.crossings(z[:, b], frac)
 
 
-def evaluate(pp, tab, rows, anchor, full=False):
+def evaluate(pp, tab, rows, anchor, full=False, tau=0.0, dyn=None, kc=0.0):
     """Boundary position as in reliability.boundary, upper end of the first stable interval by the full count, and row reference.
 
     The eigenvalue problem of actuator.eig_sweep is linear in Kd, M(Kd) = M0 + Kd M1, so that all rows are solved in one batch; the
-    results are those of actuator.rows and actuator.column (checked to 1e-9).  full: return lo, hi, fr, n0 as two_mass.windows."""
+    results are those of actuator.rows and actuator.column (checked to 1e-9).  tau, dyn: amplifier lag and dynamic mass (two_mass.py); kc: current feedback (actuator.py).  full: return lo, hi, fr, n0 as two_mass.windows."""
     import actuator as ac
     import prob_stability as ps
-    kdiv, frac, V = pp.R * np.sqrt(pp.M * pp.g / pp.C), tab["frac"], float(tab["V"])
+    kdiv, frac, V = (pp.R + kc) * np.sqrt(pp.M * pp.g / pp.C), tab["frac"], float(tab["V"])
     ref, kd = 1.05 * kdiv, np.append(rows, anchor)
     EA3, A1, A1b, P, R4, S4, T = ac.matrices(pp, V, frac * 2.0 * np.pi * V / pp.L, tab["H"], tab["cp"], int(tab["N"]), int(tab["cp_order"]),
-                                             int(tab["gamma_order"]), 0.0, "lag")
+                                             int(tab["gamma_order"]), tau, "lag", dyn, kc)
     X = np.linalg.solve(EA3, np.concatenate([S4, T], axis=2))
     n = P.shape[1]
     B = EA3 @ np.linalg.inv(A1)

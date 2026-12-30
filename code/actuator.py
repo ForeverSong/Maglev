@@ -12,6 +12,8 @@ kind = "current": the controller sets a current command I_c = Kp D + Kd dD/dt (g
 current follow it, tau dI/dt = I_c - I.  The voltage equation, and with it R, drops out.  On a rigid guideway the gains are stable for
 I0/gap < Kp < Kd/tau.
 
+kc: feedback of the current deviation with the gain kc (ohm) in addition to the voltage law of the gap.
+
 dyn(w, M): dynamic mass of the vehicle at the frequencies w instead of the constant M (two_mass.py); the static load stays M g.
 """
 from __future__ import annotations
@@ -24,7 +26,7 @@ def h(w, tau, kind="lag"):
     return np.exp(-1j * w * tau) if kind == "delay" else 1.0 / (1.0 + 1j * w * tau)
 
 
-def matrices(pp, V, Omegas, Htab, cp, N, cp_order, gamma_order, tau, kind, dyn=None):
+def matrices(pp, V, Omegas, Htab, cp, N, cp_order, gamma_order, tau, kind, dyn=None, kc=0.0):
     """Matrices of (E+A3) A1^{-1} P z - T z = Kp R4 z + Kd S4 z with the filter h in R4 and S4."""
     inds, linds = np.arange(-N, N + 1), np.arange(-gamma_order, gamma_order + 1)
     nm, om1 = len(inds), 2.0 * np.pi * V / pp.L
@@ -54,6 +56,8 @@ def matrices(pp, V, Omegas, Htab, cp, N, cp_order, gamma_order, tau, kind, dyn=N
     E[:, ii, ii] = 1.0 if kind == "current" else 1j * bar
     D[:, ii, ii] = bar ** 2 * mass
     EA3 = E + A[3]
+    if kc:                                                      # current feedback: the voltage contains -kc (I - Iss), filtered by h
+        EA3 = EA3 + kc * A[4] * hz[:, None, :]
     A1b = np.broadcast_to(A[1], (W, nm, nm))
     P = D + A[2] - B2
     R4 = A[4] * hz[:, None, :] - B4

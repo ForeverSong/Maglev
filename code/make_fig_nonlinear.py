@@ -1,8 +1,9 @@
-"""Figure: nonlinear checks at the stability boundary, V/Vc = 0.8 (nonlinear_check.py).
+"""Figure: nonlinear response at the stability boundary, V/Vc = 0.8 (nonlinear_check.py), and gains admitted by a limited voltage at V/Vc = 0.8
+(nonlinear_voltage.py; combined failure event: combined_event.py).  Supplement S13; the steel tube is in Fig. 5(f), make_fig_tube.py.
 
 Usage:  python make_fig_nonlinear.py [results dir] [figure dir]
 Inputs (results dir): nonlinear_check/onset_*.csv (time histories; if absent, the cache envelopes.npz is used),
-                  nonlinear_check/basin.csv
+                  nonlinear_check/basin.csv, nonlinear_voltage.npz, combined_event.npz
 Output: fig_nonlinear_v080.pdf
 """
 import sys, os, csv, glob
@@ -55,8 +56,10 @@ def draw(tmp):
     with open(os.path.join(tmp, "nonlinear_check", "basin.csv"), newline="") as fh:
         basin = [{k: float(v) for k, v in r.items()} for r in csv.DictReader(fh)]
     small = plt.rcParams["legend.fontsize"]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(fs.TEXT_WIDTH, 3.0), gridspec_kw=dict(width_ratios=[1.2, 1.0]))
-    fig.subplots_adjust(left=0.095, right=0.985, top=0.91, bottom=0.27, wspace=0.27)
+    fig = plt.figure(figsize=(fs.TEXT_WIDTH, 5.15))
+    top = fig.add_gridspec(1, 2, width_ratios=[1.2, 1.0], left=0.095, right=0.985, top=0.95, bottom=0.605, wspace=0.27)
+    low = fig.add_gridspec(1, 1, left=0.095, right=0.985, top=0.375, bottom=0.078)
+    ax, bx, cx = fig.add_subplot(top[0]), fig.add_subplot(top[1]), fig.add_subplot(low[0])
 
     # (a) envelope of the gap perturbation along the guideway
     ax.set_yscale("log")
@@ -111,7 +114,45 @@ def draw(tmp):
     bx.set_xlabel(r"Proportional gain ratio $K_\mathrm{p}/K_\mathrm{p}^{*}$")
     bx.set_ylabel("Largest offset without contact (mm)", labelpad=2)
     fs.panel(bx, "b", "region of attraction")
+    plane(cx, tmp, small)
     return fig
+
+
+def plane(cx, tmp, small):
+    """(c) gain plane at V/Vc = 0.8: pooled beta = 3 frontier and largest Kp that tolerates an offset of 1 mm with a limited voltage."""
+    D = np.load(os.path.join(tmp, "nonlinear_voltage.npz"))
+    kd, _, f3 = D["big"]
+    U, z1 = D["umax"], D["gain_0"][:, :, 0] / 1e7
+    cx.set_xlim(0, 6.6)
+    cx.set_ylim(0.9, 6.75)
+    fs.shade(cx)
+    fs.stable_domain(cx, fs.nominal_map(tmp, "0p80"))
+    fs.row_plot(cx, f3 / 1e7, kd / 1e5, color=fs.BETA_ALL[3], lw=1.5, zorder=3)
+    for n, (u, col, text) in enumerate(zip(U, PLANE_COL, ("1 kV", "3 kV", "10 kV", None, "no limit"))):
+        if text is None:                                                   # 30 kV: hardly different from no limit
+            continue
+        fs.row_plot(cx, z1[:, n], kd / 1e5, color=col, lw=1.15, zorder=4)
+        fs.spheres(cx, z1[:, n], kd / 1e5, col, s=9, zorder=5)
+        fs.inline(cx, (z1[-1, n], z1[-1, n], 4.12, 0, 4.66)[n], 6.35, text, color=col, size=small, ha="center" if n < 4 else "left", va="center")
+    E = np.load(os.path.join(tmp, "combined_event.npz"))                   # beta = 3 frontier of the combined event, 3 and 10 kV
+    ke = E["rows_v080"] / 1e5
+    for n, u in enumerate(E["umax_v080"]):
+        col = PLANE_COL[int(np.argmin(np.abs(U - u)))]
+        ye = np.array([E["v080_event_%d_%d" % (j, n)][1] for j in range(len(ke))]) / 1e7
+        for m in (ke < 2.0, (ke > 2.0) & (ke < 4.0), ke > 4.0):              # rows computed in three groups
+            cx.plot(ye[m], ke[m], color=col, lw=0.9, ls=(0, (3, 1.5)), zorder=6)
+        cx.scatter(ye, ke, s=13, marker="D", facecolors="white", edgecolors=col, linewidths=0.9, zorder=7)
+    fs.inline(cx, f3[-1] / 1e7 - 0.14, 6.35, r"$\beta=3$", color=fs.BETA_ALL[3], size=small, ha="center", va="center")
+    cx.scatter([3.3], [1.62], s=13, marker="D", facecolors="white", edgecolors=PLANE_COL[2], linewidths=0.9, zorder=7)
+    fs.inline(cx, 3.5, 1.4, "combined event,\n" + r"$\beta=3$, 3 and 10 kV", color=fs.darker(PLANE_COL[2], 0.85), size=small, ha="left", va="center", linespacing=0.95)
+    fs.inline(cx, 4.35, 2.55, "nominal\nboundary", color=fs.EDGE, size=small, ha="left", va="center", linespacing=0.95)
+    cx.set_xlabel(r"Proportional gain $K_\mathrm{p}$ ($10^{7}$ V/m)")
+    cx.set_ylabel(r"Derivative gain $K_\mathrm{d}$ ($10^{5}$ V s/m)", labelpad=3)
+    cx.set_yticks([1, 2, 3, 4, 5, 6])
+    fs.panel(cx, "c", "gains that tolerate 1 mm")
+
+
+PLANE_COL = ("#9ecae1", "#5a9bd4", "#2f6fb0", "#123f7a", "#111111")
 
 
 if __name__ == "__main__":

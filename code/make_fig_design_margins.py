@@ -1,8 +1,9 @@
 """Figure: reliability index attained along the boundary when the gains keep a fixed relative margin m to
-the deterministic boundary, at V/Vc = 0.3, 0.8 and 1.25 (design_margins.py).
+the deterministic boundary, at V/Vc = 0.3, 0.8 and 1.25.  Vehicle level: classifier samples, as in Table S12 (extra_checks.py); all
+variables: surrogates of the two double loops (design_margins.py).  Indices above CAP are drawn inside the green band.
 
 Usage:  python make_fig_design_margins.py [results dir] [figure dir]
-Input:  design_margins[_TAG].npz (results dir)
+Input:  design_margins[_TAG].npz, extra_checks[_TAG].npz (results dir)
 Output: fig_design_margins.pdf
 """
 import sys, os
@@ -10,7 +11,6 @@ import numpy as np
 import matplotlib
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-from scipy.stats import norm
 
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
@@ -23,13 +23,14 @@ SHOW_VEH = (0.10, 0.15, 0.20)                       # margins drawn (the file al
 SHOW_ALL = (0.30, 0.40)
 VEH_RAMP = ("#7fb0da", "#2a6aa8", "#0b2f63")
 ALL_RAMP = ("#e58a3c", "#8a2f0c")
-XMAX = 5.0
-NOFAIL = "#d3e6d6"                                  # band of beta values with no failure among the samples
+CAP, XMAX = 4.5, 5.0
+NOFAIL = "#d3e6d6"                                  # band of beta values above CAP
 
 
 def draw(tmp):
     D = np.load(os.path.join(tmp, results.name("design_margins")))
-    cap = -norm.ppf(1.0 / float(D["n_veh"]))            # largest finite beta that 400 000 samples resolve
+    X = np.load(os.path.join(tmp, results.name("extra_checks")))
+    cap = CAP
     small = plt.rcParams["legend.fontsize"]
     fig, axes = plt.subplots(1, 3, figsize=(fs.TEXT_WIDTH, 2.85))
     fig.subplots_adjust(left=0.085, right=0.99, top=0.70, bottom=0.15, wspace=0.2)
@@ -38,7 +39,7 @@ def draw(tmp):
         ax.set_xlim(0, XMAX)
         ax.set_ylim(*ylim)
         fs.shade(ax)
-        ax.axvspan(cap, XMAX, facecolor=NOFAIL, edgecolor="none", lw=0, zorder=0.55)       # beta > 4.56: no failure in the sample
+        ax.axvspan(cap, XMAX, facecolor=NOFAIL, edgecolor="none", lw=0, zorder=0.55)
         vv = D["valid_veh_" + tag].astype(bool)
         for lo, hi in fs.bands(D["KDF_" + tag], vv):
             fs.hband(ax, lo / 1e5, hi / 1e5)
@@ -47,14 +48,16 @@ def draw(tmp):
         for key, ramp, ms, lw, mm, show in (("beta_veh_", VEH_RAMP, "o", 1.15, D["M_VEH"], SHOW_VEH),
                                             ("beta_all_", ALL_RAMP, "s", 1.3, D["M_ALL"], SHOW_ALL)):
             B = D[key + tag]
+            if key == "beta_veh_":
+                c_ = {"0p30": "v030", "0p80": "v080", "1p25": "v125"}[tag]
+                assert np.allclose(X["rows_" + c_], D["KDF_" + tag][vv]) and np.allclose(X["margins"], mm)
+                B = np.full(B.shape, np.nan)
+                B[:, vv] = X["beta_" + c_]
             for c, m in enumerate(show):
                 i = int(np.argmin(np.abs(mm - m)))
                 ramp_c = ramp[c]
                 b = B[i].copy()
-                b[np.isinf(b)] = 0.5 * (cap + XMAX)          # no failure among the samples: drawn inside the band
-                if key == "beta_all_" and "beta_all_%s_plain" % tag in D.files:
-                    # resolved by importance sampling (finite beyond the band edge): drawn at the edge of the band
-                    b[np.isfinite(b) & (b > cap)] = cap
+                b[b > cap] = 0.5 * (cap + XMAX) if key == "beta_veh_" else cap + 0.12      # inside the band, the two levels side by side
                 good = ~np.isnan(B[i])
                 for s in fs.segments(good):
                     ax.plot(b[s], KDF[s], color=ramp_c, lw=lw, zorder=3, solid_joinstyle="round")
@@ -70,7 +73,7 @@ def draw(tmp):
     specs = [(hv, ["%.0f%%" % (100 * m) for m in SHOW_VEH], dict(title=r"vehicle level, margin $m$", ncol=3)),
              (ha, ["%.0f%%" % (100 * m) for m in SHOW_ALL], dict(title=r"all variables, margin $m$", ncol=2)),
              ([fs.band_handle(), Patch(fc=NOFAIL, ec="none")],
-              ["mechanism switches", r"no failure in $4\times10^{5}$ samples"], dict(ncol=1, labelspacing=0.25))]
+              ["mechanism switches", r"$\beta>4.5$ (not to scale)"], dict(ncol=1, labelspacing=0.25))]
     x = 0.07
     fig.canvas.draw()
     for h_, l_, kw in specs:

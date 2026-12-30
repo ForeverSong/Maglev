@@ -107,6 +107,9 @@ def tube(zeta=33498.0 / 9.82e7, vacuum=None):
     compression softens the ovalisation of the wall, which the support stiffness of the equivalent beam represents: ring theory gives
     1 - p0 / p_cr with p_cr = 3 D / R^3, i.e. 0.16 for 1 atm, and the critical speeds of the shell (458 and 284 m/s) 0.15.  The factor used puts the
     critical speed of the beam at 284 m/s.  The pre-stress adds no damping and removes none, so that zs = 1 / vacuum."""
+    if os.environ.get("RESS_TUBE", "").startswith("shell"):            # tube with the deformation of its cross-section, wall thickness in mm
+        import tube_shell as ts
+        return ts.tube(h=1e-3 * float(os.environ["RESS_TUBE"][5:]))
     if vacuum is None:
         vacuum = VACUUM if os.environ.get("RESS_TUBE", "") == "vacuum" else 1.0
     R, r = 1.25, 1.25 - 0.016

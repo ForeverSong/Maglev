@@ -4,12 +4,12 @@ Usage (from the code folder):   python make_fig_mc_convergence.py [results dir] 
 
 Uses stored classifier results only:
   tail_check_v080_*_n8000.npz    boundary position of 1e5 directly classified samples on three Kd rows (tail_check.py)
-  mechanism_map_v080_*.npz       failure counts of 2000 samples on the 56 x 140 gain grid (run_mechanism_map.py, Fig. 6)
+  mechanism_map_v080_*.npz       failure counts of 2000 samples on the 56 x 140 gain grid (run_mechanism_map.py, Fig. 7)
   frontier_vehicle_v080_*.npz    surrogates of the boundary position (run_speed_frontier.py), sampled 1e6 times as a reference
   mc_v080_table2_*.npz           2000 samples stored one by one on the 16 x 12 gain grid (run_mc.py), for the mechanism shares
 (a) failure probability of three gain pairs against the number of samples; band: 95 % range of a binomial estimate
 (b) root-mean-square error over the gain pairs with 0.001 < Pf < 0.999 of each row, from disjoint blocks; line: binomial theory
-(c) deviation of the map of Fig. 6 from the reference on the rows with a surrogate; band: 95 % range for 2000 samples
+(c) deviation of the map of Fig. 7 from the reference on the rows with a surrogate; band: 95 % range for 2000 samples
 Output: <figure folder>/fig_mc_convergence.pdf and <results>/mc_convergence_<TAG>.txt
 """
 import os

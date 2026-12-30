@@ -300,7 +300,7 @@ def s64dir(tmp):
 
 
 def s64tail(tmp):
-    """Echo the tail check of the pooled frontier and the value of identification (Section 6.4).
+    """Echo the tail check of the pooled frontier and the value of identification (Section 6.6).
     Produced by pooled_tail_mis.py (seconds) and value_of_information.py (minutes); neither runs the classifier."""
     for key, base, sub in (("s64mis", "pooled_tail_mis_v080", ""),
                            ("s64mis indep.", "pooled_tail_mis_v080", "baseline_tailIS"),
@@ -314,7 +314,7 @@ def s64tail(tmp):
         with open(p, encoding="utf-8") as fh:
             for line in fh.read().splitlines()[1:]:
                 say(key, line.strip())
-    # the independent combination (baseline + tailIS) row by row: the pooled frontiers quoted in Section 6.3 and Table 4
+    # the independent combination (baseline + tailIS) row by row: the pooled frontiers quoted in Section 6.5 and Table 3
     d = load(tmp, "pooled_tail_mis_v080", "baseline_tailIS")
     if d is None:
         return
@@ -350,7 +350,7 @@ def s64tail(tmp):
 
 
 def s63c(tmp):
-    """Echo of screen_vehicle_vars.py: Table S3 and the values for a deterministic C in Section 6.1."""
+    """Echo of screen_vehicle_vars.py: Table S5 and the values for a deterministic C in Section 6.3."""
     with open(results.path(tmp, "screen_vehicle_vars").replace(".npz", ".txt"), encoding="utf-8") as fh:
         head = ""
         for line in fh.read().splitlines():
@@ -360,7 +360,7 @@ def s63c(tmp):
 
 
 def s63d(tmp):
-    """Echo of vehicle_covC.py: row C CoV 0.10 of Table S3 (vehicle level, classifier only)."""
+    """Echo of vehicle_covC.py: row C CoV 0.10 of Table S5 (vehicle level, classifier only)."""
     with open(results.path(tmp, "vehicle_covC010").replace(".npz", ".txt"), encoding="utf-8") as fh:
         head = ""
         for line in fh.read().splitlines():
@@ -371,7 +371,7 @@ def s63d(tmp):
 
 def s64cov(tmp):
     """Sensitivity to the assumed coefficients of variation from the 600 samples of both loops (cov_sensitivity_mis.py):
-    rows of Table S4 and Fig. 7(d)-(f), then the full text output."""
+    rows of Table S6 and Fig. 8(d)-(f), then the full text output."""
     d = load(tmp, "cov_sensitivity_mis_v080")
     up = d["KDF"] >= 4.75e5
     for nm in ("ks", "zeta", "rhoA"):
@@ -587,7 +587,7 @@ def s67form(tmp):
 
 
 def tab(tmp):
-    """The rows of Table 4 (margins of the pooled and the 95 %-confidence frontiers) from the best available estimates."""
+    """The rows of Table 3 (margins of the pooled and the 95 %-confidence frontiers) from the best available estimates."""
     import pooled_best as pb
     for case in ("v030", "v080", "v125"):
         f, k, v, b = vehicle(tmp, pb.TAG[case])
@@ -776,7 +776,7 @@ def s7direct(tmp):
 
 
 def s7low(tmp):
-    """Small derivative gains (analyse_lowgain.py) and scatter of C with all variables pooled (covC_pooled.py), Sections 6.5 and 6.7."""
+    """Small derivative gains (analyse_lowgain.py) and scatter of C with all variables pooled (covC_pooled.py), Sections 6.7 and 6.7."""
     _echo(tmp, "s7low", "lowgain")
     _echo(tmp, "s7lowfe", "lowgain_fe", prefix=False)
     _echo(tmp, "s7covC", "covC_pooled")
@@ -803,7 +803,7 @@ def s9susp(tmp):
 
 def s7beta6(tmp):
     """Frontiers for a given guideway up to beta = 6 from the classifier (conditional_tail.py) and further checks (extra_checks.py):
-    Table 5 (fixed margins), Sections 5.3, 6.1, 6.3, 6.6, Supplement S7 and S9."""
+    Table S12 (fixed margins), Sections 5.3, 6.3, 6.5, S6, Supplement S7 and S9."""
     _echo(tmp, "s7beta6", "conditional_tail", prefix=False)
     _echo(tmp, "s7extra", "extra_checks", prefix=False)
     for line in open(os.path.join(tmp, "speed_range_nominal.txt"), encoding="utf-8").read().splitlines():      # Section 7.1, step 4
@@ -811,19 +811,57 @@ def s7beta6(tmp):
 
 
 def s10range(tmp):
-    """Speeds passed during acceleration (analyse_speedrange.py) and tube guideway (analyse_tube.py) with the FE checks (check_tube.py) and the
-    checks of the frequency grid (gamma_fast.py, check_tube_convergence.py), Section 6.8 and Supplement S1.6, S10, S11."""
+    """Speeds passed during acceleration (analyse_speedrange.py) with the FE checks, and the checks of the frequency grid (gamma_fast.py),
+    Section 6.7, Supplement S1.6, S10."""
     _echo(tmp, "s10range", "speedrange", prefix=False)
-    _echo(tmp, "s11tube", "tube", prefix=False)
-    _echo(tmp, "s11vac", "tubevac", prefix=False)                            # pre-stress due to the vacuum (RESS_TUBE=vacuum)
-    for key, name in (("s10fe", "check_tube.txt"), ("s1grid", "check_gamma_fast.txt"), ("s1grid", "check_tube_convergence.txt"), ("s1grid", "check_grid_effect.txt"), ("s11vac", "check_tubevac.txt"), ("s11vac", "check_tubevac_convergence.txt"), ("s11vac", "check_tubevac_shift.txt"), ("s10s11tab", "tables_range_tube_M075.txt")):
+    for key, name in (("s1grid", "check_gamma_fast.txt"), ("s1grid", "check_grid_effect.txt"), ("s10tab", "tables_range_tube_M075.txt")):
+        for line in open(os.path.join(tmp, name), encoding="utf-8").read().splitlines():
+            say(key, line)
+    for line in open(os.path.join(tmp, "check_tube.txt"), encoding="utf-8").read().splitlines():               # FE boundary at three speeds passed
+        if line.startswith(("V/Vc", "range")):
+            say("s10fe", line)
+
+
+def s69tube(tmp):
+    """Evacuated steel tube with wall modes at 1000 km/h (tube_shell.py, run_tube.py with RESS_TUBE=shell16 and shell22, analyse_tube_shell.py), its checks
+    and the gains admitted by a limited voltage (nonlinear_shell.py), Sections 6.1 and 6.8, Fig. 5, Supplement S11 and S13;
+    steel damping: commissioning test, year of operation, current feedback (tube_steel.py), nominal boundary at 200-1000 km/h (check_tube_steel_nominal.py),
+    combined failure event with a constant set-point (tube_event.py), settling of an offset within a given time (tube_settle.py), Fig. 5(f)."""
+    for key, name in (("s69tab", "tables_tube_shell_M075.txt"), ("s69tube", "tube_shell_M075.txt"), ("s69line", "tube_lines_M075.txt"), ("s69test", "check_tube_test.txt"), ("s69half", "check_tube_half.txt"), ("s69shell", "check_tube_shell.txt"), ("s69damp", "check_tube_damping.txt"), ("s69loss", "tube_loss_M075.txt"), ("s69rad", "check_radiation_tube.txt"),
+                      ("s69tvolt", "nonlinear_shell.txt"), ("s69tfixed", "nonlinear_shell_fixed.txt"), ("s69tcheck", "nonlinear_shell_check.txt"),
+                      ("s69notes", "check_tube_notes.txt"), ("s69steel", "tube_steel_M075.txt"), ("s61dense", "tube_dense_M075.txt"), ("s61dcheck", "check_tube_dense.txt"), ("s62design", "tube_design_M075.txt"), ("s62decay", "check_tube_decay.txt"), ("s24gap", "check_gap_voltage.txt"), ("s69snom", "tube_steel_nominal.txt"), ("s69event", "tube_event_M075.txt"), ("s69echeck", "tube_event_check.txt"), ("s69evolt", "tube_event_voltage.txt"),
+                      ("s68settle", "tube_settle_M075.txt"), ("s68scheck", "check_tube_settle.txt"), ("s61assume", "tube_assumptions_M075.txt")):
+        if not os.path.exists(os.path.join(tmp, name)):
+            say(key, "missing: " + name)
+            continue
+        for line in open(os.path.join(tmp, name), encoding="utf-8").read().splitlines():
+            say(key, line)
+
+
+def s5rad(tmp):
+    """Upper end of the stable interval without the energy taken by the beam (check_radiation.py), Section 6.5 and Supplement S5."""
+    for line in open(os.path.join(tmp, "check_radiation.txt"), encoding="utf-8").read().splitlines():
+        say("s5rad", line)
+
+
+def s610event(tmp):
+    """Frontier of the combined event instability or no recovery from 1 mm with a limited voltage (combined_event.py), Section 6.8, Fig. S5(c), Supplement S13."""
+    for line in open(os.path.join(tmp, "combined_event.txt"), encoding="utf-8").read().splitlines():
+        say("s610event", line)
+
+
+def s69volt(tmp):
+    """Gains admitted by a limited voltage at V/Vc = 0.8 against the pooled beta = 3 frontier (nonlinear_voltage.py), Section 6.8, Fig. S5(c), Supplement S13."""
+    for key, name in (("s69volt", "nonlinear_voltage.txt"), ("s69vcheck", "nonlinear_voltage_check.txt"), ("s13ring", "nonlinear_ring_check.txt")):
         for line in open(os.path.join(tmp, name), encoding="utf-8").read().splitlines():
             say(key, line)
 
 
 def s4joint(tmp):
-    """Joint scaling of the guideway coefficients of variation (joint_cov.py), Section 6.3 and Supplement S4."""
+    """Joint scaling of the guideway coefficients of variation (joint_cov.py), Section 6.5 and Supplement S4; both levels changed, scatter of rho A
+    for the tube, pooled Pf at the frontiers for 95 % of the guideways and at Kd up to 7e5 (extra_sensitivity.py), Sections 6.5, S6, 6.1, Supplement S4, S7, S11."""
     _echo(tmp, "s4joint", "joint_cov", prefix=False)
+    _echo(tmp, "s4both", "extra_sensitivity", prefix=False)
 
 
 def s2damp(tmp):
@@ -833,21 +871,24 @@ def s2damp(tmp):
 
 
 def s7mc(tmp):
-    """Number of samples of the direct simulation (make_fig_mc_convergence.py), Section 6.2, Supplement S7 and Fig. S1; time-domain FE (check_time_domain.py), Supplement S2."""
+    """Number of samples of the direct simulation (make_fig_mc_convergence.py), Section 6.4, Supplement S7 and Fig. S3; time-domain FE (check_time_domain.py), Supplement S2."""
     _echo(tmp, "s7mc", "mc_convergence", prefix=False)
-    for line in open(os.path.join(tmp, "check_time_domain.txt"), encoding="utf-8").read().splitlines():
-        say("s2time", line)
+    for name in ("check_time_domain.txt", "check_time_growth.txt"):
+        for line in open(os.path.join(tmp, name), encoding="utf-8").read().splitlines():
+            say("s2time", line)
 
 
 def s64upd(tmp):
-    """Frontiers updated with measurements (measurement_update.py), Section 6.4, Fig. 8 and Supplement S12."""
+    """Frontiers updated with measurements (measurement_update.py), Section 6.6, Fig. 9 and Supplement S12."""
     for case in ("v030", "v080", "v125"):
         _echo(tmp, "s64upd " + case, "measurement_update_" + case, prefix=False)
+    for line in open(os.path.join(tmp, "check_damping_record.txt"), encoding="utf-8").read().splitlines():
+        say("s64upd", line)
 
 
 SECTIONS = {"tab": tab, "s61": s61, "s62": s62, "s63": s63, "s63c": s63c, "s63d": s63d, "s64": s64, "s64var": s64var, "s64dir": s64dir, "s64tail": s64tail, "s64conf": s64conf, "s64cov": s64cov, "s64upd": s64upd, "s65": s65, "s65dir": s65dir, "s66": s66,
             "s67": s67, "s67form": s67form, "s71": s71, "schk": schk, "s3jump": s3jump,
-            "s7direct": s7direct, "s7low": s7low, "s7act": s7act, "s4joint": s4joint, "s2damp": s2damp, "s7mc": s7mc, "s7beta6": s7beta6, "s9susp": s9susp, "s10range": s10range}
+            "s7direct": s7direct, "s7low": s7low, "s7act": s7act, "s4joint": s4joint, "s2damp": s2damp, "s7mc": s7mc, "s7beta6": s7beta6, "s9susp": s9susp, "s10range": s10range, "s69tube": s69tube, "s69volt": s69volt, "s5rad": s5rad, "s610event": s610event}
 
 if __name__ == "__main__":
     tmp = sys.argv[1]

@@ -10,7 +10,7 @@ Why: Phi(-3) = 1.35e-3 is below 1/200, so with 200 plain Monte Carlo guideway sa
 frontier is set almost entirely by the least favourable one or two samples.  Every double loop of the result set
 samples the guideway level from a known distribution (the baseline one, or one with a larger coefficient of variation
 of ks, zeta or rhoA, or the widened proposal of the run with tag tailIS), so all of them can be combined into one
-estimate of the pooled distribution function for the baseline distribution of Table 3:
+estimate of the pooled distribution function for the baseline distribution of Table 2:
 
     F(x) = sum_i w_i F_i(x) / sum_i w_i,   w_i = p(theta_i) / mean_k q_k(theta_i)      (balance heuristic)
 

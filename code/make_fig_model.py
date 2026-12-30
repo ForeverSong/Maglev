@@ -1,13 +1,13 @@
-"""Figure 1: uncertain system, reliable gains, and the margin that reliability costs.
+"""Figure 1: uncertain system, reliable gains, and the margin that reliability costs, for the steel tube at 1000 km/h.
 
-(a) Rendered scene (render_scene.py): the pod hangs below the track of a tube on springs and columns, the model of van Leijden
-    et al. (2026).  Blue, vehicle level (varies from run to run); orange, guideway level (fixed for a line, not known exactly).
-(b) Pooled failure probability over the gain plane at V = 0.8 Vc (pooled_map.py): blue, reliability index above three;
-    from yellow to dark red, increasing failure probability; dashed, stability boundary of the nominal system.
-(c) Density of the boundary position relative to the nominal one on the row marked in (b), and the beta = 3 margins.
+(a) Rendered scene (render_scene.py): the pod hangs below the track of a tube on columns.  Blue, vehicle level (varies from run to run); orange,
+    guideway level (fixed for a line, not known exactly).
+(b) Probability that a random line has an unstable run within a year (10^4 runs) on the ten rows of Kd, against Kp over the nominal boundary
+    (tube_design.py): blue, below the target of 10^-3; from yellow to dark red, increasing probability.
+(c) The same probability on the row of the example, with the vehicle alone and with vehicle and guideway uncertain, and the margins for 10^-3.
 
 Usage:  python make_fig_model.py [results dir] [figure dir] [--png]
-Inputs (results dir): fig1_scene.npz (python render_scene.py ../results 2874 16 2; drawn here if missing), pooled_map_v080 (pooled_map.py)
+Inputs (results dir): fig1_scene.npz (python render_scene.py ../results 2874 16 2; drawn here if missing), tube_design_<tag>.npz (tube_design.py)
 Output: fig_model.pdf
 """
 import os
@@ -17,8 +17,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.patches import FancyArrowPatch, Rectangle
-from scipy.interpolate import PchipInterpolator, RegularGridInterpolator
+from matplotlib.patches import FancyArrowPatch
 from scipy.stats import norm
 
 here = os.path.dirname(os.path.abspath(__file__))
@@ -74,8 +73,8 @@ def panel_scene(ax, tmp):
     x1 = 0.752
     glyph(ax, x1, y0 + 0.045, 0.036, 0.095, GW, True)
     fs.inline(ax, x1 + 0.044, y0 + 0.08, "Guideway", color=fs.darker(GW, 0.8), size=small)
-    fs.inline(ax, x1, y0 - 0.055, "fixed, not known exactly\n" + r"$k_\mathrm{s},\ EI,\ \rho A,\ \zeta$", color=fs.darker(GW, 0.8), size=small, linespacing=1.2)
-    leader((x1 - 0.004, y0 + 0.08), (0.5 * rs.L + 0.25, -0.05, 1.50), GW)
+    fs.inline(ax, x1, y0 - 0.055, "fixed, not known exactly\n" + r"$E,\ \rho,\ \eta_\mathrm{w},\ k_\mathrm{s}$", color=fs.darker(GW, 0.8), size=small, linespacing=1.2)
+    leader((x1 + 0.10, y0 + 0.155), (0.5 * rs.L + 1.6, -0.93, rs.ZC - 0.35), GW)
     # speed
     p, q = cam.project((rs.XP - 6.6, 0.0, rs.ZC)), cam.project((rs.XP - 4.3, 0.0, rs.ZC))
     ax.add_patch(FancyArrowPatch(p, q, arrowstyle="-|>", mutation_scale=9, lw=1.3, color=INK, zorder=4, shrinkA=0, shrinkB=0))
@@ -83,106 +82,100 @@ def panel_scene(ax, tmp):
     return ax
 
 
-def pf_colours():
-    """Colour map on the normal scale u = inverse Phi(Pf): blue up to u = -3, then from yellow to dark red up to u = 2.5."""
-    lo, mid, hi = -4.5, -3.0, 2.5
+def year_colours():
+    """Colour map on log10 of the annual probability: blue up to 10^-3, then from yellow to dark red up to 1."""
+    lo, mid, hi = -4.0, -3.0, 0.0
     a = (mid - lo) / (hi - lo)
     stops = [(0.0, SAFE), (a - 1e-4, SAFE)] + [(a + (1 - a) * k / (len(HOT) - 1), c) for k, c in enumerate(HOT)]
     return LinearSegmentedColormap.from_list("reliable", stops, N=2048), lo, hi
 
 
-def panel_map(ax, d):
-    KDF, Kp, pf = d["KDF"] / 1e5, d["Kp"] / 1e7, d["pf"]
-    u = np.clip(norm.ppf(np.clip(pf, 1e-7, 1 - 1e-7)), -4.5, 2.5)
-    u = np.maximum.accumulate(u, axis=1)                                      # sampling noise of the directly simulated rows
-    yy, xx = np.linspace(KDF[0], KDF[-1], 700), np.linspace(Kp[0], 7.6, 900)
-    Z = RegularGridInterpolator((KDF, Kp), u)(np.stack(np.meshgrid(yy, xx, indexing="ij"), axis=-1))
-    cmap, lo, hi = pf_colours()
-    ax.imshow(Z, extent=(0, 7.6, KDF[0], KDF[-1]), origin="lower", aspect="auto", cmap=cmap, vmin=lo, vmax=hi, interpolation="bilinear", zorder=0)
-    return KDF
+def panel_map(bx, d, kd0, small):
+    """Annual probability of a random line in the plane of Kp over the nominal boundary and Kd.  Between two rows the gain that belongs to a probability is
+    interpolated in ln Kd, so that the front stays sharp."""
+    q, y, lk = d["q"], np.log10(np.clip(d["year"], 1e-6, 1.0)), np.log(d["rows"] / 1e4)
+    x0, x1 = 0.40, 1.12
+    u, yy, xx = np.linspace(-6, 0, 900), np.linspace(lk[0], lk[-1], 900), np.linspace(x0, x1, 1400)
+    g = np.array([np.interp(u, y[:, j] + 1e-9 * np.arange(len(q)), q) for j in range(len(lk))])                 # gain of every probability, per row
+    g = np.array([np.interp(yy, lk, g[:, k]) for k in range(len(u))]).T
+    z = np.array([np.interp(xx, r + 1e-9 * np.arange(len(u)), u) for r in g])
+    cmap, lo, hi = year_colours()
+    bx.imshow(z, extent=(x0, x1, lk[0], lk[-1]), origin="lower", aspect="auto", cmap=cmap, vmin=lo, vmax=hi, interpolation="bilinear", zorder=1)
+    k3 = int(np.argmin(np.abs(u + 3)))
+    bx.plot(g[:, k3], yy, color=WHITE, lw=1.5, zorder=3)
+    bx.plot([1, 1], [lk[0], lk[-1]], color=WHITE, lw=1.3, ls=(0, (3.2, 1.6)), zorder=3)
+    c = np.log(kd0 / 1e4)
+    bx.plot([x0, x1], [c, c], color=WHITE, lw=0.7, ls=(0, (1.2, 1.6)), zorder=3)
+    bx.set_xlim(x0, x1)
+    bx.set_ylim(lk[0], lk[-1])
+    tk = (0.3, 0.5, 1, 2, 3)
+    bx.set_yticks(np.log(tk), ["%g" % r for r in tk])
+    bx.set_xticks([0.4, 0.6, 0.8, 1.0])
+    bx.set_xlabel(r"$K_\mathrm{p}$ / nominal boundary")
+    bx.set_ylabel(r"$K_\mathrm{d}$ ($10^{4}$ V s/m)", labelpad=3)
+    bx.text(x0 + 0.015, c + 0.04, "(c)", color=WHITE, fontsize=small - 0.5, va="bottom", zorder=6)
+    bx.text(x0 + 0.015, np.log(0.50), "reliable:\nbelow $10^{-3}$", color=WHITE, fontsize=small - 0.5, va="center", linespacing=1.15, zorder=6)
+    return cmap, lo, hi
 
 
 def draw(tmp):
     small = plt.rcParams["legend.fontsize"]
-    d = np.load(results.path(tmp, "pooled_map_v080"))
-    W, H = fs.TEXT_WIDTH, 3.95
+    d, dense = (np.load(results.path(tmp, x)) for x in ("tube_design", "tube_dense"))
+    W, H = fs.TEXT_WIDTH, 4.10
     fig = plt.figure(figsize=(W, H))
     ha = W / rs.ASPECT / H
     ax = fig.add_axes([0.0, 1.0 - ha - 0.045, 1.0, ha])
     panel_scene(ax, tmp)
-    bx = fig.add_axes([0.075, 0.095, 0.50, 0.40])
-    cx = fig.add_axes([0.645, 0.095, 0.345, 0.40])
+    bx = fig.add_axes([0.088, 0.187, 0.475, 0.335])
+    cx = fig.add_axes([0.680, 0.187, 0.310, 0.335])
 
     # ------------------------------------------------------------------------------------------ (b)
-    bx.set_xlim(0, 7.6)
-    bx.set_ylim(1.0, 6.0)
-    panel_map(bx, d)
-    m = fs.nominal_map(tmp, "0p80")
-    x, y, phi = fs.boundary_field(m)
-    bx.contour(x / 1e7, y / 1e5, phi, levels=[0.0], colors=[WHITE], linewidths=1.4, linestyles=[(0, (3.2, 1.6))], zorder=3)
-    KDF, f3 = frontier_beta3(tmp)
-    fs.row_plot(bx, f3 / 1e7, KDF / 1e5, color=WHITE, lw=1.7, zorder=4, solid_capstyle="round")
-    row = d["row_kd"] / 1e5
-    bx.set_xlabel(r"Proportional gain $K_\mathrm{p}$ ($10^{7}$ V/m)")
-    bx.set_ylabel(r"Derivative gain $K_\mathrm{d}$ ($10^{5}$ V s/m)")
-    bx.xaxis.set_major_locator(matplotlib.ticker.MultipleLocator(1))
-    bx.tick_params(color="white", which="both")
-    bx.text(0.25, 4.35, "reliable:\nfewer than 1 run\nin 740 unstable", color=WHITE, fontsize=small, va="center", linespacing=1.15, zorder=6)
-    bx.text(2.80, 5.05, r"$\beta=3$", color=WHITE, fontsize=small, ha="right", va="center", zorder=6)
-    bx.text(7.42, 2.88, "nominal boundary:\nabout 1 run in 2 unstable", color=WHITE, fontsize=small, ha="right", va="center",
-            linespacing=1.15, zorder=6)
-    bx.plot([0, 7.6], [row, row], color=WHITE, lw=0.6, ls=(0, (1, 2)), alpha=0.8, zorder=2.5)
-    bx.text(7.45, row - 0.05, "row of (c)", color=WHITE, fontsize=small - 1, ha="right", va="top", zorder=6)
-    # key of the colours, on the normal scale of the map
-    cmap, lo, hi = pf_colours()
-    kx = bx.inset_axes([0.515, 0.145, 0.445, 0.045])
-    kx.imshow(np.linspace(-3.4, 1.4, 600)[None], extent=(-3.4, 1.4, 0, 1), aspect="auto", cmap=cmap, vmin=lo, vmax=hi)
+    cmap, lo, hi = panel_map(bx, dense, float(d["rows"][int(d["j0"])]), small)
+    kx = fig.add_axes([0.088 + 0.475 * 0.30, 0.057, 0.475 * 0.68, 0.022])
+    kx.imshow(np.linspace(-4, 0, 800)[None], extent=(-4, 0, 0, 1), aspect="auto", cmap=cmap, vmin=lo, vmax=hi)
     kx.set_yticks([])
-    pt = [1.35e-3, 0.02, 0.1, 0.5, 0.9]
-    kx.set_xticks(norm.ppf(pt), ["1/740", "2%", "10%", "50%", "90%"], fontsize=small - 1, color=WHITE)
-    kx.tick_params(length=1.8, pad=1.2, top=False, direction="out", color=WHITE)
-    for sp in kx.spines.values():
-        sp.set_color(WHITE)
-        sp.set_linewidth(0.5)
-    kx.text(0.5, 1.45, "probability of instability", transform=kx.transAxes, color=WHITE, fontsize=small - 1, ha="center", va="bottom")
+    kx.set_xticks([])
+    for u, s in zip([-3, -2, -1, 0], [r"$10^{-3}$", "0.01", "0.1", "1"]):
+        kx.text(u, -0.25, s, fontsize=small - 1, ha="center" if u else "right", va="top")
+    fig.text(0.088 + 0.475 * 0.28, 0.068, "probability", fontsize=small - 1, ha="right", va="center")
 
     # ------------------------------------------------------------------------------------------ (c)
-    cx.set_xlim(0.37, 1.55)
-    top = 1.12 * d["veh"].max()
-    cx.set_ylim(-0.36 * top, top)
+    j, q, target, low = int(d["j0"]), d["q"], 1e-3, 5e-5
+    b, m = d["veh_betas"], d["veh_margins"][:, j]
+    bb = np.linspace(b[0], b[-1], 200)
+    xv, yv = 1 - np.interp(bb, b, m) / 100, -np.expm1(1e4 * np.log1p(-norm.sf(bb)))
+    xv, yv = np.append(1.12, xv), np.append(1.0, yv)
+    cx.set_yscale("log")
+    cx.set_ylim(low, 2.4)
+    cx.set_xlim(0.60, 1.05)
     fs.shade(cx)
-    for key, c, z in (("all", GW, 2), ("veh", VEH, 3)):
-        cx.fill_between(d["x"], 0, d[key], color=c, alpha=0.32, lw=0, zorder=z)
-        cx.plot(d["x"], d[key], color=c, lw=1.3, zorder=z + 0.1)
-    cx.axhline(0, color="#2b2b2b", lw=0.6, zorder=4)
-    cx.plot([1, 1], [-0.36 * top, top], color=INK, lw=1.0, ls=(0, (3.2, 1.6)), zorder=4)
-    for key, c, y0 in (("q_veh", VEH, -0.10), ("q_all", GW, -0.25)):
-        q = float(d[key])
-        cx.add_patch(Rectangle((q, (y0 - 0.045) * top), 1 - q, 0.09 * top, fc=c, ec="none", zorder=3))
-        cx.plot([q, q], [(y0 - 0.045) * top, 0], color=c, lw=0.8, zorder=3)
-        cx.text(q - 0.02, y0 * top, r"$-%.0f\%%$" % (100 * (1 - q)), color=c, fontsize=small, ha="right", va="center", zorder=5)
-    cx.set_yticks([])
-    fs.inline(cx, 1.12, 0.62 * top, "vehicle\nonly", color=fs.darker(VEH, 0.85), size=small, linespacing=1.05)
-    fs.inline(cx, 0.80, 0.40 * top, "vehicle and\nguideway", color=fs.darker(GW, 0.8), size=small, ha="right", linespacing=1.05)
-    fs.inline(cx, 1.03, -0.18 * top, "margin for\n" + r"$\beta=3$", color=INK, size=small, linespacing=1.1)
-    cx.set_xlabel(r"Boundary position / nominal")
-    cx.xaxis.set_major_locator(matplotlib.ticker.MultipleLocator(0.5))
-    fs.panel(ax, "a", "an uncertain vehicle on an uncertain guideway", dx=0.0, dy=1.01)
-    fs.panel(bx, "b", "gains that remain reliable", dx=-0.15)
-    fs.panel(cx, "c", "the margin required", dx=0.0)
+    cx.axhspan(low, target, color=SAFE, alpha=0.13, lw=0, zorder=0.4)
+    cx.axhline(target, color=SAFE, lw=0.9, zorder=2)
+    cx.plot([1, 1], [low, 2.4], color=INK, lw=1.0, ls=(0, (3.2, 1.6)), zorder=2)
+    ya = d["year"][:, j]
+    cx.plot(q, np.maximum(ya, 1e-9), color=GW, lw=1.6, zorder=3)
+    cx.plot(xv, yv, color=VEH, lw=1.6, zorder=3)
+    k3 = list(d["year_targets"]).index(target)
+    fv, fa = 1 - d["veh_year"][k3, j] / 100, 1 - d["year_margins"][k3, j] / 100
+    yt = float(np.interp(fv, q, ya))
+    cx.add_patch(FancyArrowPatch((fv, 1.45 * target), (fv, 0.72 * yt), arrowstyle="-|>", mutation_scale=7, lw=1.0, color=INK, zorder=4, shrinkA=0, shrinkB=0))
+    for x, y, c in ((fv, target, VEH), (fa, target, GW), (fv, yt, GW)):
+        fs.spheres(cx, [x], [y], c, s=26, zorder=5)
+    fs.inline(cx, fv - 0.012, 1.7 * yt, "%.0f%%" % (100 * yt), color=fs.darker(GW, 0.8), size=small, ha="right")
+    fs.inline(cx, fa, 0.40 * target, r"$-%.0f\%%$" % (100 * (1 - fa)), color=fs.darker(GW, 0.8), size=small, ha="center")
+    fs.inline(cx, fv + 0.012, 0.40 * target, r"$-%.0f\%%$" % (100 * (1 - fv)), color=fs.darker(VEH, 0.85), size=small, ha="center")
+    fs.inline(cx, 0.868, 0.035, "vehicle\nonly", color=fs.darker(VEH, 0.85), size=small, linespacing=1.05)
+    fs.inline(cx, 0.612, 0.030, "vehicle\nand tube", color=fs.darker(GW, 0.8), size=small, linespacing=1.05)
+    fs.inline(cx, 0.985, 1.5e-4, "nominal\nboundary", color=INK, size=small - 1, ha="right", linespacing=1.05, w=2.6)
+    cx.set_xticks([0.6, 0.7, 0.8, 0.9, 1.0])
+    cx.set_yticks([1e-4, 1e-3, 1e-2, 1e-1, 1], [r"$10^{-4}$", r"$10^{-3}$", "0.01", "0.1", "1"])
+    cx.yaxis.set_minor_locator(matplotlib.ticker.NullLocator())
+    cx.set_xlabel(r"$K_\mathrm{p}$ / nominal boundary")
+    cx.set_ylabel("probability in a year", labelpad=1)
+    fs.panel(ax, "a", "an uncertain vehicle in an uncertain tube", dx=0.0, dy=1.01)
+    fs.panel(bx, "b", "unstable run on a line within a year", dx=-0.16)
+    fs.panel(cx, "c", "the margin required", dx=-0.10)
     return fig
-
-
-def frontier_beta3(tmp):
-    """beta = 3 frontier with all variables on all rows: combined double loops where they exist (pooled_best.py)."""
-    import pooled_best as pb
-    s, dd = pb.surrogate(tmp, "v080"), pb.direct(tmp, "v080")
-    KDF, f = s["KDF"], s["p3"].copy()
-    for kd, v in zip(dd["rows"], dd["est"][1]):
-        j = np.argmin(np.abs(KDF - kd))
-        if not np.isfinite(f[j]):
-            f[j] = v
-    return KDF, f
 
 
 if __name__ == "__main__":
